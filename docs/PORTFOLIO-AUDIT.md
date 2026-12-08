@@ -7,7 +7,7 @@ Date: 8 December 2026. Scope: all built HTML pages in the repository (119), site
 | Check | Result |
 |---|---|
 | Built HTML pages | 119 |
-| URLs in sitemap | 114 |
+| URLs in sitemap | 115 |
 | Missing titles | 0 |
 | Missing meta descriptions | 0 |
 | Pages without exactly one H1 | 0 |
@@ -24,7 +24,7 @@ Date: 8 December 2026. Scope: all built HTML pages in the repository (119), site
 
 ## Observations
 
-1. **Sitemap vs built pages.** 119 built pages, 114 sitemap URLs. The difference is expected: `404.html`, `search.html` and utility pages are excluded from the sitemap.
+1. **Sitemap vs built pages.** 119 built pages, 115 sitemap URLs. The difference is expected: `404.html`, `search.html` and utility pages are excluded from the sitemap.
 2. **Titles and descriptions** are unique and within target lengths across the site.
 3. **No duplicate canonicals.** Every page points at its own URL; the home page canonical is the root.
 4. **No accidental noindex** on sitemap URLs.
@@ -34,11 +34,11 @@ Date: 8 December 2026. Scope: all built HTML pages in the repository (119), site
 
 These cannot be verified from the repository:
 
-1. **Index coverage:** how many of the 114 sitemap URLs are indexed vs "Discovered – currently not indexed".
+1. **Index coverage:** how many of the 115 sitemap URLs are indexed vs "Discovered – currently not indexed".
 2. **Cannibalisation:** monthly pages (`nyc-in-*`) vs seasonal pages (`summer-in-nyc`, `fall-in-nyc`, etc.) for overlapping queries; use GSC query data to decide whether to consolidate or differentiate.
 3. **Impressions vs clicks** for the new long-tail guides (experiences, first-timer mistakes, safety, tipping, solo).
 4. **Core Web Vitals** in Search Console for the new pages.
-5. **Sitemap submission:** confirm the latest sitemap (114 URLs) has been submitted and refreshed after this release.
+5. **Sitemap submission:** confirm the latest sitemap (115 URLs) has been submitted and refreshed after this release.
 
 ## Content priorities after this audit
 
