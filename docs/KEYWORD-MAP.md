@@ -46,7 +46,7 @@ Checked against the live page inventory on 8 December 2026. Each cluster points 
 | Art | art museums in new york | `met-museum.html`, `moma.html`, `met-vs-moma.html` |
 | Neighbourhoods | iconic neighborhoods in nyc, brooklyn hidden spots | `neighbourhoods.html`, `west-village.html`, `dumbo.html`, `williamsburg.html`, `harlem.html`, `soho.html` |
 | Walking | walking tours of manhattan | `manhattan.html`, `high-line.html`, `central-park.html` |
-| Rooftops | rooftop bars with a view nyc | Gap — no dedicated page yet. Candidate: `rooftop-bars-nyc.html` |
+| Rooftops | rooftop bars with a view nyc | `rooftop-bars-nyc.html` **NEW** |
 
 ## 5. Practical planning
 
@@ -56,7 +56,8 @@ Checked against the live page inventory on 8 December 2026. Each cluster points 
 | Accommodation | best areas to stay in new york | `where-to-stay.html`, `where-to-stay-brooklyn.html` |
 | Passes | new york city pass worth it, is citypass worth it | `passes.html`, `is-citypass-worth-it.html`, `is-the-new-york-pass-worth-it.html` **NEW** |
 | Budget | budget trip to new york | `budget.html` |
-| Safety / practical | is new york safe, tipping in nyc | Gap — backlog |
+| Safety / practical | is new york safe | `nyc-safety.html` **NEW** |
+| Tipping | tipping in nyc | `tipping-in-nyc.html` **NEW** |
 | Free ferry | staten island ferry guide | `staten-island-ferry-guide.html` **NEW** |
 
 ## 6. USA-wide and “where to go in [month]” gap
@@ -79,8 +80,7 @@ The keyword set includes `where to go in [month] in the USA`, `best places to vi
 
 ## Next content priorities
 
-1. `rooftop-bars-nyc.html` — clear search demand, no page yet.
-2. `nyc-safety.html` — NYPD statistics, high trust value.
-3. `tipping-in-nyc.html` — practical, evergreen, strong long-tail.
-4. `solo-trip-nyc.html` — currently uncovered trip-idea cluster.
-5. Optimise existing September and summer pages for Discover-style headlines rather than duplicating them.
+1. Optimise existing September and summer pages for Discover-style headlines rather than duplicating them.
+2. Add a packing checklist section to the monthly pages.
+3. Build a proper rooftop bar list with named venues once each one is verified.
+4. Continue the safety page with precinct-level NYPD CompStat links.

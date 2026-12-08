@@ -288,6 +288,16 @@ ${ctaBand({
   })}`,
 })}
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="rooftop-bars-nyc.html">Rooftop bars in NYC: how to choose and book</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "staten-island.html", label: "Staten Island" },
   next: { href: "journal.html", label: "The Journal" },

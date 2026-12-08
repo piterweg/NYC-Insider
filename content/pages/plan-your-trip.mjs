@@ -369,6 +369,19 @@ ${pageHero({
 
 <section class="section">
   <div class="container">
+    <section class="section">
+      <div class="container container--narrow">
+        <div class="callout">
+          <p><strong>Related guides</strong></p>
+          <ul>
+            <li><a href="nyc-safety.html">Is New York safe? A practical guide</a></li>
+            <li><a href="tipping-in-nyc.html">Tipping in NYC: how much to leave</a></li>
+            <li><a href="solo-trip-nyc.html">Solo trip to New York: a practical guide</a></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
     ${newsletter({
       title: "The planning checklist, by email",
       text: "Join the list and we will send the one-page booking checklist, plus one useful New York email a week.",

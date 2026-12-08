@@ -337,6 +337,16 @@ ${pageHero({
   </div>
 </section>
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="tipping-in-nyc.html">Tipping in NYC: how much to leave</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "getting-around.html", label: "Getting around" },
   next: { href: "when-to-visit.html", label: "When to visit" },
