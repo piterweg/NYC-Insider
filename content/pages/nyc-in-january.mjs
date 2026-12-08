@@ -83,7 +83,8 @@ export default {
       eventsTitle: "What is on in January",
       eventsLead: "The month is defined by the holidays ending and Restaurant Week beginning.",
       events: [
-        { when: "Until about 9 January", title: "The Rockefeller Center tree", text: "The tree stays lit into the first week of January. Go early in the day; the evening crowds are heavy until the season ends." },
+        { when: "Through mid-January", title: "The Rockefeller Center tree", text: "The tree stays lit into the first week of January. Go early in the day; the evening crowds are heavy until the season ends." },
+        { when: "18 January", title: "Martin Luther King Jr. Day", text: "A federal holiday and a busy long weekend. Expect parades, museum programming and higher hotel prices; book ahead if you want a specific restaurant." },
         { when: "Late January", title: "NYC Restaurant Week", text: "Prix-fixe menus at $30, $45 and $60 at restaurants across the city. Book as soon as reservations open." },
         { when: "All month", title: "The cheapest Broadway", text: "January and February are the cheapest months for Broadway, and midweek performances are the best value. TKTS sells same-day seats at up to half price." },
       ],
@@ -110,6 +111,16 @@ export default {
         { kicker: "Next month", title: "NYC in February", href: "nyc-in-february.html", text: "The coldest weeks, quiet museums and Restaurant Week's final days." },
         { kicker: "All months", title: "When to visit New York", href: "when-to-visit.html", text: "Weather averages, events and holiday trade-offs across the year." },
       ],
+      relatedHtml: `<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>
+      <li><a href="winter-events-nyc-2027.html">Winter events 2027: dates to plan around</a></li>
+      </ul>
+    </div>
+  </div>
+</section>`,
       source: "nyc-in-january",
       faq,
       prev: { href: "nyc-in-december.html", label: "NYC in December" },

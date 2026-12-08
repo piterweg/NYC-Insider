@@ -84,7 +84,9 @@ export default {
       eventsLead: "A quiet month with Restaurant Week and the last weeks of the winter season.",
       events: [
         { when: "Until mid-February", title: "NYC Restaurant Week", text: "Prix-fixe menus at $30, $45 and $60. Reserve early; the good dinner tables go first." },
-        { when: "Until 28 February", title: "Bryant Park Winter Village", text: "The skating rink and market close for the season at the end of the month. Rink admission is free; skate rental is paid." },
+        { when: "6 February", title: "Lunar New Year", text: "Chinese New Year falls on 6 February 2027. Chinatown and Flushing are busiest around the date, with lion dances and parades; check local schedules for the weekend events." },
+        { when: "14 February", title: "Valentine's Day", text: "A Sunday in 2027. Restaurants switch to fixed menus and skyline decks sell sunset slots first; book the one meal that matters." },
+        { when: "15 February", title: "Presidents' Day", text: "A federal holiday and a school-break long weekend. Museums and attractions are busier; book timed entry." },
         { when: "All month", title: "The quietest museums", text: "February is one of the two quietest months for museums and galleries; the first hour after opening is almost empty." },
       ],
       planTitle: "How to spend a February day",
@@ -110,6 +112,17 @@ export default {
         { kicker: "Next month", title: "NYC in March", href: "nyc-in-march.html", text: "Temperatures climb and the city starts to thaw." },
         { kicker: "All months", title: "When to visit New York", href: "when-to-visit.html", text: "Weather averages, events and holiday trade-offs across the year." },
       ],
+      relatedHtml: `<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>
+      <li><a href="winter-events-nyc-2027.html">Winter events 2027: dates to plan around</a></li>
+      <li><a href="lunar-new-year-nyc-2027.html">Lunar New Year 2027 in New York</a></li>
+      </ul>
+    </div>
+  </div>
+</section>`,
       source: "nyc-in-february",
       faq,
       prev: { href: "nyc-in-january.html", label: "NYC in January" },
