@@ -6,9 +6,9 @@ export default {
   path,
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "Summer in NYC — Concerts, Parks and Heat",
+  title: "What Nobody Tells You About Summer in New York",
   description:
-    "Summer in New York: free concerts at SummerStage, BRIC and Lincoln Center, the parks and waterfront at their best, and how to handle the heat and afternoon storms.",
+    "Summer in New York is hot, loud and generous — but humidity and afternoon storms change the plan. What to know before a June–August trip.",
   priority: "0.8",
   changefreq: "monthly",
   ogImage: "assets/img/brooklyn-bridge-sunset.webp",
@@ -16,7 +16,7 @@ export default {
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: "Summer in NYC — Concerts, Parks and Heat",
+      headline: "What Nobody Tells You About Summer in New York",
       author: { "@type": "Organization", name: "NYCTrove" },
       dateModified: "2026-11-02",
     },
@@ -31,7 +31,7 @@ export default {
       heroImage: "brooklyn-bridge-sunset.webp",
       heroAlt: "The Brooklyn Bridge silhouetted against a sunset over the East River",
       eyebrowText: "Seasonal guide · Summer",
-      h1: "Summer in New York",
+      h1: "Summer in New York: What Nobody Tells You",
       lead: "New York in summer is hot, loud and generous: free concerts most nights, parks that stay busy until dark and a waterfront that finally makes sense. Plan around the heat rather than against it and the season is one of the city's best.",
       heroMeta: ["June–August", "84°F average high", "Free concerts all summer", "Long evenings"],
       facts: [

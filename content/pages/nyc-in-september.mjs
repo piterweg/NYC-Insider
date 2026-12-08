@@ -23,9 +23,9 @@ export default {
   path: "nyc-in-september.html",
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "NYC in September — Weather, Crowds and What to Do",
+  title: "NYC in September: The Best Month of the Year?",
   description:
-    "September in New York: warm days and the year's fewest rain days, typical temperatures in °F and °C, the US Open and thinner crowds after mid-month.",
+    "September in New York: warm days, the year's fewest rain days and thinner crowds after mid-month. Why it may be the best month for a first trip.",
   priority: "0.7",
   changefreq: "monthly",
   ogImage: "assets/img/central-park-bow-bridge.webp",
@@ -33,7 +33,7 @@ export default {
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: "NYC in September — Weather, Crowds and What to Do",
+      headline: "NYC in September: The Best Month of the Year?",
       description:
         "A guide to visiting New York City in September: weather, crowds, events and practical planning.",
       author: { "@type": "Organization", name: "NYCTrove" },
