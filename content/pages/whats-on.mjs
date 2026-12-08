@@ -22,6 +22,7 @@ export default {
     "New York's seasonal calendar: Halloween, Thanksgiving, Christmas, New Year's Eve, Restaurant Week and the US Open, with dates and booking windows.",
   priority: "0.9",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/midtown-aerial-night.webp",
   jsonLd: [
     {
@@ -148,6 +149,15 @@ ${pageHero({
         kicker: "December",
         title: "Christmas in NYC",
         text: "Rockefeller tree, Fifth Avenue windows and Bryant Park Winter Village — plus the crowds.",
+        meta: "Seasonal guide",
+      })}
+      ${mediaCard({
+        href: "rockefeller-christmas-tree-2026.html",
+        image: img("midtown-aerial-night.webp"),
+        alt: "Midtown Manhattan seen from above at night",
+        kicker: "2 December",
+        title: "Rockefeller Christmas tree 2026",
+        text: "The lighting date, why there are no public tickets, and how to see the tree without the crowds.",
         meta: "Seasonal guide",
       })}
       ${mediaCard({
@@ -313,15 +323,6 @@ ${ctaBand({
   text: "If the calendar is the reason for your visit, start with the season guide. If you are still choosing dates, start with the weather.",
   actions: `<a class="btn" href="when-to-visit.html">Weather by month</a> <a class="btn btn--outline" href="plan-your-trip.html">Plan the whole trip</a>`,
 })}
-
-<section class="section">
-  <div class="container container--narrow">
-    <div class="callout">
-      <p><strong>Related guide:</strong> <a href="rockefeller-christmas-tree-2026.html">Rockefeller Christmas Tree 2026: dates and tips</a></p>
-    </div>
-  </div>
-</section>
-
 
 ${pageNav({
   prev: { href: "when-to-visit.html", label: "When to visit New York" },

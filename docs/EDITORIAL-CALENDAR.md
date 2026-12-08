@@ -118,12 +118,12 @@ top 20 stron, nowe backlinki, strony do odświeżenia (spadek pozycji).
   `prospect-heights.html`, `greenpoint.html`, `long-island-city.html`,
   `broadway-guide.html`, `rockefeller-center.html`, `intrepid-museum.html`, `whitney-museum.html`,
   `guggenheim.html`, `brooklyn-museum.html`, `bronx-zoo.html`, `coney-island.html`,
-  `yankee-stadium-tour.html`, `staten-island-ferry-guide.html`, `roosevelt-island.html`,
-  `nyc-ferry-guide.html`, `governors-island.html`, `met-vs-moma.html`,
+  `yankee-stadium-tour.html`, `roosevelt-island.html`,
+  `nyc-ferry-guide.html`, `governors-island.html`,
   `statue-of-liberty-crown.html`, `best-brunch-nyc.html`, `best-rooftop-bars-nyc.html`,
   `food-halls-nyc.html`, `chinatown-food-guide.html`, `queens-food-crawl.html`,
   `nyc-on-a-budget.html`, `nyc-safety.html`, `nyc-accessibility.html`,
-  `is-the-new-york-pass-worth-it.html`, `is-edge-worth-it.html`, `is-summit-worth-it.html`,
+  `is-edge-worth-it.html`, `is-summit-worth-it.html`,
   `hudson-valley-fall.html`, `beacon-day-trip.html`, `storm-king-guide.html`,
   `atlantic-city-day-trip.html`, `fire-island-day-trip.html`, `montauk-weekend.html`,
   `nyc-marathon-spectator-guide.html`, `macys-parade-viewing-spots.html`,
@@ -140,3 +140,10 @@ top 20 stron, nowe backlinki, strony do odświeżenia (spadek pozycji).
 7. Obraz hero 1400 px + alt; 1–2 obrazy w treści.
 8. Schema: `Article` + `FAQPage`; `og:type=article` (automatyczne).
 9. Po publikacji: dodać do sitemap (automat), zgłosić w Search Console, link z huba.
+
+## 11. Opublikowane z backlogu (22 listopada 2026)
+
+- `rockefeller-christmas-tree-2026.html` — sezonowy, tree lighting 2 grudnia (poza backlogiem; okno sezonowe).
+- `met-vs-moma.html` — porównanie muzeów (ceny, godziny, zamknięcie Metu w środy).
+- `is-the-new-york-pass-worth-it.html` — decyzja o day-passie; skorygowano, że New York Pass = Go City All-Inclusive.
+- `staten-island-ferry-guide.html` — przewodnik po darmowym promie (24h, ~25 min, Whitehall → St. George).

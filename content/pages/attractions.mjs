@@ -25,6 +25,7 @@ export default {
     "New York attractions worth planning around: observation deck prices, the Statue of Liberty ferry, museum admission, Broadway tickets and what to book first.",
   priority: "0.9",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/manhattan-skyline-night.webp",
   scripts: `<script src="assets/js/deck-quiz.js?v=${assetVersion}" defer></script>`,
   jsonLd: [
@@ -342,16 +343,18 @@ ${pageHero({
     ${sectionHead({
       eyebrowText: "Decision guides",
       title: "Compare before you buy",
-      lead: "Three pages that answer the questions people actually search before booking: which deck, whether the pass is worth it, and what the tickets really cost.",
+      lead: "The pages that answer the questions people actually search before booking: which deck, which museum, whether the pass is worth it, and what the tickets really cost.",
     })}
     <div class="grid grid--3">
       ${card({ kicker: "Comparison", title: `<a href="best-observation-deck-nyc.html">The best observation deck in NYC</a>`, text: "Five decks compared by view, queue, price and best time — with a verdict for each kind of trip.", foot: `<a class="link-arrow" href="best-observation-deck-nyc.html">Compare the decks</a>` })}
       ${card({ kicker: "Head to head", title: `<a href="empire-state-building-vs-top-of-the-rock.html">Empire State vs Top of the Rock</a>`, text: "The two classic decks, compared honestly — and which one to pick.", foot: `<a class="link-arrow" href="empire-state-building-vs-top-of-the-rock.html">Read the comparison</a>` })}
       ${card({ kicker: "Data", title: `<a href="nyc-attraction-price-index.html">NYC attraction price index</a>`, text: "Every headline ticket price in one table, with a downloadable CSV and the 2026 changes.", foot: `<a class="link-arrow" href="nyc-attraction-price-index.html">See the prices</a>` })}
       ${card({ kicker: "Decision", title: `<a href="is-edge-worth-it.html">Is Edge worth it?</a>`, text: "The honest answer for different trips — and when to spend the money on a different deck.", foot: `<a class="link-arrow" href="is-edge-worth-it.html">Read the verdict</a>` })}
+      ${card({ kicker: "Museums", title: `<a href="met-vs-moma.html">The Met vs MoMA</a>`, text: "Prices, hours, the Wednesday closure and which museum suits your trip.", foot: `<a class="link-arrow" href="met-vs-moma.html">Compare the museums</a>` })}
+      ${card({ kicker: "Free", title: `<a href="staten-island-ferry-guide.html">The Staten Island Ferry</a>`, text: "The free 24-hour harbour ride, the best side to sit on and how to avoid ticket scams.", foot: `<a class="link-arrow" href="staten-island-ferry-guide.html">Read the guide</a>` })}
       ${card({ kicker: "Theatre", title: `<a href="broadway-guide.html">How to buy Broadway tickets</a>`, text: "TKTS, rush, lotteries and the box office — with the average paid ticket price.", foot: `<a class="link-arrow" href="broadway-guide.html">Read the guide</a>` })}
     </div>
-    <p class="small muted" style="margin-top:1.2rem">Thinking about a sightseeing pass instead? Start with <a href="is-citypass-worth-it.html">is CityPASS worth it</a>. Prefer a map? See <a href="map.html#attractions-map">all 14 sights numbered on one map</a>.</p>
+    <p class="small muted" style="margin-top:1.2rem">Thinking about a sightseeing pass instead? Start with <a href="is-citypass-worth-it.html">is CityPASS worth it</a> or <a href="is-the-new-york-pass-worth-it.html">is the New York Pass worth it</a>. Prefer a map? See <a href="map.html#attractions-map">all 14 sights numbered on one map</a>.</p>
   </div>
 </section>
 
@@ -403,6 +406,17 @@ ${ctaBand({
     variant: "outline",
   })}`,
 })}
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="unique-nyc-experiences.html">15 unique New York experiences worth planning around</a></li>
+      <li><a href="skip-times-square-nyc.html">Skip Times Square: better alternatives</a></li></ul>
+    </div>
+  </div>
+</section>
+
 
 ${pageNav({
   prev: { href: "itineraries.html", label: "Itineraries" },

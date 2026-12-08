@@ -32,6 +32,7 @@ export default {
     "Is CityPASS worth it in New York? Break-even maths at 2026 prices: $149 for five attractions, real gate prices, and the trips where the pass wins or loses.",
   priority: "0.9",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/skyline-window-view.webp",
   jsonLd: [
     {
@@ -145,12 +146,21 @@ export default {
       relatedLead: "The full pass comparison, the attraction prices and the deck shortlist.",
       related: [
         {
+          href: "is-the-new-york-pass-worth-it.html",
+          image: "manhattan-skyline-dusk.webp",
+          alt: "The Manhattan skyline at dusk",
+          kicker: "Decision",
+          title: "Is the New York Pass worth it?",
+          text: "How many paid attractions you need a day to break even on a day pass.",
+          meta: "Pass guide",
+        },
+        {
           href: "passes.html",
           image: "manhattan-skyline-night.webp",
           alt: "The Manhattan skyline above the East River at night",
           kicker: "Passes",
           title: "NYC passes compared",
-          text: "CityPASS and Go City passes side by side, with a trip calculator.",
+          text: "CityPASS, Go City and New York Pass side by side, with a trip calculator.",
           meta: "5 passes compared",
         },
         {

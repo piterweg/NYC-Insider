@@ -1,111 +1,203 @@
-import { pageHero, sectionHead, table, callout, faq, newsletter, pageNav, img, metaItems, btn } from "../components.mjs";
+import { renderAttractionPage } from "../attraction-template.mjs";
+
+const faq = [
+  {
+    q: "Is the Staten Island Ferry really free?",
+    a: "<p>Yes. It is run by the New York City Department of Transportation, there are no tickets and no fares, and anyone offering to sell you a ticket is not working for the ferry.</p>",
+  },
+  {
+    q: "Can you see the Statue of Liberty from the Staten Island Ferry?",
+    a: "<p>Yes, from the water, though the boat does not stop at the island and does not get as close as the Statue City Cruises ferries. For a free view it is the best option in the city. If you want to land on Liberty Island, you need the paid ferry instead.</p>",
+  },
+  {
+    q: "How long does the Staten Island Ferry take?",
+    a: "<p>About 25 minutes each way over a route of roughly 5.2 miles. Allow about an hour for a round trip once you include walking onto the boat and the turnaround at St. George.</p>",
+  },
+  {
+    q: "How often does it run, and does it run at night?",
+    a: "<p>It runs 24 hours a day, every day. Boats leave every 15 to 20 minutes in weekday rush hours (roughly 6 to 9:30am and 3:30 to 8pm) and about every 30 minutes at other times, including weekends. Check the timetable on the official site for holidays and overnight service.</p>",
+  },
+  {
+    q: "Do I have to get off at Staten Island?",
+    a: "<p>Yes. Everyone leaves the boat at each terminal. At St. George you walk through the terminal and board the next ferry back to Manhattan, or explore Staten Island if you have time.</p>",
+  },
+  {
+    q: "Is the Staten Island Ferry the same as NYC Ferry?",
+    a: "<p>No. NYC Ferry is a separate, paid network with its own tickets, and its fare is $5.00 one way. The free boat is the Staten Island Ferry from Whitehall Terminal.</p>",
+  },
+];
 
 export default {
   path: "staten-island-ferry-guide.html",
-  navSection: "things-to-do",
+  navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Staten Island Ferry Guide: Free Views of the Statue",
+  title: "Staten Island Ferry Guide: The Free Harbour Ride",
   description:
-    "How to ride the Staten Island Ferry for free: terminals, timetable, the best side for Statue of Liberty views, how long it takes and when to avoid rush hour.",
+    "The Staten Island Ferry is free, runs 24 hours and passes the Statue of Liberty. Terminals, timetable, the best side to sit on and how to avoid ticket scams.",
   priority: "0.8",
   changefreq: "monthly",
+  published: "2026-11-22",
+  updated: "2026-11-22",
   ogImage: "assets/img/staten-island-ferry.webp",
   jsonLd: [
     {
-      "@context": "https://schema.org",
       "@type": "Article",
-      headline: "Staten Island Ferry guide",
-      description: "A practical guide to New York's free Staten Island Ferry and its Statue of Liberty views.",
-      author: { "@type": "Organization", name: "NYCTrove" },
-      datePublished: "2026-11-19",
-      dateModified: "2026-11-19",
+      headline: "Staten Island Ferry Guide: The Free Harbour Ride",
+    },
+    {
+      "@type": "TouristAttraction",
+      name: "Staten Island Ferry",
+      description:
+        "Free passenger ferry run by the New York City Department of Transportation between Whitehall Terminal in Lower Manhattan and St. George Terminal on Staten Island.",
+      url: "https://nyctrove.com/staten-island-ferry-guide.html",
+      image: "https://nyctrove.com/assets/img/staten-island-ferry.webp",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "4 South Street",
+        addressLocality: "New York",
+        addressRegion: "NY",
+        addressCountry: "US",
+      },
+      isAccessibleForFree: true,
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faq.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a.replace(/<[^>]+>/g, "") },
+      })),
     },
   ],
-  render: () => `
-${pageHero({
-  image: img("staten-island-ferry.webp"),
-  alt: "The Staten Island Ferry crossing New York Harbor",
-  crumbs: [
-    { href: "/", label: "Home" },
-    { href: "attractions.html", label: "Attractions" },
-    { href: "staten-island-ferry-guide.html", label: "Staten Island Ferry" },
-  ],
-  eyebrowText: "Free New York",
-  title: "The Staten Island Ferry, explained",
-  lead: "It is free, it runs around the clock and it passes the Statue of Liberty. It is also a commuter boat, not a sightseeing cruise — which is exactly why it is worth knowing how to use it.",
-  meta: metaItems("Free", "~25 min each way", "24/7", "Checked November 2026"),
-})}
-
-<section class="facts-band">
-  <div class="container">
-    <div class="facts">
-      <div class="fact"><span class="fact__label">Fare</span><span class="fact__value">Free</span></div>
-      <div class="fact"><span class="fact__label">Crossing</span><span class="fact__value">~25 minutes</span></div>
-      <div class="fact"><span class="fact__label">Runs</span><span class="fact__value">24 hours</span></div>
-      <div class="fact"><span class="fact__label">Terminals</span><span class="fact__value">Whitehall ↔ St. George</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "How it works", title: "Walk on, walk off, come back", lead: "" })}
-    <p>Board at the Whitehall Terminal in Lower Manhattan and cross to St. George on Staten Island. The ride takes about 25 minutes each way. You do not need a ticket, a reservation or a pass; you walk on and walk off, and you can return on the next boat.</p>
-    <p>Most visitors ride it as a round trip for the harbour views, stay on the boat at St. George, and come straight back. That is allowed and costs nothing.</p>
-    ${callout({ icon: "◆", title: "The view", text: "The ferry passes the Statue of Liberty and Ellis Island. The best views are from the open decks; for the outbound trip, the right side usually gives the Statue, but move around — both sides are worth it." })}
-  </div>
-</section>
-
-<section class="section bg-paper-2">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Plan it", title: "When to go and what to avoid", lead: "" })}
-    ${table({
-      caption: "Staten Island Ferry at a glance",
-      head: ["Question", "Answer"],
-      rows: [
-        ["Cost", "Free — no ticket needed"],
-        ["Frequency", "Roughly every 30 minutes during the day; less often overnight"],
-        ["Best time", "Morning or sunset for light; avoid weekday rush hours"],
-        ["How long", "About 25 minutes each way; allow 90 minutes round trip"],
-        ["Nearest subway", "Whitehall St (R/W) and Bowling Green (4/5)"],
-        ["Wheelchair access", "Yes, both terminals and boats"],
+  render: () =>
+    renderAttractionPage({
+      verifiedDate: "22 November 2026",
+      verifiedScope: "Fares, frequency and terminal details",
+      heroImage: "staten-island-ferry.webp",
+      heroAlt: "The Staten Island Ferry at St. George Terminal with the Manhattan skyline across the harbour",
+      crumbs: [
+        { href: "index.html", label: "Home" },
+        { href: "attractions.html", label: "Things to Do" },
+        { href: "staten-island-ferry-guide.html", label: "Staten Island Ferry" },
       ],
-    })}
-    <p class="small muted" style="margin-top:1rem">Schedules change; check the NYC DOT ferry page on the day.</p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Practical", title: "Five things to know", lead: "" })}
-    <ul class="feature-list">
-      <li><span class="feature-list__num">01</span><div><h4>It is not the Statue of Liberty ferry</h4><p>The free ferry passes the Statue but does not stop at Liberty Island. To land there, book the official Statue City Cruises ferry separately.</p></div></li>
-      <li><span class="feature-list__num">02</span><div><h4>It is a commuter boat</h4><p>Weekday rush hours are busy with residents. Go mid-morning or at the weekend for a calmer crossing.</p></div></li>
-      <li><span class="feature-list__num">03</span><div><h4>Stand outside</h4><p>The indoor seats are fine, but the open decks are the point. Bring a jacket in winter.</p></div></li>
-      <li><span class="feature-list__num">04</span><div><h4>Check the last boats</h4><p>It runs overnight, but frequency drops. Do not assume a boat every few minutes late at night.</p></div></li>
-      <li><span class="feature-list__num">05</span><div><h4>Combine it with Lower Manhattan</h4><p>Whitehall is next to Battery Park, the 9/11 Memorial and the subway. Pair the ferry with a downtown morning.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Questions", title: "Staten Island Ferry questions", lead: "" })}
-    ${faq([
-      { q: "Is the Staten Island Ferry really free?", a: "<p>Yes. There is no fare, no ticket and no booking for foot passengers.</p>" },
-      { q: "Can I see the Statue of Liberty from the ferry?", a: "<p>Yes, the ferry passes it, but it does not stop at Liberty Island. For a landing, book the official Statue ferry separately.</p>" },
-      { q: "Do I need to get off at Staten Island?", a: "<p>No. You can stay on for the return trip, though most people walk around the terminal for a few minutes.</p>" },
-      { q: "Is it accessible?", a: "<p>Yes, both terminals and the boats are accessible for wheelchairs and strollers.</p>" },
-    ])}
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${newsletter({ title: "One useful New York email a week", text: "Free things worth doing and the small details that save a trip.", source: "staten-island-ferry" })}
-  </div>
-</section>
-
-${pageNav({ prev: { href: "statue-of-liberty.html", label: "Statue of Liberty" }, next: { href: "free-things-to-do-nyc.html", label: "Free things to do" } })}
-`,
+      eyebrowText: "Attraction · Lower Manhattan",
+      h1: "The Staten Island Ferry, ridden well",
+      lead: "The Staten Island Ferry is a free commuter boat that doubles as the best no-cost view of the harbour. It takes about 25 minutes each way, runs all day and all night and passes the Statue of Liberty. Here is how to ride it without the usual mistakes.",
+      heroMeta: ["Free", "About 25 minutes each way", "24 hours a day", "Whitehall Terminal"],
+      facts: [
+        { label: "Fare", value: "Free; no tickets" },
+        { label: "Route", value: "Whitehall Terminal (4 South Street) to St. George Terminal (1 Bay Street)" },
+        { label: "Crossing", value: "About 25 minutes each way; about 5.2 miles" },
+        { label: "Frequency", value: "Every 15–20 minutes at weekday rush hours; about every 30 minutes otherwise" },
+        { label: "Operates", value: "24 hours a day, every day" },
+        { label: "Nearest subway", value: "South Ferry (1); Whitehall St (R/W)" },
+      ],
+      mapId: "whitehall-ferry",
+      introImage: "statue-of-liberty-skyline.webp",
+      introImageAlt: "The Statue of Liberty with the Lower Manhattan skyline behind it",
+      introEyebrow: "Free harbour ride",
+      introTitle: "A commuter boat with a postcard view",
+      introLead:
+        "The ferry connects Lower Manhattan with St. George on Staten Island, carrying local commuters and visitors together. The ride passes the Statue of Liberty, Ellis Island and Governors Island, and gives a long look back at the Lower Manhattan skyline.",
+      introParagraphs: [
+        "Board at Whitehall Terminal, at the southern tip of Manhattan beside South Ferry. There are no ticket gates for the fare and no seat reservations: you walk on, pick a spot on the outer deck and ride. The boat does not stop at the Statue of Liberty, so you see it from a distance, but for a free view it is hard to beat.",
+        "At St. George everyone gets off. You can walk through the terminal and board the next boat back to Manhattan, or leave the terminal to see St. George and the rest of Staten Island. Our <a href=\"staten-island.html\">Staten Island guide</a> covers what is worth the detour.",
+      ],
+      reasonsEyebrow: "Why go",
+      reasonsTitle: "Three reasons to ride it",
+      reasonsLead: "The price, the view and the hours.",
+      reasons: [
+        {
+          title: "It is free and always running",
+          text: "The ferry costs nothing and runs around the clock, so you can fit it into a morning, an evening or a jet-lagged night without checking opening hours.",
+        },
+        {
+          title: "The best free view of the harbour",
+          text: "You see the Statue of Liberty, Ellis Island and the Lower Manhattan skyline from the water, without paying for a harbour cruise.",
+        },
+        {
+          title: "It shows you a different borough",
+          text: "St. George is a short ride from Manhattan but feels like another city. The ferry is the easiest way to say you have been to all five boroughs.",
+        },
+      ],
+      bookingTitle: "How to ride the Staten Island Ferry",
+      bookingLead:
+        "There is nothing to book. What matters is where you board, which side you sit on and when you go.",
+      bookingSteps: [
+        "Go to Whitehall Terminal at 4 South Street. The nearest subway stations are South Ferry (1) and Whitehall St (R/W).",
+        "Walk on and head to the outer deck. There is no ticket and no security check for a fare, though bags may be checked.",
+        "Sit on the right-hand side as you leave Manhattan for the best view of the Statue of Liberty, and on the left-hand side on the way back.",
+        "Stay for the 25-minute crossing, then get off at St. George, which everyone must do.",
+        "Walk through the terminal to the departure gates and board the next ferry back, or explore St. George first.",
+      ],
+      bookingNote:
+        "The ferry is free and needs no reservation. Check the official timetable for holiday service and any changes.",
+      official: {
+        title: "Free, run by NYC DOT",
+        text: "The Staten Island Ferry is operated by the New York City Department of Transportation. The official site has the timetable, service alerts and terminal details.",
+        url: "https://www.siferry.com/",
+        cta: "Check the timetable",
+        note: "Official site. No ticket is needed; timetables vary by day and holiday.",
+      },
+      tipsTitle: "What most visitors get wrong",
+      tips: [
+        {
+          title: "Do not pay for a ticket",
+          text: "The ferry is free. If someone near the terminal tries to sell you a ticket or a cruise as the Staten Island Ferry, walk past and go to the gate.",
+        },
+        {
+          title: "Expect to get off",
+          text: "Everyone leaves the boat at each end. If you only want the ride, walk through the terminal and join the queue for the return boat straight away.",
+        },
+        {
+          title: "Choose the time for the light",
+          text: "Late afternoon into sunset gives the best light on the skyline, while mornings are calmer. Weekday rush hours are crowded with commuters but the boats run more often.",
+        },
+        {
+          title: "Dress for the wind",
+          text: "The outer deck is windy, especially in autumn and winter. Bring a layer even when it feels mild in the street.",
+        },
+        {
+          title: "Do not confuse it with NYC Ferry",
+          text: "NYC Ferry is a separate paid network, and its fare is $5.00 one way. The free boat leaves from Whitehall Terminal.",
+        },
+      ],
+      tipsImage: "statue-of-liberty.webp",
+      tipsImageAlt: "The Statue of Liberty",
+      nearbyTitle: "Pair it with",
+      nearbyLead: "The ferry sits at the foot of Manhattan, near the harbour's main sights.",
+      nearby: [
+        {
+          href: "statue-of-liberty.html",
+          image: "statue-of-liberty.webp",
+          alt: "The Statue of Liberty",
+          kicker: "Land on the island",
+          title: "Statue of Liberty and Ellis Island",
+          text: "The paid ferry that actually lands on Liberty Island, with the tickets that matter.",
+          meta: "From $25.50",
+        },
+        {
+          href: "staten-island.html",
+          image: "staten-island-ferry.webp",
+          alt: "The Staten Island Ferry at St. George Terminal",
+          kicker: "Other end of the ride",
+          title: "Staten Island",
+          text: "What to see at St. George and across the borough.",
+          meta: "Borough guide",
+        },
+        {
+          href: "free-things-to-do-nyc.html",
+          image: "brooklyn-bridge-sunset.webp",
+          alt: "The Brooklyn Bridge at sunset",
+          kicker: "Budget",
+          title: "Free things to do in NYC",
+          text: "More free views, parks and walks.",
+          meta: "Free guide",
+        },
+      ],
+      source: "staten-island-ferry-guide",
+      faq,
+      prev: { href: "attractions.html", label: "Things to do" },
+      next: { href: "statue-of-liberty.html", label: "Statue of Liberty" },
+    }),
 };

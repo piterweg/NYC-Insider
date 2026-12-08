@@ -11,6 +11,7 @@ export default {
     "Thanksgiving in New York: watching the Macy's parade on Central Park West, booking the meal, and what the rest of the holiday week is actually like.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/central-park-bow-bridge.webp",
   jsonLd: [
     {
@@ -119,6 +120,15 @@ export default {
       relatedTitle: "Where to go next",
       relatedLead: "The holiday week runs straight into Christmas, and the seasonal calendar has the rest of the year.",
       related: [
+        {
+          href: "rockefeller-christmas-tree-2026.html",
+          image: "midtown-aerial-night.webp",
+          alt: "Midtown Manhattan seen from above at night",
+          kicker: "Lit 2 December",
+          title: "Rockefeller Christmas tree 2026",
+          text: "Lighting date, whether you need tickets and how to see the tree without the crowds.",
+          meta: "Seasonal guide",
+        },
         {
           href: "christmas-in-nyc.html",
           image: "fifth-avenue-cab.webp",

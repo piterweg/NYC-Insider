@@ -9,6 +9,7 @@ export default {
     "Staten Island guide: the free ferry from Manhattan, Snug Harbor's botanical garden and Chinese Scholar's Garden, St. George, and the quietest corners of NYC.",
   priority: "0.7",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/staten-island-ferry.webp",
   render: () =>
     renderBoroughPage({
@@ -83,7 +84,7 @@ export default {
       ],
       transitTitle: "Getting there",
       transitText:
-        "The free Staten Island Ferry leaves Whitehall Terminal in Lower Manhattan every 30 minutes, 24 hours a day. From St. George, S40/S44 buses reach Snug Harbor; the S51 runs along the island's east side. The subway does not reach Staten Island — the ferry is the way.",
+        "The free Staten Island Ferry leaves Whitehall Terminal in Lower Manhattan 24 hours a day, every 15 to 20 minutes at weekday rush hours and about every 30 minutes otherwise (see our <a href=\"staten-island-ferry-guide.html\">ferry guide</a>). From St. George, S40/S44 buses reach Snug Harbor; the S51 runs along the island's east side. The subway does not reach Staten Island — the ferry is the way.",
       tips: [
         { icon: "◆", title: "The ferry is the attraction", text: "Do not treat it as transport. Stand outside, bring a layer, and ride it both ways." },
         { icon: "☂", title: "Rain plan", text: "Empire Outlets, the Staten Island Museum and the ferry itself all work in bad weather. Snug Harbor's garden is best dry." },
@@ -96,11 +97,6 @@ export default {
         { q: "How long does a Staten Island visit take?", a: "<p>Half a day is plenty: ferry, St. George, Snug Harbor, lunch, ferry back. A full day gets you to the Greenbelt or the beaches.</p>" },
         { q: "Can I bring a car on the ferry?", a: "<p>Vehicles are only allowed for Staten Island residents and authorised users. Visitors walk on.</p>" },
       ],
-      relatedHtml: `<section class="section">
-  <div class="container container--narrow">
-    <div class="callout"><p><strong>Related guide:</strong> <a href="staten-island-ferry-guide.html">How to ride the free Staten Island Ferry</a></p></div>
-  </div>
-</section>`,
       source: "staten-island",
       prev: { href: "bronx.html", label: "The Bronx" },
       next: { href: "attractions.html", label: "Things to do" },

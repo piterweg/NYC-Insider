@@ -32,6 +32,7 @@ export default {
     "The Met's admission price, its Wednesday closure, the quietest hours and a realistic plan for seeing the best of it without exhausting yourself.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/met-museum.webp",
   jsonLd: [
     {
@@ -127,7 +128,7 @@ export default {
         "Wednesday is the closed day, and it is the single most common wasted trip on Museum Mile. Check the official site for current hours and holiday closures before you set out.",
       official: {
         title: "Book on metmuseum.org",
-        text: "Tickets are sold on the museum's own site, which also lists the current opening hours, any gallery closures and the Cloisters. Buy direct and skip the third-party sites that add a booking fee.",
+        text: "Tickets are sold on the museum's own site, which also lists the current opening hours and the Cloisters. Buy direct and skip the third-party sites that add a booking fee.",
         url: "https://www.metmuseum.org/plan-your-visit",
         cta: "Plan your visit at metmuseum.org",
         note: "Official museum site. Hours and holiday closures can change; check before you travel.",
@@ -139,8 +140,8 @@ export default {
           text: "Friday and Saturday openings run to 9pm. Arrive after 6pm and you get the European paintings with room to stand back from them.",
         },
         {
-          title: "Check current closures",
-          text: "The Cantor Roof Garden is closed while the Tang Wing is built. Check the official site for current gallery and roof closures before planning around them.",
+          title: "Do not plan around the roof",
+          text: "The Cantor Roof Garden Bar is closed while the new Tang Wing is built, so do not plan a visit around a rooftop drink. Check the official site for when it reopens.",
         },
         {
           title: "Do not pair it with the Cloisters",
@@ -154,6 +155,15 @@ export default {
       tipsImage: "fifth-avenue-cab.webp",
       tipsImageAlt: "A yellow taxi on Fifth Avenue in Manhattan",
       nearby: [
+        {
+          href: "met-vs-moma.html",
+          image: "met-museum.webp",
+          alt: "The limestone facade of the Metropolitan Museum of Art on Fifth Avenue",
+          kicker: "Compare",
+          title: "The Met vs MoMA",
+          text: "Prices, hours, the Wednesday closure and which museum suits your trip.",
+          meta: "Comparison",
+        },
         {
           href: "central-park.html",
           image: "central-park-bow-bridge.webp",
@@ -182,11 +192,6 @@ export default {
           meta: "Borough guide",
         },
       ],
-      relatedHtml: `<section class="section">
-  <div class="container container--narrow">
-    <div class="callout"><p><strong>Related guide:</strong> <a href="met-vs-moma.html">Met or MoMA? Compare the two museums</a></p></div>
-  </div>
-</section>`,
       source: "met-museum",
       faq,
       prev: { href: "amnh.html", label: "American Museum of Natural History" },

@@ -32,6 +32,7 @@ export default {
     "What MoMA costs, when it is quietest, how the free Friday night works and how to see the collection in three hours without rushing.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/moma-museum.webp",
   jsonLd: [
     {
@@ -155,6 +156,15 @@ export default {
       tipsImageAlt: "Midtown Manhattan rooftops seen through a tall window",
       nearby: [
         {
+          href: "met-vs-moma.html",
+          image: "met-museum.webp",
+          alt: "The limestone facade of the Metropolitan Museum of Art on Fifth Avenue",
+          kicker: "Compare",
+          title: "The Met vs MoMA",
+          text: "Prices, hours, the Wednesday closure and which museum suits your trip.",
+          meta: "Comparison",
+        },
+        {
           href: "top-of-the-rock.html",
           image: "manhattan-skyline-night.webp",
           alt: "Midtown Manhattan and the Empire State Building lit at night",
@@ -182,11 +192,6 @@ export default {
           meta: "Things to do",
         },
       ],
-      relatedHtml: `<section class="section">
-  <div class="container container--narrow">
-    <div class="callout"><p><strong>Related guide:</strong> <a href="met-vs-moma.html">Met or MoMA? Compare the two museums</a></p></div>
-  </div>
-</section>`,
       source: "moma",
       faq,
       prev: { href: "central-park.html", label: "Central Park" },

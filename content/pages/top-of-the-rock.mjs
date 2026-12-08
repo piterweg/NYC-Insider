@@ -32,6 +32,7 @@ export default {
     "Top of the Rock at Rockefeller Center: timed tickets from $42, the three levels, The Beam and SKYLIFT add-ons, the quietest hours and how to book direct.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/skyline-window-view.webp",
   jsonLd: [
     {
@@ -142,6 +143,15 @@ export default {
       tipsImage: "manhattan-skyline-night.webp",
       tipsImageAlt: "Manhattan's skyline glowing at night seen across the water",
       nearby: [
+        {
+          href: "rockefeller-christmas-tree-2026.html",
+          image: "midtown-aerial-night.webp",
+          alt: "Midtown Manhattan seen from above at night",
+          kicker: "Lit 2 December",
+          title: "Rockefeller Christmas tree 2026",
+          text: "Lighting date, whether you need tickets and how to see the tree without the crowds.",
+          meta: "Seasonal guide",
+        },
         {
           href: "empire-state-building.html",
           image: "esb-exterior.webp",

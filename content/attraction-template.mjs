@@ -38,7 +38,7 @@ ${pageHero({
         )
         .join("")}
     </div>
-    ${verifiedNote()}
+    ${verifiedNote({ date: d.verifiedDate, scope: d.verifiedScope })}
   </div>
 </section>
 
@@ -177,8 +177,6 @@ ${pageHero({
     ${faq(d.faq)}
   </div>
 </section>
-
-${d.relatedHtml || ""}
 
 ${pageNav({ prev: d.prev, next: d.next })}
 `;

@@ -22,16 +22,17 @@ export default {
   bodyClass: "page-inner",
   title: "NYC Passes Compared — CityPASS vs Go City",
   description:
-    "NYC passes compared at 2026 prices: CityPASS, Go City Explorer, All-Inclusive and Essentials, with break-even maths and a trip calculator.",
+    "NYC passes compared at 2026 prices: CityPASS, Go City Explorer, All-Inclusive and the New York Pass, with break-even maths and a trip calculator.",
   priority: "0.9",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/skyline-window-view.webp",
   scripts: `<script src="assets/js/passes.js?v=${assetVersion}" defer></script>`,
   jsonLd: [
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: "NYC Passes Compared — CityPASS and Go City",
+      headline: "NYC Passes Compared — CityPASS, Go City and New York Pass",
       author: { "@type": "Organization", name: "NYCTrove" },
       dateModified: "2026-11-02",
     },
@@ -61,7 +62,7 @@ ${pageHero({
         ${eyebrow("The honest answer")}
         <h2 style="font-size:var(--step-3);margin-top:.7rem">Buy a pass for the trip you will take</h2>
         <p class="lead">Passes are sold on the number of attractions you could visit. They are worth it only for the number you actually will.</p>
-        <p class="muted">There are two families. Fixed bundles, such as CityPASS, give you a set number of entries for one price. Day-based passes, like Go City All-Inclusive, charge by the day and let you enter as much as you can. Fixed bundles suit a first visit with a clear shortlist; day-based passes suit a return visitor with the stamina for three or four paid sights a day.</p>
+        <p class="muted">There are two families. Fixed bundles, such as CityPASS, give you a set number of entries for one price. Day-based passes, such as Go City's All-Inclusive pass (which Go City sells as The New York Pass), charge by the day and let you enter as much as you can. Fixed bundles suit a first visit with a clear shortlist; day-based passes suit a return visitor with the stamina for three or four paid sights a day.</p>
       </div>
       <div class="split__media">
         <img src="${img("manhattan-skyline-night.webp")}" alt="The Manhattan skyline above the East River at night" width="1000" height="1250" loading="lazy" />
@@ -109,7 +110,7 @@ ${pageHero({
       ${passCard({
         name: "Go City All-Inclusive",
         price: "from $169",
-        note: " 1 day · around $500 for 10 days",
+        note: " 1 day · around $430 for 10 days",
         features: [
           "Unlimited entry to 101 attractions",
           "Priced by consecutive days, 1 to 10",
@@ -125,6 +126,18 @@ ${pageHero({
           "1 observation deck plus 2 attractions",
           "Chosen from a list of 15",
           "The simplest pass to value up before buying",
+        ],
+        href: "#calculator",
+        cta: "Run your numbers",
+      })}
+      ${passCard({
+        name: "New York Pass",
+        price: "from $169",
+        note: " 1 day · around $430 for 10 days",
+        features: [
+          "100+ attractions",
+          "Priced by consecutive days, 1 to 10",
+          "Go City's name for the All-Inclusive pass: the same product, so price it once",
         ],
         href: "#calculator",
         cta: "Run your numbers",
@@ -171,7 +184,14 @@ ${pageHero({
           "from $99",
           "Fixed bundle",
           "The skyline plus two extras, simply",
-        ]
+        ],
+        [
+          "<strong>New York Pass</strong>",
+          "100+ attractions, unlimited",
+          "from $169 (1 day)",
+          "Consecutive calendar days",
+          "The same product as All-Inclusive; price it once. See our <a href=\"is-the-new-york-pass-worth-it.html\">New York Pass guide</a>",
+        ],
       ],
     })}
   </div>
@@ -331,7 +351,7 @@ ${pageHero({
       },
       {
         q: "Are passes cheaper for children?",
-        a: "<p>CityPASS has a child rate: $129 for ages 6–17 against $149 adult, plus a $2 fee. The Go City passes price by age band, so check their current child policy.</p>",
+        a: "<p>CityPASS has a child rate: $129 for ages 6–17 against $149 adult, plus a $2 fee. The Go City passes and New York Pass price by age band, so check their current child policy.</p>",
       },
     ])}
   </div>
@@ -342,10 +362,11 @@ ${pageHero({
     ${sectionHead({
       eyebrowText: "More on tickets",
       title: "Before you buy the pass",
-      lead: "The pass only wins if you will actually use it. Two pages help you decide with real numbers.",
+      lead: "The pass only wins if you will actually use it. These pages help you decide with real numbers.",
     })}
     <div class="grid grid--3">
       ${card({ kicker: "Decision", title: `<a href="is-citypass-worth-it.html">Is CityPASS worth it in 2026?</a>`, text: "The break-even maths with current prices, and the trips where it loses to buying direct.", foot: `<a class="link-arrow" href="is-citypass-worth-it.html">Run the numbers</a>` })}
+      ${card({ kicker: "Decision", title: `<a href="is-the-new-york-pass-worth-it.html">Is the New York Pass worth it?</a>`, text: "How many paid attractions you need each day to beat a consecutive-day pass.", foot: `<a class="link-arrow" href="is-the-new-york-pass-worth-it.html">Run the numbers</a>` })}
       ${card({ kicker: "Data", title: `<a href="nyc-attraction-price-index.html">NYC attraction price index</a>`, text: "Every headline attraction price in one table, checked against official sellers and downloadable as CSV.", foot: `<a class="link-arrow" href="nyc-attraction-price-index.html">See the index</a>` })}
       ${card({ kicker: "Compare", title: `<a href="https://citypassindex.com" rel="noopener">City Pass Index: break-even across cities</a>`, text: "The same pass maths, as a standalone calculator — useful if you are comparing New York with another city.", foot: `<a class="link-arrow" href="https://citypassindex.com" rel="noopener">Open the calculator</a>` })}
     </div>
@@ -362,15 +383,6 @@ ${ctaBand({
     variant: "outline",
   })}`,
 })}
-
-<section class="section">
-  <div class="container container--narrow">
-    <div class="callout">
-      <p><strong>Related guide:</strong> <a href="is-the-new-york-pass-worth-it.html">Is the New York Pass worth it? What the name means</a></p>
-    </div>
-  </div>
-</section>
-
 
 ${pageNav({
   prev: { href: "attractions.html", label: "Things to do" },

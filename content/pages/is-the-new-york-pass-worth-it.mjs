@@ -1,98 +1,192 @@
-import { pageHero, sectionHead, table, callout, faq, newsletter, pageNav, img, metaItems, btn } from "../components.mjs";
+import { renderComparisonPage } from "../comparison-template.mjs";
+
+const faqItems = [
+  {
+    q: "Is the New York Pass worth it?",
+    a: "<p>Only if you will pay for roughly three or more attractions every day of the pass, on consecutive days. At list prices a three-day pass is $269, which is about $90 a day at the gate before you break even. For most first trips a fixed bundle such as CityPASS is cheaper.</p>",
+  },
+  {
+    q: "How much does the New York Pass cost?",
+    a: "<p>List prices for adults start at about $169 for one day and rise to about $429 for ten days: roughly $219 for two days, $269 for three, $319 for four, $359 for five and $399 for seven. Prices are dynamic and often discounted, so check the current rate.</p>",
+  },
+  {
+    q: "Is the New York Pass the same as the Go City All-Inclusive pass?",
+    a: "<p>Go City sells the New York Pass as its all-inclusive, day-based pass, so the two names describe the same style of product: one price per day-count, with entry to as many included attractions as you can fit in. Always buy from the operator's own site and check what your ticket says.</p>",
+  },
+  {
+    q: "Do the days on a New York Pass have to be consecutive?",
+    a: "<p>Yes. You choose a number of consecutive days, and each included attraction can be visited once. You can usually buy the pass in advance and activate it within a year, but once it starts the clock runs, so a rest day in the middle is paid for and wasted.</p>",
+  },
+  {
+    q: "What is a cheaper alternative to the New York Pass?",
+    a: "<p>For a first trip, CityPASS is $149 for adults (plus a $2 fee) for five attractions over nine days. Go City's Explorer pass starts at $89 for two choices and lets you pick the attractions at your own pace over 30 days. Our <a href=\"passes.html\">pass comparison</a> runs the numbers side by side.</p>",
+  },
+  {
+    q: "Should I check the attraction list before buying?",
+    a: "<p>Yes. Included attractions are subject to change, and some need a reservation even with the pass. Write down the five or six places you really want and confirm each one is on the current list before you pay.</p>",
+  },
+];
 
 export default {
   path: "is-the-new-york-pass-worth-it.html",
-  navSection: "plan",
+  navSection: "passes",
   bodyClass: "page-inner",
-  title: "Is the New York Pass Worth It? What the Name Means",
+  title: "Is the New York Pass Worth It? The Break-Even Maths",
   description:
-    "New York Pass is the old name for Go City's All-Inclusive pass. Compare CityPASS, Explorer, Essentials and All-Inclusive prices and when each pays off.",
-  priority: "0.85",
+    "Is the New York Pass worth it? List prices from $169 a day, how many paid attractions you need to break even, and when CityPASS or Go City Explorer is cheaper.",
+  priority: "0.8",
   changefreq: "monthly",
-  ogImage: "assets/img/manhattan-skyline-night.webp",
+  published: "2026-11-22",
+  updated: "2026-11-22",
+  ogImage: "assets/img/manhattan-skyline-dusk.webp",
   jsonLd: [
     {
-      "@context": "https://schema.org",
       "@type": "Article",
-      headline: "Is the New York Pass worth it?",
-      description: "A guide to the New York pass names, current prices and the break-even for each product.",
-      author: { "@type": "Organization", name: "NYCTrove" },
-      datePublished: "2026-11-19",
-      dateModified: "2026-11-19",
+      headline: "Is the New York Pass Worth It? The Break-Even Maths",
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a.replace(/<[^>]+>/g, "") },
+      })),
     },
   ],
-  render: () => `
-${pageHero({
-  image: img("manhattan-skyline-night.webp"),
-  alt: "The Manhattan skyline at night",
-  crumbs: [
-    { href: "/", label: "Home" },
-    { href: "passes.html", label: "Passes" },
-    { href: "is-the-new-york-pass-worth-it.html", label: "Is it worth it?" },
-  ],
-  eyebrowText: "Passes",
-  title: "Is the New York Pass worth it?",
-  lead: "First, the name: “New York Pass” is the old brand for what Go City now sells as its All-Inclusive pass. The current choice is between CityPASS, Go City Explorer, Essentials and All-Inclusive.",
-  meta: metaItems("CityPASS $151", "Explorer from $89", "All-Inclusive from $169", "Checked November 2026"),
-})}
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "The names", title: "What you are actually buying", lead: "Prices are adult starting prices, checked November 2026." })}
-    ${table({
-      caption: "New York pass products",
-      head: ["Product", "From", "How it works", "Best for"],
-      rows: [
-        ["CityPASS", "$149 + $2", "5 attractions from 10, 9 days", "Five expensive sights"],
-        ["Go City Explorer", "$89", "2–10 attraction choices", "Three or four paid sights"],
-        ["Go City Essentials", "$99", "1 observation deck + 2 attractions", "A deck and two museums"],
-        ["Go City All-Inclusive", "$169", "1–10 consecutive days, unlimited entry", "Heavy sightseeing days"],
+  render: () =>
+    renderComparisonPage({
+      verifiedDate: "22 November 2026",
+      verifiedScope: "Pass prices, validity rules and attraction prices",
+      heroImage: "manhattan-skyline-dusk.webp",
+      heroAlt: "The Manhattan skyline at dusk",
+      crumbs: [
+        { href: "index.html", label: "Home" },
+        { href: "passes.html", label: "Passes" },
+        { href: "is-the-new-york-pass-worth-it.html", label: "Is the New York Pass worth it?" },
       ],
-    })}
-    <p class="small muted" style="margin-top:1rem">The old “New York Pass” product is no longer sold under that name; Go City's All-Inclusive is its successor. Check the operator before buying — inclusions and prices change.</p>
-  </div>
-</section>
-
-<section class="section bg-paper-2">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Break-even", title: "The only question that matters", lead: "" })}
-    <div class="grid grid--2">
-      ${callout({ icon: "◆", title: "CityPASS wins for five", text: "Five expensive sights — Empire State, Top of the Rock, Edge, the 9/11 Museum and the Statue ferry — cost about $181 at the gate; CityPASS is about $151.", dark: false })}
-      ${callout({ icon: "◆", title: "All-Inclusive needs a busy day", text: "At $169 for one day, the all-inclusive pass only makes sense if you would genuinely pay for several sights that day. Most visitors do not.", dark: false })}
-    </div>
-    <p style="margin-top:1.2rem"><a class="btn" href="passes.html#calculator">Run your own list</a></p>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Practical", title: "How to decide in five minutes", lead: "" })}
-    <ul class="feature-list">
-      <li><span class="feature-list__num">01</span><div><h4>Write down the paid sights</h4><p>Only the ones you would visit without a pass. Free sights do not count towards the break-even.</p></div></li>
-      <li><span class="feature-list__num">02</span><div><h4>Add their gate prices</h4><p>Use our <a href="nyc-attraction-price-index.html">checked price data</a> for New York attractions, then compare with each pass price.</p></div></li>
-      <li><span class="feature-list__num">03</span><div><h4>Check the number of days</h4><p>An all-inclusive pass rewards two or more paid sights a day. If you plan one big sight per day, a fixed bundle is usually better.</p></div></li>
-      <li><span class="feature-list__num">04</span><div><h4>Do not buy before the list</h4><p>Buying a pass first and “using it up” is how people end up paying for attractions they never wanted.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Questions", title: "New York Pass questions", lead: "" })}
-    ${faq([
-      { q: "Does the New York Pass still exist?", a: "<p>Not as a separate product. Go City now sells the All-Inclusive pass, which is the successor to the old New York Pass brand.</p>" },
-      { q: "Is it worth it for three days?", a: "<p>Only if you would visit at least two paid attractions per day. For one or two big sights a day, CityPASS or Explorer usually wins.</p>" },
-      { q: "Is CityPASS better?", a: "<p>For five expensive attractions, usually yes. For three or four sights, Explorer can be cheaper. Run the numbers on your list.</p>" },
-    ])}
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${newsletter({ title: "One useful New York email a week", text: "Pass price changes and the occasional break-even worth knowing.", source: "is-new-york-pass-worth-it" })}
-  </div>
-</section>
-
-${pageNav({ prev: { href: "passes.html", label: "Passes compared" }, next: { href: "passes.html#calculator", label: "Calculator" } })}
-`,
+      eyebrowText: "Pass decision guide",
+      h1: "Is the New York Pass worth it?",
+      lead: "The New York Pass charges by the day and lets you into as many included attractions as you can fit in. That sounds generous, but it only pays off at a pace most visitors will not keep up. Here is the break-even maths.",
+      heroMeta: ["From about $169 a day", "Consecutive days only", "Each attraction once", "Prices checked November 2026"],
+      verdictTitle: "The short answer",
+      verdict:
+        "For most first trips, no. At about $90 a day on a three-day pass you need roughly three paid attractions every single day, and the days must run back to back. The New York Pass is worth considering only if you are a fast, museum-and-deck-heavy sightseer with a packed two- or three-day plan. If you want five big sights over a week, CityPASS ($149 plus a $2 fee) or a Go City Explorer pass is usually the cheaper route.",
+      facts: [
+        { label: "How it works", value: "Pay per day-count (1–10 days); enter as many included attractions as you like" },
+        { label: "List prices", value: "About $169 (1 day), $269 (3 days), $359 (5 days), $429 (10 days)" },
+        { label: "Rules", value: "Consecutive days; each attraction once; buy anytime and activate within a year" },
+        { label: "Break-even", value: "Roughly 5 to 13 paid entries at a $35 average, depending on the pass length" },
+        { label: "Cheaper alternatives", value: "CityPASS $149 + $2 for five; Go City Explorer from $89 for two choices" },
+      ],
+      introEyebrow: "What is being compared",
+      introTitle: "A day pass against paying at the gate",
+      introLead:
+        "The pass turns sightseeing into an all-you-can-visit ticket. The question is whether you can actually eat enough to beat the price of ordering à la carte.",
+      introParagraphs: [
+        "Go City sells the New York Pass as its all-inclusive, day-based product, in 1, 2, 3, 4, 5, 6, 7 and 10 day lengths with 100-plus attractions. You pick the number of days, tap in at each included attraction, and can visit each one once. Some attractions need a reservation, which the Go City app helps with.",
+        "The catch is the clock. Because the days are consecutive, a slow morning, a rain-soaked afternoon or a rest day still uses up what you paid for. Entry to a deck or a museum takes one to three hours once you add queueing and travel, so three or four entries in a day is already a tiring pace.",
+      ],
+      introImage: "manhattan-skyline-night.webp",
+      introImageAlt: "Lower Manhattan and the Brooklyn Bridge lit up at night across the water",
+      tableTitle: "How many paid entries you need to break even",
+      tableLead:
+        "List adult prices checked in November 2026, divided by an assumed average gate price. Our attraction price list runs from about $25 for the Statue of Liberty ferry to about $50 for the pricier decks, so $35 and $45 bracket a realistic mix.",
+      tableCaption: "Break-even entries for the New York Pass at $35 and $45 average gate prices",
+      tableHead: ["Pass length", "List price (adult)", "Entries at $35 average", "Entries at $45 average", "Per day to break even"],
+      tableRows: [
+        ["<strong>1 day</strong>", "About $169", "5", "4", "About $169"],
+        ["<strong>2 days</strong>", "About $219", "7", "5", "About $110"],
+        ["<strong>3 days</strong>", "About $269", "8", "6", "About $90"],
+        ["<strong>4 days</strong>", "About $319", "10", "8", "About $80"],
+        ["<strong>5 days</strong>", "About $359", "11", "8", "About $72"],
+        ["<strong>7 days</strong>", "About $399", "12", "9", "About $57"],
+        ["<strong>10 days</strong>", "About $429", "13", "10", "About $43"],
+      ],
+      chooseTitle: "Who the New York Pass suits",
+      chooseLead: "It works for a narrow kind of trip. Check yours against these.",
+      choices: [
+        {
+          kicker: "Consider it",
+          title: "A packed two- or three-day sightseer",
+          text: "If your plan is three paid sights a day, such as a deck, a museum and a cruise, for two or three consecutive days, the maths can work. Write the plan down and add up the gate prices before buying.",
+        },
+        {
+          kicker: "Consider it",
+          title: "A longer stay with heavy museum days",
+          text: "The longer passes lower the daily break-even to $43 to $72, but only if you actually use every day. Honest planners rarely do over seven or ten days.",
+        },
+        {
+          kicker: "Choose CityPASS",
+          title: "A first trip with a short list of big sights",
+          text: "CityPASS is $149 for adults plus a $2 fee for five attractions, about $30 each, and it runs for nine days rather than consecutive days. Our <a href=\"is-citypass-worth-it.html\">CityPASS guide</a> shows when it wins.",
+        },
+        {
+          kicker: "Choose Explorer",
+          title: "A relaxed trip with a mixed list",
+          text: "Go City's Explorer pass starts at $89 for two choices, tiers up to ten, and gives you 30 days after your first visit. That removes the consecutive-day pressure.",
+        },
+      ],
+      moneyTitle: "What it costs and how to buy",
+      moneyText:
+        "List adult prices are about $169 for one day, $219 for two, $269 for three, $319 for four, $359 for five, $399 for seven and $429 for ten, with child rates for ages 3 to 12. These are dynamic prices, and weekend and holiday dates can run higher than weekdays.",
+      bookingText:
+        "Buy from the operator's own site, then check the app for reservations. CityPASS also sells a three-choice C3 pass (from $109 for adults) and an all-inclusive C-All (from $259), listed on citypass.com in November 2026, so compare those before you commit to a day-based pass.",
+      official: {
+        url: "https://newyorkpass.com/",
+        label: "The New York Pass — official site",
+      },
+      tips: [
+        {
+          icon: "◷",
+          title: "Count the days you will really sightsee",
+          text: "If your plan has a rest day, a Broadway night or a slow Sunday, a consecutive-day pass is paying for time you will not use.",
+        },
+        {
+          icon: "◆",
+          title: "Confirm the big sights are on the list",
+          text: "Included attractions are subject to change. Check that each of your must-sees is on the current list, and whether it needs a reservation, before you pay.",
+        },
+        {
+          icon: "★",
+          title: "Price your own itinerary",
+          text: "Add up the gate prices for each day of your plan. If the total is not clearly above the pass price for that day, you do not need the pass.",
+        },
+      ],
+      relatedTitle: "Keep planning",
+      relatedLead: "The wider pass comparison and the deck guides that drive most of the maths.",
+      related: [
+        {
+          href: "passes.html",
+          image: "manhattan-skyline-dusk.webp",
+          alt: "The Manhattan skyline at dusk",
+          kicker: "Comparison",
+          title: "NYC passes compared",
+          text: "CityPASS, Go City and the New York Pass with a trip calculator.",
+          meta: "Pass guide",
+        },
+        {
+          href: "is-citypass-worth-it.html",
+          image: "esb-exterior.webp",
+          alt: "The Empire State Building rising above the streets of Midtown Manhattan",
+          kicker: "Decision",
+          title: "Is CityPASS worth it?",
+          text: "The break-even maths for five attractions over nine days.",
+          meta: "From $149",
+        },
+        {
+          href: "best-observation-deck-nyc.html",
+          image: "manhattan-skyline-night.webp",
+          alt: "The Manhattan skyline glowing at night",
+          kicker: "Comparison",
+          title: "Best observation deck in NYC",
+          text: "Which deck to pay for, if you only pay for one.",
+          meta: "5 decks compared",
+        },
+      ],
+      source: "is-the-new-york-pass-worth-it",
+      faqTitle: "New York Pass questions",
+      faq: faqItems,
+      prev: { href: "is-citypass-worth-it.html", label: "Is CityPASS worth it?" },
+      next: { href: "passes.html", label: "Pass comparison" },
+    }),
 };

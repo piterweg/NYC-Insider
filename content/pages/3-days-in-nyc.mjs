@@ -208,6 +208,16 @@ ${pageHero({
   </div>
 </section>
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="nyc-first-timer-mistakes.html">10 first-timer mistakes to avoid</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "itineraries.html", label: "All itineraries" },
   next: { href: "5-days-in-nyc.html", label: "5 days in NYC" },

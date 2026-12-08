@@ -32,6 +32,7 @@ export default {
     "Statue of Liberty and Ellis Island ferries: tickets from $25.50, the official operator, crown and pedestal access, security and the first-boat strategy.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/statue-of-liberty-sunset.webp",
   jsonLd: [
     {
@@ -142,6 +143,15 @@ export default {
       tipsImage: "statue-of-liberty-skyline.webp",
       tipsImageAlt: "The Statue of Liberty with the Lower Manhattan skyline behind it at sunset",
       nearby: [
+        {
+          href: "staten-island-ferry-guide.html",
+          image: "staten-island-ferry.webp",
+          alt: "The Staten Island Ferry at St. George Terminal",
+          kicker: "Free ride",
+          title: "Staten Island Ferry guide",
+          text: "The free 24-hour harbour ride, the best side to sit on and how to avoid ticket scams.",
+          meta: "Free",
+        },
         {
           href: "9-11-memorial.html",
           image: "911-memorial.webp",

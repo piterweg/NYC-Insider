@@ -11,6 +11,7 @@ export default {
     "Christmas in New York: the Rockefeller tree, Fifth Avenue windows, Bryant Park Winter Village and how to handle the busiest weeks of the year.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogImage: "assets/img/fifth-avenue-cab.webp",
   jsonLd: [
     {
@@ -124,6 +125,15 @@ export default {
       relatedTitle: "Keep the season going",
       relatedLead: "New Year's Eve follows immediately, and the seasonal calendar covers the rest of the year.",
       related: [
+        {
+          href: "rockefeller-christmas-tree-2026.html",
+          image: "midtown-aerial-night.webp",
+          alt: "Midtown Manhattan seen from above at night",
+          kicker: "Lit 2 December",
+          title: "Rockefeller Christmas tree 2026",
+          text: "Lighting date, whether you need tickets and how to see the tree without the crowds.",
+          meta: "Seasonal guide",
+        },
         {
           href: "christmas-markets-nyc.html",
           image: "grand-central.webp",

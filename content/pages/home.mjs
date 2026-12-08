@@ -286,7 +286,7 @@ ${heroHome({
       ${card({
         kicker: "Tickets",
         title: `<a href="passes.html">Which NYC pass is worth it</a>`,
-        text: "CityPASS and Go City passes compared — with the maths for a 3, 5 and 7 day trip.",
+        text: "CityPASS, Go City and New York Pass compared — with the maths for a 3, 5 and 7 day trip.",
       })}
       ${card({
         kicker: "Money",

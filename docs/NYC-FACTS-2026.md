@@ -12,10 +12,10 @@ date-based; always write "from $X" and tell readers to confirm. Full detail and 
   Valid 9 days from first use; reservations required at most sites.
 - **Go City Explorer Pass** — from $89 for 2 choices, tiers up to 10 (~$89–$300).
   2–10 of 101 attractions; buy anytime, activate within 1 year, then 30 days to use.
-- **Go City All-Inclusive** — from $169 (1 day) to ~$500 (10 days); unlimited entry to
+- **Go City All-Inclusive** — from $169 (1 day) to ~$429 (10 days) list; list prices ~$169/$219/$269/$319/$359/$399/$429 for 1/2/3/4/5/7/10 days; (verified 22 Nov 2026); unlimited entry to
   101 attractions on consecutive days.
 - **Go City Essentials** — from $99: 1 observation deck + 2 attractions from 15.
-- **New York Pass** — from $89, 1–10 day tiers (~$100–$400), 100+ attractions, consecutive days.
+- **New York Pass** — the brand name Go City uses for its All-Inclusive pass (same product, same prices: from $169 for 1 day to ~$429 for 10); 100+ attractions, consecutive days, activate within 1 year of purchase. (Corrected 22 Nov 2026: "from $89" is the Explorer pass.)
 - All operators use dynamic pricing; weekend/holiday dates run 20–40% higher.
 
 ## Transit & airports
@@ -135,3 +135,11 @@ Carbone (Greenwich Village, red-sauce revival); Keens Steakhouse (mutton chop); 
   retail market, Mike's Deli, Zero Otto Nove).
 - Staten Island: St. George (ferry, museum, Empire Outlets), Snug Harbor (83-acre arts
   campus, Chinese Scholar's Garden), free ferry with the best Statue of Liberty view.
+
+## Verified 22 Nov 2026 (added with the new articles)
+
+- **Met**: $30 adult / $22 senior / $17 student; under 12 free; closed Wednesdays, Thanksgiving, 25 Dec, 1 Jan, first Monday in May; Sun–Tue & Thu 10–5, Fri–Sat 10–9. Cantor Roof Garden Bar closed during Tang Wing construction (not seasonal).
+- **MoMA**: $30 / $22 / $17; 16 and under free; Mon–Thu & Sat–Sun 10:30–5:30, Fri 10:30–8:30; open daily except Thanksgiving and 25 Dec; UNIQLO Friday Nights free for NY State residents 5:30–8:30pm (reserve). MoMA PS1 free for everyone.
+- **Staten Island Ferry**: free, 24/7, ~25 min, ~5.2 miles; Whitehall Terminal (4 South St) to St. George (1 Bay St); every 15–20 min at weekday rush, ~30 min otherwise. NYC Ferry is separate, $5.00 one way.
+- **Rockefeller tree 2026**: 76-ft Norway spruce from West Edmeston NY; arrived 7 Nov; lit Wed 2 Dec (NBC broadcast, official site gives 7–10pm ET); no public tickets for the ceremony; on display reported through 9 Jan 2027; Swarovski star (Libeskind) ~3M crystals.
+- **CityPASS** (citypass.com): adult $149 + $2 fee (5 attractions); also C3 from $109 (3 choices) and C-All from $259 (13+).

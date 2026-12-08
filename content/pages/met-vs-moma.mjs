@@ -1,100 +1,193 @@
-import { pageHero, sectionHead, table, callout, faq, newsletter, pageNav, img, metaItems, eyebrow, btn } from "../components.mjs";
+import { renderComparisonPage } from "../comparison-template.mjs";
+
+const faqItems = [
+  {
+    q: "Is the Met or MoMA better for a first visit to New York?",
+    a: "<p>For most first-timers the Met is the safer single choice because it is broad enough to suit almost any taste. MoMA is the better choice if modern and contemporary art is the reason you are going, and it is the shorter visit.</p>",
+  },
+  {
+    q: "How much do the Met and MoMA cost?",
+    a: "<p>Adult admission is $30 at both. Over-65s pay $22 and students $17 at both. Children under 12 are free at the Met, and visitors aged 16 and under are free at MoMA. Prices can change, so confirm on each museum's site before you go.</p>",
+  },
+  {
+    q: "Which museum is closed on Wednesdays?",
+    a: "<p>The Met is closed every Wednesday, as well as on Thanksgiving, 25 December, 1 January and the first Monday in May. MoMA is open every day except Thanksgiving and Christmas, so it is the one to plan for a Wednesday.</p>",
+  },
+  {
+    q: "Is MoMA free on Friday evenings?",
+    a: "<p>Only for New York State residents. UNIQLO Friday Nights give residents free admission from 5:30 to 8:30pm, with tickets reserved in advance and proof of residency. Everyone else pays the normal $30, and Friday evening is one of the busiest times of the week.</p>",
+  },
+  {
+    q: "Can I do the Met and MoMA on the same day?",
+    a: "<p>You can, but it is a heavy day. Together they need five to seven hours of gallery time, and they are on opposite sides of Central Park's southern end. Most people enjoy both more on separate days, or pair one museum with a walk in the park.</p>",
+  },
+  {
+    q: "Does CityPASS include the Met or MoMA?",
+    a: "<p>Neither museum is among the ten attractions on the standard CityPASS list. If museums are your priority, compare the pass against paying at the door on our <a href=\"passes.html\">pass comparison</a>.</p>",
+  },
+];
 
 export default {
   path: "met-vs-moma.html",
-  navSection: "things-to-do",
+  navSection: "attractions",
   bodyClass: "page-inner",
   title: "The Met vs MoMA: Which Museum Should You Visit?",
   description:
-    "The Met or MoMA? Both cost $30, but they offer very different days. Compare collection, scale, time needed and which one suits a short New York trip.",
+    "The Met or MoMA? Compare prices, hours, time needed, Wednesday and Friday rules and which museum suits your trip, with a clear verdict for each visitor.",
   priority: "0.8",
   changefreq: "monthly",
+  published: "2026-11-22",
+  updated: "2026-11-22",
   ogImage: "assets/img/met-museum.webp",
   jsonLd: [
     {
-      "@context": "https://schema.org",
       "@type": "Article",
-      headline: "The Met vs MoMA: which museum should you visit?",
-      description: "A practical comparison of the Metropolitan Museum of Art and MoMA for a New York trip.",
-      author: { "@type": "Organization", name: "NYCTrove" },
-      datePublished: "2026-11-19",
-      dateModified: "2026-11-19",
+      headline: "The Met vs MoMA: Which Museum Should You Visit?",
+    },
+    {
+      "@type": "FAQPage",
+      mainEntity: faqItems.map((item) => ({
+        "@type": "Question",
+        name: item.q,
+        acceptedAnswer: { "@type": "Answer", text: item.a.replace(/<[^>]+>/g, "") },
+      })),
     },
   ],
-  render: () => `
-${pageHero({
-  image: img("met-museum.webp"),
-  alt: "The Metropolitan Museum of Art on Fifth Avenue",
-  crumbs: [
-    { href: "/", label: "Home" },
-    { href: "attractions.html", label: "Attractions" },
-    { href: "met-vs-moma.html", label: "Met vs MoMA" },
-  ],
-  eyebrowText: "Museums",
-  title: "The Met or MoMA?",
-  lead: "Both cost about $30 for an adult ticket. The choice is not about price — it is about whether you want five thousand years of art or the last century of it.",
-  meta: metaItems("$30 each", "Half-day vs full-day", "Checked November 2026"),
-})}
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Side by side", title: "Two very different museums", lead: "Prices are adult general admission, checked November 2026." })}
-    ${table({
-      caption: "The Met vs MoMA",
-      head: ["", "The Met", "MoMA"],
-      rows: [
-        ["Adult admission", "$30", "$30"],
-        ["Collection", "5,000 years, global", "Modern and contemporary, 1880s onward"],
-        ["Size", "Huge — pick two or three wings", "Manageable in three to four hours"],
-        ["Time needed", "Half a day to a full day", "Three to four hours"],
-        ["Location", "Fifth Avenue at 82nd Street", "53rd Street, Midtown"],
-        ["Best for", "Ancient Egypt, European painting, American art", "Van Gogh, Warhol, design and photography"],
-        ["Free entry", "Pay-what-you-wish for NY residents", "Under-16s free"],
+  render: () =>
+    renderComparisonPage({
+      verifiedDate: "22 November 2026",
+      verifiedScope: "Admission prices, opening hours and free-entry rules",
+      heroImage: "met-museum.webp",
+      heroAlt: "The limestone facade of the Metropolitan Museum of Art on Fifth Avenue",
+      crumbs: [
+        { href: "index.html", label: "Home" },
+        { href: "attractions.html", label: "Things to Do" },
+        { href: "met-vs-moma.html", label: "The Met vs MoMA" },
       ],
-    })}
-    <p class="small muted" style="margin-top:1rem">Hours and admission rules change; check each museum's site for the day you visit.</p>
-  </div>
-</section>
-
-<section class="section bg-paper-2">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Choose", title: "Pick by the day you want", lead: "" })}
-    <div class="grid grid--2">
-      ${callout({ icon: "◆", title: "Choose the Met if…", text: "You want the big, once-in-a-lifetime museum day: Egyptian temple, European masters, roof views and a walk in Central Park afterwards.", dark: false })}
-      ${callout({ icon: "◆", title: "Choose MoMA if…", text: "You have half a day and want modern art without museum fatigue: Van Gogh, Warhol, photography and design in a compact building.", dark: false })}
-    </div>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Practical", title: "What to know before you go", lead: "" })}
-    <ul class="feature-list">
-      <li><span class="feature-list__num">01</span><div><h4>Do not try to “do” the Met in two hours</h4><p>It is one of the largest museums in the world. Pick two or three wings and accept that you will not see everything.</p></div></li>
-      <li><span class="feature-list__num">02</span><div><h4>Book timed entry</h4><p>Both museums use timed tickets at busy periods. Book the first slot of the day for quieter galleries.</p></div></li>
-      <li><span class="feature-list__num">03</span><div><h4>Check what is closed</h4><p>Galleries rotate and some wings close for construction. Check the current closures before buying a ticket.</p></div></li>
-      <li><span class="feature-list__num">04</span><div><h4>Combine with the neighbourhood</h4><p>The Met pairs with Central Park; MoMA pairs with Midtown and Rockefeller Center.</p></div></li>
-    </ul>
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${sectionHead({ eyebrowText: "Questions", title: "Met vs MoMA questions", lead: "" })}
-    ${faq([
-      { q: "Is the Met or MoMA better for a first trip?", a: "<p>The Met for scale and range; MoMA if you have half a day and prefer modern art. First-time visitors often choose the Met.</p>" },
-      { q: "Can I do both in one day?", a: "<p>You can, but it is a long day. Two or three hours at each is a taster, not a proper visit.</p>" },
-      { q: "Which is cheaper?", a: "<p>Both are $30 for adults. The Met has pay-what-you-wish admission for New York residents; MoMA is free for under-16s.</p>" },
-    ])}
-  </div>
-</section>
-
-<section class="section">
-  <div class="container">
-    ${newsletter({ title: "One useful New York email a week", text: "Museum openings, closures and the odd quiet hour worth planning around.", source: "met-vs-moma" })}
-  </div>
-</section>
-
-${pageNav({ prev: { href: "attractions.html", label: "Attractions" }, next: { href: "moma.html", label: "MoMA guide" } })}
-`,
+      eyebrowText: "Museum comparison",
+      h1: "The Met or MoMA?",
+      lead: "New York's two best-known art museums cost the same and sit a short ride apart, but they are very different visits. Here is how they compare on collection, time, hours and the rules that catch visitors out.",
+      heroMeta: ["$30 adult at both", "Met closed Wednesdays", "MoMA open late Fridays", "Prices checked November 2026"],
+      verdictTitle: "The short answer",
+      verdict:
+        "Choose the Met if you want one museum to fill half a day, with everything from ancient Egypt to European painting under one roof. Choose MoMA if you want the modern icons, such as Van Gogh's The Starry Night, Warhol's soup cans and Picasso's Demoiselles d'Avignon, in a more compact visit of about three hours. Admission is $30 for adults at both, so the real decision is time and interest, and one practical rule: the Met is closed on Wednesdays, while MoMA is open every day except Thanksgiving and Christmas.",
+      facts: [
+        { label: "The Met", value: "$30 adult, $22 over 65, $17 students; under 12 free" },
+        { label: "MoMA", value: "$30 adult, $22 over 65, $17 students; 16 and under free" },
+        { label: "Closed", value: "Met: every Wednesday, Thanksgiving, 25 Dec, 1 Jan and the first Monday in May. MoMA: Thanksgiving and 25 Dec only" },
+        { label: "Late nights", value: "Met until 9pm Friday and Saturday; MoMA until 8:30pm on Fridays" },
+        { label: "Time needed", value: "Met 3–4 hours; MoMA 2.5–3.5 hours" },
+      ],
+      introEyebrow: "What is being compared",
+      introTitle: "One encyclopaedic museum, one focused one",
+      introLead:
+        "The Met on Fifth Avenue is the city's largest art museum and covers thousands of years of art. MoMA on West 53rd Street concentrates on modern and contemporary work and is far easier to finish in a single visit.",
+      introParagraphs: [
+        "At the Met the problem is choosing. The collection runs from ancient Egyptian art, including the Temple of Dendur, to European painting and beyond, so the best visits pick two or three departments and leave the rest. A single general-admission ticket also covers the Met Cloisters, the medieval branch in Fort Tryon Park, so check how long your ticket is valid before you plan an uptown trip.",
+        "MoMA is easier to hold in your head. Its best-known paintings are concentrated on one main floor, and a first visit can be done in two and a half to three and a half hours. The trade-off is crowding: the most famous rooms fill quickly, particularly at weekends and on Friday evenings. MoMA PS1 in Queens is a separate museum and is free for everyone.",
+      ],
+      introImage: "moma-museum.webp",
+      introImageAlt: "The facade of the Museum of Modern Art on West 53rd Street",
+      tableTitle: "Cost, hours and timing, side by side",
+      tableLead:
+        "Prices are standard adult rates checked in November 2026. Both museums can change prices and hours, so confirm on the official sites.",
+      tableCaption: "Comparison of the Metropolitan Museum of Art and the Museum of Modern Art",
+      tableHead: ["", "The Metropolitan Museum of Art", "MoMA"],
+      tableRows: [
+        ["<strong>Adult admission</strong>", "$30", "$30"],
+        ["<strong>Concessions</strong>", "$22 over 65; $17 students; under 12 free", "$22 over 65; $17 students; 16 and under free"],
+        ["<strong>Free or pay-what-you-wish</strong>", "Pay what you wish for New York State residents, and for NY, NJ and CT students", "Free Friday evenings (5:30–8:30pm) for New York State residents only; reserve ahead"],
+        ["<strong>Opening hours</strong>", "Sun–Tue and Thu 10am–5pm; Fri–Sat 10am–9pm", "Mon–Thu and Sat–Sun 10:30am–5:30pm; Fri 10:30am–8:30pm"],
+        ["<strong>Closed</strong>", "Every Wednesday; Thanksgiving; 25 Dec; 1 Jan; first Monday in May", "Thanksgiving and 25 Dec"],
+        ["<strong>Time needed</strong>", "3–4 hours for a selective visit", "2.5–3.5 hours"],
+        ["<strong>Nearest subway</strong>", "86 St (4/5/6), then walk west to Fifth Avenue", "5 Av/53 St (E/M); 47–50 Sts–Rockefeller Center (B/D/F/M)"],
+        ["<strong>Choose it if</strong>", "You want breadth and a full half day", "You want the modern highlights in a shorter visit"],
+      ],
+      chooseTitle: "Which one fits your trip",
+      chooseLead: "Decide by the time you have and the art you would regret missing.",
+      choices: [
+        {
+          kicker: "Choose the Met",
+          title: "You have half a day and broad tastes",
+          text: "It rewards a plan: pick two or three departments, take a long lunch break and stop before you are tired. On Fridays and Saturdays it stays open until 9pm, which makes an early-evening visit easier. Remember that it is closed on Wednesdays.",
+        },
+        {
+          kicker: "Choose MoMA",
+          title: "You want the modern highlights",
+          text: "If Van Gogh, Picasso and Warhol are on your list, MoMA is the more efficient visit. Go on a weekday soon after the 10:30am opening, and avoid Friday evenings unless you are a New York State resident using the free tickets.",
+        },
+        {
+          kicker: "Choose both",
+          title: "You love museums and have two days",
+          text: "Do them on separate days: the Met on a Thursday to Tuesday, MoMA on any day including a Wednesday. At $30 each, the pair costs about $60 at the door before any concessions.",
+        },
+        {
+          kicker: "Neither",
+          title: "You have a short trip and want something free",
+          text: "Central Park is next door to the Met and costs nothing. Our <a href=\"free-things-to-do-nyc.html\">free things to do</a> guide has the museums with free or pay-what-you-wish hours.",
+        },
+      ],
+      moneyTitle: "What it costs and how to book",
+      moneyText:
+        "Both museums charge $30 for adults. Concessions are $22 for over-65s and $17 for students at each, with children free at the age limits above. New York State residents have the best deal: pay-what-you-wish at the Met and free Friday evenings at MoMA.",
+      bookingText:
+        "Book MoMA tickets online in advance, especially for Friday evenings and weekends. At the Met, tickets are available online and at the door, and pay-what-you-wish admission for eligible visitors needs proof of residency or student status. Neither museum is part of the standard CityPASS, so compare the pass on our <a href=\"passes.html\">pass guide</a> only if you also want its other attractions.",
+      official: {
+        url: "https://www.moma.org/visit/",
+        label: "MoMA — official visit page",
+      },
+      tips: [
+        {
+          icon: "◷",
+          title: "Wednesday decides it",
+          text: "If your only free day is a Wednesday, the choice is made for you: the Met is closed and MoMA is open.",
+        },
+        {
+          icon: "◆",
+          title: "Free Friday is for residents",
+          text: "MoMA's free Friday evenings are limited to New York State residents, with advance tickets and proof of residency. Visitors from elsewhere should budget for the standard $30.",
+        },
+        {
+          icon: "★",
+          title: "Do not plan around the Met's roof",
+          text: "The Cantor Roof Garden Bar is closed during construction of the new Tang Wing, so do not build a visit around a rooftop drink there.",
+        },
+      ],
+      relatedTitle: "Keep planning",
+      relatedLead: "The full guides to each museum, plus the pass and free-entry options.",
+      related: [
+        {
+          href: "met-museum.html",
+          image: "met-museum.webp",
+          alt: "The limestone facade of the Metropolitan Museum of Art on Fifth Avenue",
+          kicker: "Museum",
+          title: "The Met",
+          text: "Hours, tickets, the Cloisters and how to pick your galleries.",
+          meta: "$30 adult",
+        },
+        {
+          href: "moma.html",
+          image: "moma-museum.webp",
+          alt: "The facade of the Museum of Modern Art on West 53rd Street",
+          kicker: "Museum",
+          title: "MoMA",
+          text: "The modern collection, Friday evenings and the quietest times to go.",
+          meta: "$30 adult",
+        },
+        {
+          href: "free-things-to-do-nyc.html",
+          image: "central-park-bow-bridge.webp",
+          alt: "Bow Bridge in Central Park",
+          kicker: "Free",
+          title: "Free things to do in NYC",
+          text: "Free and pay-what-you-wish museums, parks and views.",
+          meta: "Budget guide",
+        },
+      ],
+      source: "met-vs-moma",
+      faqTitle: "Met vs MoMA questions",
+      faq: faqItems,
+      prev: { href: "attractions.html", label: "Things to do" },
+      next: { href: "moma.html", label: "MoMA" },
+    }),
 };

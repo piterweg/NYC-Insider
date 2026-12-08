@@ -20,6 +20,7 @@ export default {
     "The best free things to do in New York: the Staten Island Ferry, Central Park, the High Line, free museum days and concerts — with exact times and practical notes.",
   priority: "0.8",
   changefreq: "monthly",
+  updated: "2026-11-22",
   ogType: "article",
   ogImage: "assets/img/brooklyn-bridge-skyline.webp",
   jsonLd: [
@@ -97,7 +98,7 @@ ${pageHero({
 
       <h2 id="staten-island-ferry">1. The Staten Island Ferry</h2>
       <p>The single best free experience in New York, and it runs all day and all night. The ferry leaves Whitehall Terminal in Lower Manhattan roughly every 30 minutes, crosses in about 25 minutes and returns for nothing at all. On the way out you get the Statue of Liberty off the starboard side and the Lower Manhattan skyline behind you; on the way back, the whole harbour lines up like a stage set.</p>
-      <p>Stand outside at the back of the boat rather than in the cabin. Avoid weekday rush hours, when the ferry is full of commuters. A round trip takes about an hour if you stay on board, or two hours if you get off at St. George and walk past the ballpark.</p>
+      <p>Stand outside at the back of the boat rather than in the cabin. Avoid weekday rush hours, when the ferry is full of commuters. A round trip takes about an hour if you stay on board, or two hours if you get off at St. George and walk past the ballpark. Our <a href="staten-island-ferry-guide.html">Staten Island Ferry guide</a> has the timetable, the best side to sit on and the ticket scams to ignore.</p>
 
       <h2 id="central-park">2. Central Park</h2>
       <p>The classic first visit is the southern end: enter at Grand Army Plaza and work north through the Pond, the Mall and Bethesda Terrace to Bow Bridge and the Ramble — a two-hour loop with the city's best people-watching.</p>
@@ -280,6 +281,16 @@ ${pageHero({
     })}
   </div>
 </section>
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="unique-nyc-experiences.html">Unique New York experiences, free and paid</a></li></ul>
+    </div>
+  </div>
+</section>
+
 
 ${pageNav({
   prev: { href: "journal.html", label: "The Journal" },

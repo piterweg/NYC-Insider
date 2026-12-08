@@ -38,7 +38,7 @@ ${pageHero({
         )
         .join("")}
     </div>
-    ${verifiedNote()}
+    ${verifiedNote({ date: d.verifiedDate, scope: d.verifiedScope })}
   </div>
 </section>
 
