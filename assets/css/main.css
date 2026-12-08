@@ -3427,10 +3427,18 @@ body.search-open {
 
 /* Header dropdown menus */
 .main-nav__item { position: relative; }
+.main-nav__item.has-sub::after {
+  content: "";
+  position: absolute;
+  left: -0.6rem;
+  right: -0.6rem;
+  top: 100%;
+  height: 1.2rem;
+}
 .main-nav__caret { display: inline-block; margin-left: 0.35rem; font-size: 0.6rem; color: var(--brass); transform: translateY(-1px); }
 .main-nav__sub {
   position: absolute;
-  top: calc(100% + 0.9rem);
+  top: calc(100% + 0.55rem);
   left: 50%;
   transform: translateX(-50%);
   min-width: 240px;
