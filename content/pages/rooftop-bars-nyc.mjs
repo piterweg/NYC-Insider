@@ -69,6 +69,26 @@ ${pageHero({
 
 <section class="section">
   <div class="container">
+    ${sectionHead({ eyebrowText: "Shortlist", title: "Named rooftops to check", lead: "A starting shortlist, not a ranking. Confirm the current season, hours and dress code on each venue's own site before booking." })}
+    ${table({
+      caption: "Rooftop bars worth checking",
+      head: ["Venue", "Area", "Style", "Official site"],
+      rows: [
+        ["230 Fifth", "Flatiron", "Large indoor/outdoor rooftop, winter igloos", "<a href='https://230-fifth.com/' rel='nofollow noopener' target='_blank'>230-fifth.com</a>"],
+        ["The Skylark", "Midtown", "Indoor lounge with skyline views", "<a href='https://www.theskylarknyc.com/' rel='nofollow noopener' target='_blank'>theskylarknyc.com</a>"],
+        ["Westlight", "Williamsburg", "Rooftop at The William Vale, Manhattan skyline", "<a href='https://www.thewilliamvale.com/dining/westlight/' rel='nofollow noopener' target='_blank'>thewilliamvale.com</a>"],
+        ["Harriet's Rooftop", "Brooklyn Heights", "Rooftop at 1 Hotel Brooklyn Bridge", "<a href='https://www.1hotels.com/brooklyn-bridge/taste/harriets-rooftop' rel='nofollow noopener' target='_blank'>1hotels.com</a>"],
+        ["Mr Purple", "Lower East Side", "Rooftop lounge with a pool and skyline views", "<a href='https://www.mrpurplenyc.com/' rel='nofollow noopener' target='_blank'>mrpurplenyc.com</a>"],
+        ["Ophelia", "Midtown East", "Rooftop lounge at the Beekman Tower", "<a href='https://opheliany.getbento.com/' rel='nofollow noopener' target='_blank'>opheliany.com</a>"],
+        ["Le Bain", "Meatpacking District", "Rooftop bar and club at The Standard", "<a href='https://www.standardhotels.com/new-york/features/le-bain' rel='nofollow noopener' target='_blank'>standardhotels.com</a>"],
+      ],
+    })}
+    <p class="small muted" style="margin-top:1rem">Status checked against official sites in December 2026. Venues change names, seasons and policies; this is a shortlist, not a guarantee.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
     ${sectionHead({ eyebrowText: "Practical", title: "How not to waste the evening", lead: "" })}
     <div class="grid grid--2">
       ${callout({ icon: "◆", title: "Go for the light, not the name", text: "Sunset slots are the most expensive and most crowded. A 4pm or 9pm table often gives the same view with less pressure.", dark: false })}
