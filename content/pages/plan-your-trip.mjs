@@ -377,6 +377,7 @@ ${pageHero({
             <li><a href="nyc-safety.html">Is New York safe? A practical guide</a></li>
             <li><a href="tipping-in-nyc.html">Tipping in NYC: how much to leave</a></li>
             <li><a href="solo-trip-nyc.html">Solo trip to New York: a practical guide</a></li>
+            <li><a href="romantic-nyc-getaway.html">Romantic New York: 12 ideas for couples</a></li>
           </ul>
         </div>
       </div>
