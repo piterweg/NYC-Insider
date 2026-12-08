@@ -421,6 +421,16 @@ ${ctaBand({
 </section>
 
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="manhattan-walking-tours.html">Walking tours of Manhattan: guided vs self-guided</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "itineraries.html", label: "Itineraries" },
   next: { href: "passes.html", label: "Passes compared" },

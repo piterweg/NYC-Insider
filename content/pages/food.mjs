@@ -298,6 +298,16 @@ ${ctaBand({
 </section>
 
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="nyc-street-food-guide.html">NYC street food guide: what to eat and where</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "staten-island.html", label: "Staten Island" },
   next: { href: "journal.html", label: "The Journal" },

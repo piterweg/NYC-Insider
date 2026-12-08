@@ -41,11 +41,11 @@ Checked against the live page inventory on 8 December 2026. Each cluster points 
 
 | Intent | Keywords | Target page |
 |---|---|---|
-| Food | best food experiences in nyc, nyc street food tour | `food.html`, `cheap-eats-nyc.html`, `best-pizza-nyc.html`, `best-bagels-nyc.html` |
+| Food | best food experiences in nyc, nyc street food tour | `nyc-street-food-guide.html` **NEW**, `food.html`, `cheap-eats-nyc.html`, `best-pizza-nyc.html`, `best-bagels-nyc.html` |
 | Theatre | broadway show experience | `broadway-guide.html` |
 | Art | art museums in new york | `met-museum.html`, `moma.html`, `met-vs-moma.html` |
 | Neighbourhoods | iconic neighborhoods in nyc, brooklyn hidden spots | `neighbourhoods.html`, `west-village.html`, `dumbo.html`, `williamsburg.html`, `harlem.html`, `soho.html` |
-| Walking | walking tours of manhattan | `manhattan.html`, `high-line.html`, `central-park.html` |
+| Walking | walking tours of manhattan | `manhattan-walking-tours.html` **NEW**, `manhattan.html`, `high-line.html`, `central-park.html` |
 | Rooftops | rooftop bars with a view nyc | `rooftop-bars-nyc.html` **NEW** |
 
 ## 5. Practical planning

@@ -358,6 +358,16 @@ ${ctaBand({
   })}`,
 })}
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="manhattan-walking-tours.html">Walking tours of Manhattan: guided vs self-guided</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "boroughs.html", label: "All boroughs" },
   next: { href: "food.html", label: "Where to eat" },

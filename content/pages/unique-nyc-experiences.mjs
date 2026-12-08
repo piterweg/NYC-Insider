@@ -98,6 +98,17 @@ ${pageHero({
   </div>
 </section>
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="nyc-street-food-guide.html">Street food guide: where to eat cheaply</a></li>
+      <li><a href="manhattan-walking-tours.html">Walking tours of Manhattan</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({ prev: { href: "attractions.html", label: "Attractions" }, next: { href: "free-things-to-do-nyc.html", label: "Free things to do" } })}
 `,
 };

@@ -309,6 +309,16 @@ ${ctaBand({
   })}`,
 })}
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="nyc-street-food-guide.html">Street food guide: five neighbourhoods worth a crawl</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "best-pizza-nyc.html", label: "Best pizza in NYC" },
   next: { href: "best-bagels-nyc.html", label: "Best bagels in NYC" },
