@@ -15,11 +15,67 @@ export const site = {
 
   // Primary navigation. `id` is used to highlight the current section.
   nav: [
-    { id: "itineraries", label: "Itineraries", href: "itineraries.html" },
-    { id: "boroughs", label: "Boroughs", href: "boroughs.html" },
-    { id: "attractions", label: "Things to Do", href: "attractions.html" },
-    { id: "passes", label: "Passes", href: "passes.html" },
-    { id: "plan", label: "Plan Your Trip", href: "plan-your-trip.html" },
+    {
+      id: "itineraries",
+      label: "Itineraries",
+      href: "itineraries.html",
+      sub: [
+        { label: "1 day in NYC", href: "1-day-in-nyc.html" },
+        { label: "2 days in NYC", href: "2-days-in-nyc.html" },
+        { label: "3 days in NYC", href: "3-days-in-nyc.html" },
+        { label: "5 days in NYC", href: "5-days-in-nyc.html" },
+        { label: "7 days in NYC", href: "7-days-in-nyc.html" },
+        { label: "Day trips", href: "day-trips.html" },
+      ],
+    },
+    {
+      id: "boroughs",
+      label: "Boroughs",
+      href: "boroughs.html",
+      sub: [
+        { label: "Manhattan", href: "manhattan.html" },
+        { label: "Brooklyn", href: "brooklyn.html" },
+        { label: "Queens", href: "queens.html" },
+        { label: "The Bronx", href: "bronx.html" },
+        { label: "Staten Island", href: "staten-island.html" },
+      ],
+    },
+    {
+      id: "attractions",
+      label: "Things to Do",
+      href: "attractions.html",
+      sub: [
+        { label: "Attractions", href: "attractions.html" },
+        { label: "Unique experiences", href: "unique-nyc-experiences.html" },
+        { label: "Food & drink", href: "food.html" },
+        { label: "Free things to do", href: "free-things-to-do-nyc.html" },
+        { label: "Broadway", href: "broadway-guide.html" },
+        { label: "Observation decks", href: "best-observation-deck-nyc.html" },
+      ],
+    },
+    {
+      id: "passes",
+      label: "Passes",
+      href: "passes.html",
+      sub: [
+        { label: "Compare passes", href: "passes.html" },
+        { label: "Is CityPASS worth it?", href: "is-citypass-worth-it.html" },
+        { label: "Is the New York Pass worth it?", href: "is-the-new-york-pass-worth-it.html" },
+        { label: "Budget guide", href: "budget.html" },
+      ],
+    },
+    {
+      id: "plan",
+      label: "Plan Your Trip",
+      href: "plan-your-trip.html",
+      sub: [
+        { label: "When to visit", href: "when-to-visit.html" },
+        { label: "Weather", href: "weather.html" },
+        { label: "Getting around", href: "getting-around.html" },
+        { label: "Where to stay", href: "where-to-stay.html" },
+        { label: "Interactive map", href: "map.html" },
+      ],
+    },
     { id: "journal", label: "Journal", href: "journal.html" },
   ],
 

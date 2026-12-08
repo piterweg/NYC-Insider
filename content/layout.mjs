@@ -177,12 +177,17 @@ ${safeJson(jsonLd)}
 function header(page) {
   const current = page.navSection || "";
   const links = site.nav
-    .map(
-      (item) =>
-        `<li><a class="main-nav__link" href="${abs(item.href)}"${
+    .map((item) => {
+      const sub = Array.isArray(item.sub) && item.sub.length
+        ? `<ul class="main-nav__sub">${item.sub
+            .map((child) => `<li><a href="${abs(child.href)}">${child.label}</a></li>`)
+            .join("")}</ul>`
+        : "";
+      return `<li class="main-nav__item${sub ? " has-sub" : ""}">
+        <a class="main-nav__link" href="${abs(item.href)}"${
           item.id === current ? ' aria-current="page"' : ""
-        }>${item.label}</a></li>`
-    )
+        }>${item.label}${sub ? '<span class="main-nav__caret" aria-hidden="true">▾</span>' : ""}</a>${sub}</li>`;
+    })
     .join("");
 
   const mobileLinks = [
@@ -264,6 +269,8 @@ function footer() {
     <button class="btn btn--sm" type="button" data-consent-choice="granted">Accept</button>
   </div>
 </div>
+
+<a class="mobile-cta" href="/plan-your-trip.html">Start planning</a>
 
 <div class="search-overlay" data-search-overlay hidden>
   <div class="search-panel" role="dialog" aria-modal="true" aria-label="Search NYCTrove">
