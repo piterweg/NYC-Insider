@@ -254,6 +254,7 @@ export function sectionStrip({ active = "" } = {}) {
     { count: "7", label: "itineraries", href: "itineraries.html" },
     { count: "5", label: "boroughs", href: "boroughs.html" },
     { count: "14", label: "attractions", href: "attractions.html" },
+    { count: "5", label: "passes", href: "passes.html" },
     { count: "12", label: "months", href: "when-to-visit.html" },
     { count: "20+", label: "guides", href: "journal.html" },
     { count: "1", label: "map", href: "map.html" },
