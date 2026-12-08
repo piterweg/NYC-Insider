@@ -37,7 +37,7 @@
   href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap"
   rel="stylesheet"
 />
-<link rel="stylesheet" href="/assets/css/main.css?v=91ca008701" />
+<link rel="stylesheet" href="/assets/css/main.css?v=a07da519bd" />
 <script>document.documentElement.classList.remove("no-js");</script>
 <!-- Google tag (gtag.js) — Google Analytics 4 with Consent Mode v2.
      Analytics storage stays denied until the visitor accepts the consent banner. -->
@@ -61,13 +61,15 @@
 <body class="no-js page-inner">
 <a class="skip-link" href="#main">Skip to content</a>
 <header class="site-header" data-header>
-  <div class="container">
+  <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="NYCTrove — home">
       <span class="brand__mark">NYC<span>Trove</span></span>
       <span class="brand__tag" aria-hidden="true">The City, Decoded</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav__list"><li><a class="main-nav__link" href="/itineraries.html">Itineraries</a></li><li><a class="main-nav__link" href="/boroughs.html" aria-current="page">Boroughs</a></li><li><a class="main-nav__link" href="/attractions.html">Things to Do</a></li><li><a class="main-nav__link" href="/passes.html">Passes</a></li><li><a class="main-nav__link" href="/plan-your-trip.html">Plan Your Trip</a></li><li><a class="main-nav__link" href="/journal.html">Journal</a></li></ul>
+    </nav>
+    <div class="header-actions">
       <button class="nav-search" type="button" aria-label="Search the guide" data-search-open>
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/><path d="M13.5 13.5L18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       </button>
@@ -75,7 +77,7 @@
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" data-nav-toggle>
         <span class="nav-toggle__bars" aria-hidden="true"></span>
       </button>
-    </nav>
+    </div>
   </div>
 </header>
 
@@ -370,13 +372,19 @@
       </div>
       <div>
   <h4>Plan</h4>
-  <ul><li><a href="/itineraries.html">Itineraries</a></li><li><a href="/when-to-visit.html">When to Visit</a></li><li><a href="/weather.html">Weather</a></li><li><a href="/getting-around.html">Getting Around</a></li><li><a href="/budget.html">Budget Guide</a></li><li><a href="/where-to-stay.html">Where to Stay</a></li><li><a href="/day-trips.html">Day Trips</a></li><li><a href="/whats-on.html">What's On</a></li><li><a href="/map.html">Interactive Map</a></li><li><a href="/passes.html">Passes & Tickets</a></li></ul>
+  <ul><li><a href="/itineraries.html">Itineraries</a></li><li><a href="/when-to-visit.html">When to Visit</a></li><li><a href="/weather.html">Weather</a></li><li><a href="/getting-around.html">Getting Around</a></li><li><a href="/where-to-stay.html">Where to Stay</a></li><li><a href="/map.html">Interactive Map</a></li></ul>
 </div><div>
   <h4>Explore</h4>
-  <ul><li><a href="/manhattan.html">Manhattan</a></li><li><a href="/brooklyn.html">Brooklyn</a></li><li><a href="/queens.html">Queens</a></li><li><a href="/bronx.html">The Bronx</a></li><li><a href="/staten-island.html">Staten Island</a></li><li><a href="/food.html">Food & Drink</a></li><li><a href="/neighbourhoods.html">Neighbourhoods</a></li><li><a href="/credits.html">Photo Credits</a></li></ul>
+  <ul><li><a href="/manhattan.html">Manhattan</a></li><li><a href="/brooklyn.html">Brooklyn</a></li><li><a href="/queens.html">Queens</a></li><li><a href="/bronx.html">The Bronx</a></li><li><a href="/staten-island.html">Staten Island</a></li><li><a href="/neighbourhoods.html">Neighbourhoods</a></li></ul>
+</div><div>
+  <h4>Things to Do</h4>
+  <ul><li><a href="/attractions.html">Attractions</a></li><li><a href="/food.html">Food & Drink</a></li><li><a href="/free-things-to-do-nyc.html">Free Things</a></li><li><a href="/broadway-guide.html">Broadway</a></li><li><a href="/passes.html">Passes & Tickets</a></li><li><a href="/day-trips.html">Day Trips</a></li></ul>
+</div><div>
+  <h4>Seasonal</h4>
+  <ul><li><a href="/spring-in-nyc.html">Spring</a></li><li><a href="/summer-in-nyc.html">Summer</a></li><li><a href="/fall-in-nyc.html">Fall</a></li><li><a href="/nyc-in-winter.html">Winter</a></li><li><a href="/christmas-in-nyc.html">Christmas</a></li><li><a href="/whats-on.html">What's On</a></li></ul>
 </div><div>
   <h4>NYCTrove</h4>
-  <ul><li><a href="/about.html">About</a></li><li><a href="/editorial.html">Editorial Standards</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/journal.html">Journal</a></li><li><a href="/cookie-settings.html">Cookie Settings</a></li><li><a href="/privacy.html">Privacy Policy</a></li><li><a href="/terms.html">Terms of Use</a></li></ul>
+  <ul><li><a href="/about.html">About</a></li><li><a href="/editorial.html">Editorial Standards</a></li><li><a href="/contact.html">Contact</a></li><li><a href="/journal.html">Journal</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/terms.html">Terms</a></li></ul>
 </div>
     </div>
     <div class="site-footer__bottom">
@@ -413,8 +421,8 @@
     <p class="search-hint">Press <strong>/</strong> to search · <strong>Esc</strong> to close</p>
   </div>
 </div>
-<script src="/assets/js/main.js?v=91ca008701" defer></script>
-<script src="/assets/js/search.js?v=91ca008701" defer></script>
+<script src="/assets/js/main.js?v=a07da519bd" defer></script>
+<script src="/assets/js/search.js?v=a07da519bd" defer></script>
 
 </body>
 </html>

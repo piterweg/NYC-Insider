@@ -58,6 +58,17 @@ ${heroHome({
   ),
 })}
 
+
+<nav class="section-strip" aria-label="Explore the guide">
+  <div class="container">
+    <a class="section-strip__item" href="itineraries.html"><span class="section-strip__count">7</span> itineraries</a>
+    <a class="section-strip__item" href="boroughs.html"><span class="section-strip__count">5</span> boroughs</a>
+    <a class="section-strip__item" href="attractions.html"><span class="section-strip__count">14</span> attractions</a>
+    <a class="section-strip__item" href="when-to-visit.html"><span class="section-strip__count">12</span> months</a>
+    <a class="section-strip__item" href="journal.html"><span class="section-strip__count">20+</span> guides</a>
+    <a class="section-strip__item" href="map.html"><span class="section-strip__count">1</span> map</a>
+  </div>
+</nav>
 <section class="section bg-paper-2">
   <div class="container">
     <div class="home-map-block">

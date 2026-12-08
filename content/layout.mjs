@@ -193,13 +193,15 @@ function header(page) {
   ].join("");
 
   return `<header class="site-header" data-header>
-  <div class="container">
+  <div class="container site-header__inner">
     <a class="brand" href="/" aria-label="${site.name} — home">
       <span class="brand__mark">NYC<span>Trove</span></span>
       <span class="brand__tag" aria-hidden="true">The City, Decoded</span>
     </a>
     <nav class="main-nav" aria-label="Primary">
       <ul class="main-nav__list">${links}</ul>
+    </nav>
+    <div class="header-actions">
       <button class="nav-search" type="button" aria-label="Search the guide" data-search-open>
         <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="9" cy="9" r="6" stroke="currentColor" stroke-width="1.6"/><path d="M13.5 13.5L18 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
       </button>
@@ -207,7 +209,7 @@ function header(page) {
       <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Open menu" data-nav-toggle>
         <span class="nav-toggle__bars" aria-hidden="true"></span>
       </button>
-    </nav>
+    </div>
   </div>
 </header>
 
