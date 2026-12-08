@@ -2,6 +2,7 @@ import {
   btn,
   sectionHead,
   pageHero,
+  sectionStrip,
   card,
   mediaCard,
   callout,
@@ -50,6 +51,8 @@ ${pageHero({
   lead: "New York has more paid attractions than any trip can absorb. These are the ones worth planning around, what they cost from, and the order to book them in so you spend your time in the city rather than in a queue.",
   meta: metaItems("11 headline sights", "Prices checked November 2026", "Timed entry explained"),
 })}
+
+${sectionStrip({ active: "attractions.html" })}
 
 <section class="section">
   <div class="container">

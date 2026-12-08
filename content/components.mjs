@@ -248,3 +248,24 @@ export const metaItems = (...items) =>
 export function verifiedNote({ date = "2 November 2026", scope = "Prices, opening hours and transport details" } = {}) {
   return `<p class="verified-note"><span class="verified-note__check" aria-hidden="true">✓</span><span><strong>Checked ${date}.</strong> ${scope} were verified against official sources. Things change — confirm before you book. <a href="editorial.html">How we check</a>.</span></p>`;
 }
+
+export function sectionStrip({ active = "" } = {}) {
+  const items = [
+    { count: "7", label: "itineraries", href: "itineraries.html" },
+    { count: "5", label: "boroughs", href: "boroughs.html" },
+    { count: "14", label: "attractions", href: "attractions.html" },
+    { count: "12", label: "months", href: "when-to-visit.html" },
+    { count: "20+", label: "guides", href: "journal.html" },
+    { count: "1", label: "map", href: "map.html" },
+  ];
+  return `<nav class="section-strip" aria-label="Explore the guide">
+  <div class="container">
+    ${items
+      .map(
+        (item) =>
+          `<a class="section-strip__item${item.href === active ? " is-active" : ""}" href="${item.href}"><span class="section-strip__count">${item.count}</span> ${item.label}</a>`
+      )
+      .join("")}
+  </div>
+</nav>`;
+}

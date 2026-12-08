@@ -1,6 +1,7 @@
 import {
   sectionHead,
   pageHero,
+  sectionStrip,
   mediaCard,
   card,
   callout,
@@ -35,6 +36,8 @@ ${pageHero({
   lead: "Longer pieces, written to be useful on the ground rather than inspiring from a distance: what is free, what is worth queueing for, and what to do when the weather changes your plans.",
   meta: metaItems("Essays &amp; guides", "Updated November 2026", "All five boroughs"),
 })}
+
+${sectionStrip({ active: "journal.html" })}
 
 <section class="section">
   <div class="container">

@@ -59,7 +59,7 @@ ${heroHome({
 })}
 
 
-<nav class="section-strip" aria-label="Explore the guide">
+<nav class="section-strip" id="explore-strip" aria-label="Explore the guide">
   <div class="container">
     <a class="section-strip__item" href="itineraries.html"><span class="section-strip__count">7</span> itineraries</a>
     <a class="section-strip__item" href="boroughs.html"><span class="section-strip__count">5</span> boroughs</a>

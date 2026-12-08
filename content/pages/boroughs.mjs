@@ -2,6 +2,7 @@ import {
   btn,
   sectionHead,
   pageHero,
+  sectionStrip,
   photoCard,
   table,
   callout,
@@ -42,6 +43,8 @@ ${pageHero({
   lead: "Manhattan is the postcard. Brooklyn is the culture. Queens is the food. The Bronx is the history. Staten Island is the breathing space. Here is how to choose where to spend your time — and why it is worth crossing the river at least once.",
   meta: metaItems("5 borough guides", "62 neighbourhoods", "All reachable by subway or ferry"),
 })}
+
+${sectionStrip({ active: "boroughs.html" })}
 
 <section class="section">
   <div class="container">

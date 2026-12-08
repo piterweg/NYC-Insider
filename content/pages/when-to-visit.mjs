@@ -2,6 +2,7 @@ import {
   btn,
   sectionHead,
   pageHero,
+  sectionStrip,
   card,
   callout,
   table,
@@ -42,6 +43,8 @@ ${pageHero({
   lead: "New York has four proper seasons, and each changes what the trip feels like. The best month depends on whether you want long park days, Christmas windows or quiet museums.",
   meta: metaItems("Month-by-month weather", "Events calendar", "Holiday trade-offs", "What to pack"),
 })}
+
+${sectionStrip({ active: "when-to-visit.html" })}
 
 <section class="section section--tight">
   <div class="container">

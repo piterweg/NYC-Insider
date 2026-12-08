@@ -2,6 +2,7 @@ import {
   btn,
   sectionHead,
   pageHero,
+  sectionStrip,
   mediaCard,
   card,
   callout,
@@ -41,6 +42,8 @@ ${pageHero({
   lead: "Three days, five days or a full week — these are realistic New York itineraries with travel time built in, one big thing per half-day, and enough slack to actually enjoy the city.",
   meta: metaItems("1 to 7 day plans", "Public transport only", "Verified November 2026"),
 })}
+
+${sectionStrip({ active: "itineraries.html" })}
 
 <section class="section">
   <div class="container">
