@@ -97,6 +97,7 @@ export default {
       practicalTitle: "June planning notes",
       crowds:
         "June is very busy, with summer holidays beginning and Pride drawing a huge weekend crowd. Book hotels and the big sights early, and expect the parks and waterfronts to be full at weekends.",
+      packingItems: ["Breathable clothes", "Water bottle", "Sunscreen", "Hat", "Comfortable shoes", "Light rain layer"],
       packing:
         "Light, breathable clothing, sunscreen and a refillable water bottle, plus a light layer for air-conditioned museums. Comfortable shoes for long walks and an umbrella for the odd summer shower.",
       tips: [

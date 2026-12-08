@@ -98,6 +98,7 @@ export default {
       practicalTitle: "December planning notes",
       crowds:
         "December is the busiest month of the year, especially the last two weeks. Hotel rates peak, the tree and the shop windows are packed, and restaurants need booking well ahead.",
+      packingItems: ["Winter coat", "Thermal layers", "Hat, gloves and scarf", "Waterproof boots", "Warm socks", "Hand cream"],
       packing:
         "A proper winter coat, hat, gloves, scarf and warm waterproof boots. The cold is real and you will be standing outside to look at lights; hand warmers and a thermos are not overkill.",
       tips: [

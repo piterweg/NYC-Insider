@@ -98,6 +98,7 @@ export default {
       practicalTitle: "November planning notes",
       crowds:
         "Crowds are moderate for the first three weeks, then very busy for Thanksgiving week. Hotel rates peak around the holiday, and both the marathon and the parade close roads.",
+      packingItems: ["Warm coat", "Layers", "Scarf and hat", "Waterproof shoes", "Umbrella", "Gloves"],
       packing:
         "A proper winter coat, hat, gloves and scarf by the end of the month, with layers for the milder first half. Waterproof shoes for wet leaves and cold rain.",
       tips: [

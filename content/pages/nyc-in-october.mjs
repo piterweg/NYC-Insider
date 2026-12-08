@@ -97,6 +97,7 @@ export default {
       practicalTitle: "October planning notes",
       crowds:
         "Crowds are moderate: summer is over and the holiday season has not started, except for the Winter Village opening and the first foliage weekends. Weekdays are calm everywhere.",
+      packingItems: ["Layers", "Jacket", "Scarf", "Walking shoes", "Umbrella", "Warm evening layer"],
       packing:
         "A warm jacket or coat, layers and closed shoes for wet leaves. An umbrella is worth carrying; October rain is less frequent but the streets get slippery.",
       tips: [

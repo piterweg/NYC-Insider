@@ -97,6 +97,7 @@ export default {
       practicalTitle: "April planning notes",
       crowds:
         "April is busy, especially at weekends when the first warm days arrive. The big museums and the park are the pinch points; go early or late and book restaurants ahead.",
+      packingItems: ["Light layers", "Rain jacket", "Comfortable shoes", "Umbrella", "Sunglasses", "Light scarf"],
       packing:
         "Pack layers, a light waterproof jacket and comfortable walking shoes. A warm layer for the evening matters, because April afternoons can be mild while the evening drops into the 40s.",
       tips: [

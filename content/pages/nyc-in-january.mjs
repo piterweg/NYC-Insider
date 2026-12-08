@@ -97,6 +97,7 @@ export default {
       practicalTitle: "January planning notes",
       crowds:
         "Crowds are lowest after the first week, which makes January a good month for museums, restaurants and anything you would otherwise queue for. Hotel rates are at their cheapest, though the first few days of the month still carry holiday pricing.",
+      packingItems: ["Warm coat", "Thermal base layers", "Gloves and hat", "Waterproof boots", "Lip balm and moisturiser", "Scarf"],
       packing:
         "Pack a proper insulated coat, a hat, gloves and a scarf, plus warm layers you can remove indoors. Waterproof boots with grip are worth the luggage space for snow and slush; museums are heavily heated, so a light sweater works better than a heavy one.",
       tips: [

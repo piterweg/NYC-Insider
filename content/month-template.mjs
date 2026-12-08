@@ -115,6 +115,7 @@ ${pageHero({
         <div class="prose" style="color:var(--text-on-dark-muted);margin-top:1.2rem">
           <p>${d.crowds}</p>
           <p>${d.packing}</p>
+          ${d.packingItems ? `<div class="checklist packing-list">${d.packingItems.map((item) => `<label class="check"><input type="checkbox" /> ${item}</label>`).join("")}</div>` : ""}
         </div>
       </div>
       <div>

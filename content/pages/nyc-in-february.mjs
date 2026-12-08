@@ -97,6 +97,7 @@ export default {
       practicalTitle: "February planning notes",
       crowds:
         "February is quiet almost everywhere, which makes it the best month for anyone who hates queues. Hotel rates are at their lowest of the year, and the only busy period is the Restaurant Week rush for dinner reservations.",
+      packingItems: ["Warm coat", "Thermal layers", "Gloves and hat", "Waterproof shoes", "Moisturiser", "Scarf"],
       packing:
         "Bring the warmest coat you own, plus a hat, gloves, a scarf and thermal layers. Waterproof boots with grip are essential for slush, and a light sweater is useful because museums and restaurants are heavily heated.",
       tips: [

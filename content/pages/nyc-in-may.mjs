@@ -97,6 +97,7 @@ export default {
       practicalTitle: "May planning notes",
       crowds:
         "May is busy: the weather brings everyone out, and the big sights sell out at weekends. Book observation decks and museums ahead, and use weekday mornings for the park.",
+      packingItems: ["T-shirts", "Light jacket", "Walking shoes", "Sunscreen", "Umbrella", "Sunglasses"],
       packing:
         "Light layers, comfortable walking shoes and sunglasses, plus a light jacket for the evening. May days can feel like summer, but evenings stay cool.",
       tips: [

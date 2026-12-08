@@ -97,6 +97,7 @@ export default {
       practicalTitle: "September planning notes",
       crowds:
         "September starts busy with the US Open and the last of the summer visitors, then calms noticeably from mid-month. The later weeks are one of the best combinations of good weather and manageable crowds in the year.",
+      packingItems: ["Light layers", "Walking shoes", "Light jacket", "Summer layer", "Umbrella", "Sunglasses"],
       packing:
         "Light layers, comfortable walking shoes and a light jacket for the evening. September can still deliver a hot afternoon, so keep a summer layer too.",
       tips: [

@@ -97,6 +97,7 @@ export default {
       practicalTitle: "July planning notes",
       crowds:
         "July is very busy, with summer holidays in full swing. The big sights sell out, the parks are crowded at weekends and the waterfront is busiest at sunset.",
+      packingItems: ["Linen or breathable clothes", "Water bottle", "Sunscreen", "Hat", "Sandals and walking shoes", "Rain layer for storms"],
       packing:
         "Light, loose clothing, sunscreen, a hat and a refillable water bottle. A light rain jacket for afternoon storms, and comfortable shoes for walking on hot pavements.",
       tips: [

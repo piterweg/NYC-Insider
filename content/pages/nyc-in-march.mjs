@@ -97,6 +97,7 @@ export default {
       practicalTitle: "March planning notes",
       crowds:
         "Crowds are moderate: more than January and February, fewer than April and May. Weekends are busier, especially if the weather is good, and the first warm Saturday brings everyone outside.",
+      packingItems: ["Layers", "Rain jacket", "Umbrella", "Walking shoes", "Light sweater", "Sunglasses"],
       packing:
         "Pack layers rather than a single heavy coat: a waterproof jacket, a sweater and an umbrella cover both the cold mornings and the mild afternoons. Comfortable waterproof shoes are worthwhile because March rain is common.",
       tips: [

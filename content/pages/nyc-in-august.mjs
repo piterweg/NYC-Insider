@@ -97,6 +97,7 @@ export default {
       practicalTitle: "August planning notes",
       crowds:
         "August is very busy, with summer holidays continuing and the US Open adding a specific surge in Queens. Book hotels early and expect the big sights to be at capacity.",
+      packingItems: ["Breathable clothes", "Water bottle", "Sunscreen", "Hat", "Comfortable shoes", "Light rain layer"],
       packing:
         "Light summer clothing, sunscreen, a hat and a water bottle, plus a light layer for air conditioning. A small umbrella for afternoon storms.",
       tips: [

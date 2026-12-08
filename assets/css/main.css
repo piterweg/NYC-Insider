@@ -3272,6 +3272,20 @@ body.search-open {
   }
 }
 
+
+.packing-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1rem;
+}
+
+.bg-ink .check {
+  color: var(--text-on-dark-muted);
+}
+
+@media (max-width: 640px) {
+  .packing-list { grid-template-columns: 1fr; }
+}
+
 /* Print */
 @media print {
   .site-header,
