@@ -4,9 +4,9 @@ export default {
   path: "unique-nyc-experiences.html",
   navSection: "things-to-do",
   bodyClass: "page-inner",
-  title: "15 Unique New York Experiences Worth Planning Around",
+  title: "NYC Bucket List: 15 Unique New York Experiences",
   description:
-    "Fifteen New York experiences worth planning around: observation decks, the free Staten Island Ferry, food crawls, jazz, Broadway and neighbourhood walks.",
+    "NYC bucket list: 15 New York experiences worth planning around, from the free Staten Island Ferry to jazz, Broadway and neighbourhood food crawls.",
   priority: "0.9",
   changefreq: "monthly",
   ogImage: "assets/img/brooklyn-bridge-sunset.webp",
@@ -14,7 +14,7 @@ export default {
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: "15 unique New York experiences worth planning around",
+      headline: "NYC bucket list: 15 unique New York experiences",
       description: "A local-shaped list of New York experiences, from free ferries to jazz basements and neighbourhood food crawls.",
       author: { "@type": "Organization", name: "NYCTrove" },
       datePublished: "2026-12-08",
@@ -31,8 +31,8 @@ ${pageHero({
     { href: "unique-nyc-experiences.html", label: "Unique experiences" },
   ],
   eyebrowText: "Experiences",
-  title: "New York experiences worth planning around",
-  lead: "Not a list of every attraction in the city. These are the experiences that change a trip: the free ferry, the basement jazz, the food crawl, the walk over the bridge at the right hour.",
+  title: "The New York bucket list, without the tourist traps",
+  lead: "Fifteen experiences that earn a place on a New York bucket list — the free ferry, the bridge at sunrise, the basement jazz — and the practical notes that make them work.",
   meta: metaItems("15 ideas", "Free and paid", "Local-shaped", "Checked December 2026"),
 })}
 
@@ -53,6 +53,11 @@ ${pageHero({
         ["Central Park on foot", "The city disappears within ten minutes", "<a href='central-park.html'>Central Park</a>"],
         ["DUMBO and Brooklyn Bridge Park", "Skyline views and a slower Brooklyn morning", "<a href='dumbo.html'>DUMBO</a>"],
         ["A museum half-day", "The Met or MoMA, done properly rather than rushed", "<a href='met-vs-moma.html'>Met vs MoMA</a>"],
+        ["The Cloisters", "Medieval art in a quiet park at the top of Manhattan", "<a href='met-museum.html'>The Met guide</a>"],
+        ["Roosevelt Island Tram", "A cable car with East River views for the price of a subway ride", "<a href='manhattan.html'>Manhattan guide</a>"],
+        ["Coney Island boardwalk", "The old-school seaside New York, best in summer", "<a href='brooklyn.html'>Brooklyn guide</a>"],
+        ["A comedy club", "Small rooms, new material and a proper New York night", "<a href='whats-on.html'>What's on</a>"],
+        ["A weekend food market", "Smorgasburg or a borough market for a cheap, good lunch", "<a href='food.html'>Food guide</a>"],
       ],
     })}
     <p class="small muted" style="margin-top:1rem">Links go to the full guides; prices and hours change, so check each operator before booking.</p>
@@ -85,6 +90,7 @@ ${pageHero({
   <div class="container">
     ${sectionHead({ eyebrowText: "Questions", title: "Experience questions", lead: "" })}
     ${faq([
+      { q: "What should be on a NYC bucket list?", a: "<p>One skyline view, the free Staten Island Ferry, a walk over the Brooklyn Bridge, one proper museum and one neighbourhood food crawl. Those five cover the city better than a checklist of twenty attractions.</p>" },
       { q: "What is the most unique experience in New York?", a: "<p>The free Staten Island Ferry at sunrise is hard to beat: a working commuter boat, harbour views and the Statue of Liberty for nothing.</p>" },
       { q: "What should first-timers not miss?", a: "<p>One skyline view, one walk over a bridge, one proper museum and one neighbourhood meal. That is a better trip than a checklist of ten attractions.</p>" },
       { q: "Are these experiences good in winter?", a: "<p>Most work year-round; outdoor decks and walks are weather-dependent. Check our <a href='nyc-in-winter.html'>winter guide</a> for alternatives.</p>" },
