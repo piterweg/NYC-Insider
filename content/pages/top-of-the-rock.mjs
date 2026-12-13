@@ -27,7 +27,7 @@ export default {
   path: "top-of-the-rock.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Top of the Rock: Tickets, Views and Timing",
+  title: "Top of the Rock, New York: Tickets and Timing",
   description:
     "Top of the Rock at Rockefeller Center: timed tickets from $42, the three levels, The Beam and SKYLIFT add-ons, the quietest hours and how to book direct.",
   priority: "0.8",

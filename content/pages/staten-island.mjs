@@ -4,7 +4,7 @@ export default {
   path: "staten-island.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Staten Island Guide — Ferry, Snug Harbor",
+  title: "Staten Island, New York: Ferry and Snug Harbor",
   description:
     "Staten Island guide: the free ferry from Manhattan, Snug Harbor's botanical garden and Chinese Scholar's Garden, St. George, and the quietest corners of NYC.",
   priority: "0.7",

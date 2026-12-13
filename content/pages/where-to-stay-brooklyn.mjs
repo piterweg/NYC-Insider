@@ -18,7 +18,7 @@ export default {
   path: "where-to-stay-brooklyn.html",
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "Where to Stay in Brooklyn — Areas Compared",
+  title: "Where to Stay in Brooklyn, New York: Areas",
   description:
     "Where to stay in Brooklyn: nine neighbourhoods compared by price, subway and who each suits, with hotel tax, booking tips and Brooklyn versus Manhattan.",
   priority: "0.9",

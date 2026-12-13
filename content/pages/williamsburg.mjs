@@ -23,7 +23,7 @@ export default {
   path: "williamsburg.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Williamsburg: Waterfront, Food and Nightlife",
+  title: "Williamsburg, Brooklyn, New York: Waterfront and Food",
   description:
     "A guide to Williamsburg, Brooklyn: the waterfront skyline, Bedford Avenue, the Saturday food market, where to eat and how to get there.",
   priority: "0.8",

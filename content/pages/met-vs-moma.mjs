@@ -31,7 +31,7 @@ export default {
   path: "met-vs-moma.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "The Met vs MoMA: Which Museum Should You Visit?",
+  title: "The Met vs MoMA in New York: Which to Visit?",
   description:
     "The Met or MoMA in New York? Compare prices, hours, time needed, Wednesday and Friday rules and which museum suits your trip, with a clear verdict for each visitor.",
   priority: "0.8",

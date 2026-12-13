@@ -27,7 +27,7 @@ export default {
   path: "9-11-memorial.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "9/11 Memorial and Museum: Visiting Guide",
+  title: "9/11 Memorial and Museum, New York: Guide",
   description:
     "Visiting the 9/11 Memorial and Museum: free plaza open daily, museum tickets from $24, timed entry, closing days, quiet hours and how to approach the site.",
   priority: "0.8",

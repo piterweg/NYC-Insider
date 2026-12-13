@@ -5,7 +5,7 @@ export default {
   path: "manhattan.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Manhattan Guide — Sights, Areas and Where to Eat",
+  title: "Manhattan, New York: Sights, Areas and Food",
   description:
     "A local guide to Manhattan: the neighbourhoods worth your time, the museums and skyline decks, where to eat, and a realistic one-day plan for the island.",
   priority: "0.9",

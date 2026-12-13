@@ -4,7 +4,7 @@ export default {
   path: "brooklyn.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Brooklyn Guide — DUMBO, Williamsburg & Park Slope",
+  title: "Brooklyn, New York: DUMBO, Williamsburg and Park Slope",
   description:
     "A local guide to Brooklyn: the Brooklyn Bridge walk, DUMBO, Williamsburg, Park Slope and Coney Island, plus where to eat and a one-day plan.",
   priority: "0.9",

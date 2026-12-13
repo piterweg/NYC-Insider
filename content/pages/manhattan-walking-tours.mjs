@@ -4,7 +4,7 @@ export default {
   path: "manhattan-walking-tours.html",
   navSection: "things-to-do",
   bodyClass: "page-inner",
-  title: "Walking Tours of Manhattan: Guided vs Self-Guided",
+  title: "Walking Tours of Manhattan, New York: Guide",
   description:
     "How to choose a Manhattan walking tour: free tip-based tours, paid guides and self-guided routes through the Village, Lower Manhattan, Central Park and Harlem.",
   priority: "0.8",

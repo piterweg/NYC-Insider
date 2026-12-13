@@ -27,7 +27,7 @@ export default {
   path: "high-line.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "The High Line: Hours, Entrances and Route",
+  title: "The High Line, New York: Hours and Route",
   description:
     "A practical guide to the High Line: opening hours by season, the best entrances, how long the walk takes and when to have it almost to yourself.",
   priority: "0.8",

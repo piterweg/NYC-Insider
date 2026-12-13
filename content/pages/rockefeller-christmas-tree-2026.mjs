@@ -33,7 +33,7 @@ export default {
   path,
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "Rockefeller Christmas Tree 2026: Lighting Date & Guide",
+  title: "Rockefeller Christmas Tree 2026, New York: Guide",
   description:
     "The 2026 Rockefeller Center Christmas tree is lit on 2 December. Lighting time, whether you need tickets, how to see it without the crowds and how to get there.",
   priority: "0.9",

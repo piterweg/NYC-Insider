@@ -27,7 +27,7 @@ export default {
   path: "is-citypass-worth-it.html",
   navSection: "passes",
   bodyClass: "page-inner",
-  title: "Is CityPASS Worth It? The Break-Even Maths",
+  title: "Is CityPASS Worth It in New York? The Maths",
   description:
     "Is CityPASS worth it in New York? Break-even maths at 2026 prices: $149 for five attractions, real gate prices, and the trips where the pass wins or loses.",
   priority: "0.9",

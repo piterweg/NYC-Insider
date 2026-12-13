@@ -27,7 +27,7 @@ export default {
   path: "is-edge-worth-it.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Is Edge Worth It? Honest Verdict and Alternatives",
+  title: "Is Edge Worth It in New York? Honest Verdict",
   description:
     "Is Edge at Hudson Yards worth it? A straight verdict on the glass floor, the outdoor deck and the $44–69 ticket, plus how it compares with four other decks.",
   priority: "0.9",

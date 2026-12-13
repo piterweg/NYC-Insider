@@ -27,7 +27,7 @@ export default {
   path: "amnh.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "American Museum of Natural History Guide",
+  title: "AMNH New York: Museum Guide and Tickets",
   description:
     "What AMNH costs, which entrance to use, how long a visit really takes and the ticketed add-ons worth paying for on a New York trip.",
   priority: "0.8",

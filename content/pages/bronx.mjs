@@ -4,7 +4,7 @@ export default {
   path: "bronx.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "The Bronx Guide — Yankee Stadium, Zoo & Arthur Ave",
+  title: "The Bronx, New York: Yankee Stadium and Arthur Ave",
   description:
     "A guide to the Bronx: Yankee Stadium, the Bronx Zoo, the New York Botanical Garden, Arthur Avenue's Little Italy and the Grand Concourse's Art Deco architecture.",
   priority: "0.8",

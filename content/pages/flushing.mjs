@@ -23,7 +23,7 @@ export default {
   path: "flushing.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Flushing: The City's Biggest Chinatown",
+  title: "Flushing, Queens, New York: The Biggest Chinatown",
   description:
     "A guide to Flushing, Queens: the New World Mall food court, Main Street dumplings, Flushing Meadows–Corona Park and how to get there on the 7.",
   priority: "0.8",

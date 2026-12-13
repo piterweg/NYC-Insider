@@ -27,7 +27,7 @@ export default {
   path: "met-museum.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "The Met: Hours, Tickets and a Three-Hour Plan",
+  title: "The Met, New York: Hours, Tickets and a Plan",
   description:
     "The Met's admission price, its Wednesday closure, the quietest hours and a realistic plan for seeing the best of it without exhausting yourself.",
   priority: "0.8",

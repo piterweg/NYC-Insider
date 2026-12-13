@@ -17,7 +17,7 @@ export default {
   path: "sunday-in-brooklyn.html",
   navSection: "journal",
   bodyClass: "page-inner",
-  title: "A Sunday in Brooklyn — One-Day Itinerary",
+  title: "A Sunday in Brooklyn, New York: One-Day Plan",
   description:
     "A one-day Brooklyn itinerary for a Sunday: Brooklyn Heights Promenade, DUMBO, lunch in Williamsburg or Park Slope, Prospect Park and an evening skyline walk.",
   priority: "0.7",

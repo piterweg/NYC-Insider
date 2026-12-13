@@ -27,7 +27,7 @@ export default {
   path: "edge.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Edge at Hudson Yards: Tickets and Tips",
+  title: "Edge at Hudson Yards, New York: Tickets and Tips",
   description:
     "Edge at Hudson Yards: outdoor sky deck and glass floor on the 100th floor, tickets around $44–69, the quiet hours, City Climb and how to buy direct.",
   priority: "0.8",

@@ -27,7 +27,7 @@ export default {
   path: "summit-one-vanderbilt.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "SUMMIT One Vanderbilt: Tickets and Tips",
+  title: "SUMMIT One Vanderbilt, New York: Tickets and Tips",
   description:
     "SUMMIT One Vanderbilt: mirrored art floors above Grand Central, tickets around $44–62, what to wear, the Ascent add-on and the quietest entry slots.",
   priority: "0.8",

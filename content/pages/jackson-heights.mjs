@@ -23,7 +23,7 @@ export default {
   path: "jackson-heights.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Jackson Heights: A Food Crawl in Queens",
+  title: "Jackson Heights, Queens, New York: Food Crawl",
   description:
     "A guide to Jackson Heights, Queens: Little India on 74th Street, the Roosevelt Avenue taquerias, the garden blocks and how to get there.",
   priority: "0.8",

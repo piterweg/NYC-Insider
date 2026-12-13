@@ -27,7 +27,7 @@ export default {
   path: "central-park.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Central Park: A Plan for 843 Free Acres",
+  title: "Central Park, New York: A Plan for 843 Acres",
   description:
     "How to enter Central Park, which corners are worth your time, what the ticketed extras cost and when to go to avoid the crowds.",
   priority: "0.8",

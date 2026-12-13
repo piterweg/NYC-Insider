@@ -23,7 +23,7 @@ export default {
   path: "soho.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "SoHo: Cast Iron, Cobblestones and Shopping",
+  title: "SoHo, New York: Cast Iron and Cobblestones",
   description:
     "A local guide to SoHo, Manhattan: the cast-iron streets worth walking, where to eat between shops, a half-day plan and how to get there by subway.",
   priority: "0.8",

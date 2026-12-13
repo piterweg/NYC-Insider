@@ -27,7 +27,7 @@ export default {
   path: "empire-state-building.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Empire State Building: Tickets and Tips",
+  title: "Empire State Building, New York: Tickets and Tips",
   description:
     "The Empire State Building, planned properly: 86th and 102nd floor tickets from $46, the quietest hours, security rules and the right 34th Street entrance.",
   priority: "0.8",

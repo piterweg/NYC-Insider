@@ -27,7 +27,7 @@ export default {
   path: "brooklyn-bridge.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Brooklyn Bridge Walk: Best Direction and Time",
+  title: "Brooklyn Bridge Walk, New York: Best Time",
   description:
     "How to walk the Brooklyn Bridge, which way round to do it, the best hour for light and the mistakes that spoil the view for everyone.",
   priority: "0.8",

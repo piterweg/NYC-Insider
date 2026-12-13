@@ -23,7 +23,7 @@ export default {
   path: "astoria.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Astoria: Greek Food and a Queens Evening",
+  title: "Astoria, Queens, New York: Food and a Local Evening",
   description:
     "A guide to Astoria, Queens: Greek bakeries and tavernas, the Museum of the Moving Image, Astoria Park and how to get there by subway.",
   priority: "0.8",

@@ -27,7 +27,7 @@ export default {
   path: "statue-of-liberty.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Statue of Liberty: Ferry Tickets and Tips",
+  title: "Statue of Liberty, New York: Ferry Tickets and Tips",
   description:
     "Statue of Liberty and Ellis Island ferries: tickets from $25.50, the official operator, crown and pedestal access, security and the first-boat strategy.",
   priority: "0.8",

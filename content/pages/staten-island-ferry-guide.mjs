@@ -31,7 +31,7 @@ export default {
   path: "staten-island-ferry-guide.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Staten Island Ferry Guide: The Free Harbour Ride",
+  title: "Staten Island Ferry, New York: The Free Harbour Ride",
   description:
     "The Staten Island Ferry is free, runs 24 hours and passes the Statue of Liberty. Terminals, timetable, the best side to sit on and how to avoid ticket scams.",
   priority: "0.8",

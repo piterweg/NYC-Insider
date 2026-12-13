@@ -27,7 +27,7 @@ export default {
   path: "empire-state-building-vs-top-of-the-rock.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Empire State Building vs Top of the Rock",
+  title: "Empire State Building vs Top of the Rock, New York",
   description:
     "Empire State Building or Top of the Rock? A direct comparison of views, queues, ticket prices and best time to go, with a clear verdict for each trip.",
   priority: "0.9",

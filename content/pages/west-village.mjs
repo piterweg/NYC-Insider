@@ -23,7 +23,7 @@ export default {
   path: "west-village.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "West Village: Brownstones, Cafés and Jazz",
+  title: "West Village, New York: Brownstones and Jazz",
   description:
     "A guide to Manhattan's West Village: the streets to walk, where to eat and listen to jazz, a half-day plan and the subway stops that get you there.",
   priority: "0.8",

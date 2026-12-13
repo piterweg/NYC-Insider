@@ -23,7 +23,7 @@ export default {
   path: "dumbo.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "DUMBO: Bridge Views and Cobblestones",
+  title: "DUMBO, Brooklyn, New York: Bridge Views",
   description:
     "A guide to DUMBO, Brooklyn: the Washington Street bridge view, Brooklyn Bridge Park, where to eat and a two-hour walking plan.",
   priority: "0.8",

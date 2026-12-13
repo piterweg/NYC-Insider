@@ -23,7 +23,7 @@ export default {
   path: "harlem.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Harlem: Music, Soul Food and 125th Street",
+  title: "Harlem, New York: Music, Soul Food and 125th Street",
   description:
     "A guide to Harlem, Manhattan: the Apollo, 125th Street, the Schomburg Center, soul food, a half-day plan and how to get there by subway.",
   priority: "0.8",

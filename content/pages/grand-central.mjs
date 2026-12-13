@@ -27,7 +27,7 @@ export default {
   path: "grand-central.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Grand Central Terminal: Hours, Tours and Tips",
+  title: "Grand Central Terminal, New York: Tours and Tips",
   description:
     "Inside Grand Central Terminal: what to see in the free concourse, the Whispering Gallery, official tours and the quietest hours for photographs.",
   priority: "0.8",

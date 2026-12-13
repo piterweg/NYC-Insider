@@ -4,7 +4,7 @@ export default {
   path: "queens.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Queens Guide — Astoria, Flushing & Jackson Heights",
+  title: "Queens, New York: Astoria, Flushing and Jackson Heights",
   description:
     "A guide to Queens, New York: the best food crawl in the city through Jackson Heights and Flushing, Astoria, Long Island City's art scene and Flushing Meadows Park.",
   priority: "0.8",

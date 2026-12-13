@@ -27,7 +27,7 @@ export default {
   path: "moma.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "MoMA: Tickets, Hours and the Smart Way In",
+  title: "MoMA, New York: Tickets, Hours and the Smart Way In",
   description:
     "What MoMA costs, when it is quietest, how the free Friday night works and how to see the collection in three hours without rushing.",
   priority: "0.8",

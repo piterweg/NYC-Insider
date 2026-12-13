@@ -43,7 +43,7 @@ export default {
   path: "broadway-guide.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "Broadway Tickets Guide — TKTS, Rush and Booking",
+  title: "Broadway Tickets, New York: TKTS and Booking",
   description:
     "How Broadway ticketing works in New York: TKTS same-day seats up to 50% off, rush and lottery tickets, booking timelines, seat advice and when to pay full price.",
   priority: "0.9",

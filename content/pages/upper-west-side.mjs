@@ -27,7 +27,7 @@ export default {
   path: "upper-west-side.html",
   navSection: "boroughs",
   bodyClass: "page-inner",
-  title: "Upper West Side: Museums, Parks and Zabar's",
+  title: "Upper West Side, New York: Museums and Zabar's",
   description:
     "A local guide to Manhattan's Upper West Side: AMNH and the Hayden Planetarium, Central Park's west side, Riverside Park, where to eat and how to get there.",
   priority: "0.8",

@@ -4,7 +4,7 @@ export default {
   path: "editorial.html",
   navSection: "home",
   bodyClass: "page-inner",
-  title: "Editorial Standards and How We Research",
+  title: "Editorial Standards: How This New York Guide Works",
   description:
     "How NYCTrove is produced: our research process, how we check prices and hours, corrections policy, funding and disclosure, and when each guide was verified.",
   priority: "0.4",

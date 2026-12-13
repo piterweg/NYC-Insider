@@ -27,7 +27,7 @@ export default {
   path: "one-world-observatory.html",
   navSection: "attractions",
   bodyClass: "page-inner",
-  title: "One World Observatory: Tickets and Tips",
+  title: "One World Observatory, New York: Tickets and Tips",
   description:
     "One World Observatory at the top of One World Trade Center: tickets from $51, the harbour view, the quietest hours, security at 117 West Street and combo savings.",
   priority: "0.8",
