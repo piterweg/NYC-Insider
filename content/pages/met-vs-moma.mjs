@@ -33,7 +33,7 @@ export default {
   bodyClass: "page-inner",
   title: "The Met vs MoMA: Which Museum Should You Visit?",
   description:
-    "The Met or MoMA? Compare prices, hours, time needed, Wednesday and Friday rules and which museum suits your trip, with a clear verdict for each visitor.",
+    "The Met or MoMA in New York? Compare prices, hours, time needed, Wednesday and Friday rules and which museum suits your trip, with a clear verdict for each visitor.",
   priority: "0.8",
   changefreq: "monthly",
   published: "2026-11-22",
@@ -65,7 +65,7 @@ export default {
         { href: "met-vs-moma.html", label: "The Met vs MoMA" },
       ],
       eyebrowText: "Museum comparison",
-      h1: "The Met or MoMA?",
+      h1: "The Met or MoMA in New York?",
       lead: "New York's two best-known art museums cost the same and sit a short ride apart, but they are very different visits. Here is how they compare on collection, time, hours and the rules that catch visitors out.",
       heroMeta: ["$30 adult at both", "Met closed Wednesdays", "MoMA open late Fridays", "Prices checked November 2026"],
       verdictTitle: "The short answer",

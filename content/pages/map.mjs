@@ -69,7 +69,7 @@ ${pageHero({
     { href: "map.html", label: "Map" },
   ],
   eyebrowText: "Map",
-  title: "The whole city, on one map",
+  title: "New York, the whole city on one map",
   lead: "Every attraction in our guides, the cheap food worth crossing town for, the parks and the neighbourhoods — plotted so you can see what clusters together before you commit to a day.",
   meta: metaItems("60+ pins", "Filter by category", "Click any pin for the guide"),
 })}

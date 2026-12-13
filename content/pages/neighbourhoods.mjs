@@ -82,7 +82,7 @@ ${pageHero({
     { href: "neighbourhoods.html", label: "Neighbourhoods" },
   ],
   eyebrowText: "Neighbourhoods",
-  title: "Nine neighbourhoods, nine different cities",
+  title: "Nine New York neighbourhoods, nine different cities",
   lead: "New York is a city of villages, and the fastest way to like it is to stop sightseeing and start walking one. These nine are worth a morning, an afternoon or a whole evening, and no two feel like the same place.",
   meta: metaItems("9 guides", "Manhattan, Brooklyn and Queens", "Subway-first", "Half a day each"),
 })}

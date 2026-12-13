@@ -64,7 +64,7 @@ export default {
       heroImage: "911-memorial.webp",
       heroAlt: "The 9/11 Memorial plaza in Lower Manhattan with its reflecting pools and names",
       eyebrowText: "Memorial",
-      h1: "9/11 Memorial & Museum",
+      h1: "9/11 Memorial & Museum, New York",
       lead: "Two reflecting pools in the footprints of the Twin Towers, and a museum three floors beneath them. The plaza is free and open to anyone; the museum asks for time and attention as much as a ticket.",
       heroMeta: ["Memorial plaza free", "Museum from $24", "Lower Manhattan", "45–90 minutes"],
       facts: [

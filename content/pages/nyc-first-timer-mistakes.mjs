@@ -31,7 +31,7 @@ ${pageHero({
     { href: "nyc-first-timer-mistakes.html", label: "First-timer mistakes" },
   ],
   eyebrowText: "First trip",
-  title: "Ten first-timer mistakes",
+  title: "Ten New York first-timer mistakes",
   lead: "Most bad first trips are not caused by bad luck. They are caused by five days of plans that looked fine on a map and feel impossible on the ground.",
   meta: metaItems("10 mistakes", "Practical fixes", "No affiliate pitch"),
 })}

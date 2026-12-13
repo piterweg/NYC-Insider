@@ -20,7 +20,7 @@ export default {
         { href: "queens.html", label: "Queens" },
       ],
       eyebrowText: "Borough 03 · Queens",
-      title: "Queens",
+      title: "Queens, New York",
       lead: "The most linguistically diverse place on earth, and the best place in New York to eat. Queens is not short of sights — it is just that the food is the sight.",
       meta: ["2.4 million residents", "109 square miles", "7/E/F/M/R", "Half–full day"],
       introEyebrow: "The borough",

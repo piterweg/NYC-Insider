@@ -61,7 +61,7 @@ export default {
         { href: "empire-state-building-vs-top-of-the-rock.html", label: "Empire State vs Top of the Rock" },
       ],
       eyebrowText: "Observation deck comparison",
-      h1: "Empire State Building or Top of the Rock?",
+      h1: "Empire State Building or Top of the Rock in New York?",
       lead: "Two Midtown decks, one skyline, and a decision that comes down to what you want in the frame. Here is how they compare on view, cost, queues and the best time to go.",
       heroMeta: ["From $46 vs from $42", "86th floor vs floors 67–70", "Both open daily", "Prices checked November 2026"],
       verdictTitle: "The short answer",

@@ -73,7 +73,7 @@ ${pageHero({
     { href: "where-to-stay-brooklyn.html", label: "Brooklyn" },
   ],
   eyebrowText: "Where to stay · Brooklyn",
-  title: "Where to stay in Brooklyn",
+  title: "Where to stay in Brooklyn, New York",
   lead: "The borough with the best food, the best waterfront and the better-value rooms — if you choose the right neighbourhood. Nine areas compared, the tax explained, and whether Brooklyn is the right base.",
   meta: metaItems("9 areas compared", "10–20 min to Manhattan", "Prices before tax", "Checked November 2026"),
 })}

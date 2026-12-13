@@ -59,10 +59,10 @@ export default {
       crumbs: [
         { href: "index.html", label: "Home" },
         { href: "passes.html", label: "Passes" },
-        { href: "is-citypass-worth-it.html", label: "Is CityPASS worth it?" },
+        { href: "is-citypass-worth-it.html", label: "Is CityPASS worth it in New York?" },
       ],
       eyebrowText: "Passes and tickets",
-      h1: "Is CityPASS worth it?",
+      h1: "Is CityPASS worth it in New York?",
       lead: "Five attractions for one price, valid nine days. The pass is simple; the question is whether your five would cost more at the gate. Here is the arithmetic with real 2026 prices.",
       heroMeta: ["$149 adult · $129 child", "5 attractions from 10", "Valid 9 days", "Prices checked November 2026"],
       verdictTitle: "The short answer",

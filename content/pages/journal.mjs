@@ -32,7 +32,7 @@ ${pageHero({
     { href: "journal.html", label: "Journal" },
   ],
   eyebrowText: "The Journal",
-  title: "Notes on a city that rewards attention",
+  title: "Notes on a New York that rewards attention",
   lead: "Longer pieces, written to be useful on the ground rather than inspiring from a distance: what is free, what is worth queueing for, and what to do when the weather changes your plans.",
   meta: metaItems("Essays &amp; guides", "Updated November 2026", "All five boroughs"),
 })}

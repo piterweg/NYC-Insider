@@ -2,7 +2,7 @@ import { renderAttractionPage } from "../attraction-template.mjs";
 
 const faqItems = [
   {
-    q: "Top of the Rock or the Empire State Building — which is better?",
+    q: "Top of the Rock, New York or the Empire State Building — which is better?",
     a: "<p>They answer different questions. Top of the Rock gives you the Empire State Building in the frame; the Empire State gives you everything except itself. If you want the classic photograph, come here.</p>",
   },
   {
@@ -65,7 +65,7 @@ export default {
       heroImage: "skyline-window-view.webp",
       heroAlt: "The Empire State Building and Midtown Manhattan seen through a high window",
       eyebrowText: "Observation deck",
-      h1: "Top of the Rock",
+      h1: "Top of the Rock, New York",
       lead: "The deck that frames the Empire State Building. Three levels above Rockefeller Center, a lift that takes seconds, and the view most photographs of New York are actually taken from.",
       heroMeta: ["Floors 67, 69 and 70", "From $42", "Open daily", "Rockefeller Center"],
       facts: [

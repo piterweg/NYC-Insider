@@ -59,7 +59,7 @@ export default {
         { href: "astoria.html", label: "Astoria" },
       ],
       eyebrowText: "Queens · Astoria",
-      h1: "Astoria, Queens: Greek food and a local pace",
+      h1: "Astoria, Queens, New York: Greek food and a local pace",
       lead: "Astoria is where a lot of New Yorkers go for dinner, and it is the easiest part of Queens to like on a first visit: Greek bakeries and tavernas, a film museum, a park with a skyline view, and the N/W train from Midtown.",
       heroMeta: ["Queens", "Half a day", "N/W · M/R", "Busiest at dinner"],
       facts: [

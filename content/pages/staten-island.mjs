@@ -21,7 +21,7 @@ export default {
         { href: "staten-island.html", label: "Staten Island" },
       ],
       eyebrowText: "Borough 05 · Staten Island",
-      title: "Staten Island",
+      title: "Staten Island, New York",
       lead: "The borough most visitors see only from the deck of a ferry — and the one that rewards getting off it. A free crossing, a cultural campus in a former sailors' home, and the calmest afternoon in New York.",
       meta: ["495,000 residents", "59 square miles", "Free ferry · S buses", "Half day"],
       introEyebrow: "The borough",

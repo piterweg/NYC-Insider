@@ -59,7 +59,7 @@ export default {
         { href: "flushing.html", label: "Flushing" },
       ],
       eyebrowText: "Queens · Flushing",
-      h1: "Flushing: the city's biggest Chinatown",
+      h1: "Flushing, Queens, New York: the city's biggest Chinatown",
       lead: "Flushing is the largest Chinese community in New York and one of the best places to eat in the city. Come hungry, bring cash for the small spots, and give yourself an afternoon for the food courts, Main Street and Flushing Meadows–Corona Park.",
       heroMeta: ["Queens", "3–4 hours", "7 · LIRR", "Busiest at lunch and weekends"],
       facts: [

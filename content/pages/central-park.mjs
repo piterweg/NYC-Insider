@@ -75,7 +75,7 @@ export default {
         { href: "central-park.html", label: "Central Park" },
       ],
       eyebrowText: "Attraction · Manhattan",
-      h1: "Central Park, walked the right way",
+      h1: "Central Park in New York, walked the right way",
       lead: "Central Park is free, 843 acres and the best thing in New York that costs nothing. It is also big enough to get wrong: the visitors who enjoy it most enter at the right corner and walk one section rather than trying to cross the whole park.",
       heroMeta: ["843 acres", "Free", "Open 6am–1am", "Every day"],
       facts: [

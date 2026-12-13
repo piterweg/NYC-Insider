@@ -28,7 +28,7 @@ ${pageHero({
     { href: "editorial.html", label: "Editorial standards" },
   ],
   eyebrowText: "Editorial standards",
-  title: "How this guide is made",
+  title: "How this New York guide is made",
   lead: "Who writes NYCTrove, how we research a page, how often prices and hours are checked, and what happens when we get something wrong.",
   meta: metaItems("Independent guide", "Sources checked 2 November 2026", "Corrections welcome"),
 })}

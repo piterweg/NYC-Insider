@@ -43,7 +43,7 @@ ${pageHero({
     { href: "food.html", label: "Food &amp; Drink" },
   ],
   eyebrowText: "Food &amp; drink",
-  title: "Eat like the city does",
+  title: "Eat like New York does",
   lead: "New York's food is not one cuisine but a hundred neighbourhoods arguing about lunch. Here is what to order, what it costs, and where the city actually eats — from a $4.50 slice to a $365 tasting menu.",
   meta: metaItems("Verified November 2026", "Prices change — confirm", "All five boroughs"),
 })}

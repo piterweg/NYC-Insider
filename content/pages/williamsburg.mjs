@@ -59,7 +59,7 @@ export default {
         { href: "williamsburg.html", label: "Williamsburg" },
       ],
       eyebrowText: "Brooklyn · Williamsburg",
-      h1: "Williamsburg, where Brooklyn looks at Manhattan",
+      h1: "Williamsburg, Brooklyn, New York, where Brooklyn looks at Manhattan",
       lead: "Williamsburg is Brooklyn's most talked-about neighbourhood and its most misunderstood. Behind the brunch queues there is a waterfront with the best skyline view in the city, a Saturday food market and streets that are pleasant on a weekday morning.",
       heroMeta: ["Brooklyn", "Half a day into evening", "L · J/M/Z · Ferry", "Busiest at weekends"],
       facts: [

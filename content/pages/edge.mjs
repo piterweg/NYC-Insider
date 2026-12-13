@@ -64,7 +64,7 @@ export default {
       heroImage: "edge-hudson-yards.webp",
       heroAlt: "Edge observation deck at Hudson Yards with the Manhattan skyline beyond",
       eyebrowText: "Observation deck",
-      h1: "Edge at Hudson Yards",
+      h1: "Edge at Hudson Yards, New York",
       lead: "The newest of the big decks, and the only one where you can stand outside with nothing between you and the city. The glass floor is the gimmick; the West Side view is the reason to go.",
       heroMeta: ["100th floor", "Outdoor deck", "Around $44–69", "Hudson Yards"],
       facts: [

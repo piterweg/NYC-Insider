@@ -75,7 +75,7 @@ export default {
         { href: "moma.html", label: "MoMA" },
       ],
       eyebrowText: "Attraction · Midtown",
-      h1: "MoMA in three hours, without the shuffle",
+      h1: "MoMA in New York in three hours, without the shuffle",
       lead: "MoMA holds the most famous modern art in the world in a building you can cross in ten minutes. The trick is not to try to see it all: three hours, a booked slot and a short list will leave you liking modern art more than when you arrived.",
       heroMeta: ["Midtown", "2.5–3.5 hours", "From $30", "Free Friday for NY residents"],
       facts: [

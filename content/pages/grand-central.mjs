@@ -75,7 +75,7 @@ export default {
         { href: "grand-central.html", label: "Grand Central" },
       ],
       eyebrowText: "Attraction · Midtown East",
-      h1: "Grand Central Terminal, beyond the photograph",
+      h1: "Grand Central Terminal, New York, beyond the photograph",
       lead: "Grand Central is a working commuter terminal, a Beaux-Arts landmark and free to walk into. Most visitors take the ceiling photograph and leave; an hour spent properly is one of the best-value experiences in Midtown.",
       heroMeta: ["Midtown East", "Free", "45–90 minutes", "Open daily"],
       facts: [

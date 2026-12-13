@@ -75,7 +75,7 @@ export default {
         { href: "high-line.html", label: "The High Line" },
       ],
       eyebrowText: "Attraction · Chelsea",
-      h1: "The High Line, walked south to north",
+      h1: "The High Line in New York, walked south to north",
       lead: "The High Line turns a disused freight railway into a 2.3-kilometre park above Chelsea. It is free, it is short, and the difference between a good visit and a shuffling one is mostly timing and direction.",
       heroMeta: ["Chelsea", "Free", "1–1.5 hours", "Open daily"],
       facts: [

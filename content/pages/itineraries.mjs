@@ -38,7 +38,7 @@ ${pageHero({
     { href: "itineraries.html", label: "Itineraries" },
   ],
   eyebrowText: "Itineraries",
-  title: "Plans that respect your time",
+  title: "New York itineraries that respect your time",
   lead: "Three days, five days or a full week — these are realistic New York itineraries with travel time built in, one big thing per half-day, and enough slack to actually enjoy the city.",
   meta: metaItems("1 to 7 day plans", "Public transport only", "Verified November 2026"),
 })}

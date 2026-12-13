@@ -67,7 +67,7 @@ export default {
       heroImage: "midtown-aerial-night.webp",
       heroAlt: "Midtown Manhattan seen from above at night",
       eyebrowText: "Seasonal guide · Christmas 2026",
-      h1: "The Rockefeller Center Christmas tree, 2026",
+      h1: "The Rockefeller Center Christmas tree in New York, 2026",
       lead: "A 76-foot Norway spruce is already standing in Rockefeller Plaza and will be lit on Wednesday 2 December. Here is what the lighting really involves, whether you can watch it in person, and how to see the tree without losing an evening to the crowds.",
       heroMeta: ["Lit 2 December 2026", "Free to see", "No public tickets for the ceremony", "76-foot Norway spruce"],
       facts: [

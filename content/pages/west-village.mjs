@@ -59,7 +59,7 @@ export default {
         { href: "west-village.html", label: "West Village" },
       ],
       eyebrowText: "Manhattan · West Village",
-      h1: "The West Village, slowly",
+      h1: "The West Village, New York, slowly",
       lead: "The West Village is the part of Manhattan that still feels like a village: narrow streets that ignore the grid, brownstones, jazz basements and a café on almost every corner. It rewards walking without a destination.",
       heroMeta: ["Manhattan", "Half a day into evening", "A/C/E · B/D/F/M", "Best on a weekday"],
       facts: [

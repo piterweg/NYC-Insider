@@ -2,7 +2,7 @@ import { renderAttractionPage } from "../attraction-template.mjs";
 
 const faqItems = [
   {
-    q: "Do I need to book the Empire State Building in advance?",
+    q: "Do I need to book the Empire State Building, New York in advance?",
     a: "<p>Yes. Entry is timed, and sunset slots sell out first, often days ahead. Book on the official site and arrive at the start of your window rather than an hour early.</p>",
   },
   {
@@ -64,7 +64,7 @@ export default {
       heroImage: "esb-exterior.webp",
       heroAlt: "The Empire State Building rising above the streets of Midtown Manhattan",
       eyebrowText: "Observation deck",
-      h1: "Empire State Building",
+      h1: "Empire State Building, New York",
       lead: "The city's most recognisable address, with an open-air terrace on the 86th floor and a view that stops just short of including itself. Book it for the hour you actually want, not for the day.",
       heroMeta: ["86th and 102nd floors", "From $46", "Open daily", "Midtown"],
       facts: [

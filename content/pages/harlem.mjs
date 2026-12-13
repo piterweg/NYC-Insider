@@ -59,7 +59,7 @@ export default {
         { href: "harlem.html", label: "Harlem" },
       ],
       eyebrowText: "Manhattan · Harlem",
-      h1: "Harlem, uptown and unhurried",
+      h1: "Harlem, New York, uptown and unhurried",
       lead: "Harlem is where a lot of New York's music, literature and food history happened, and it still feels like a neighbourhood rather than a sight. Go for the Apollo, stay for 125th Street, and leave time to eat.",
       heroMeta: ["Manhattan", "Half a day", "2/3 · A/B/C/D", "Busiest on weekday evenings"],
       facts: [

@@ -47,7 +47,7 @@ ${pageHero({
     { href: "attractions.html", label: "Things to Do" },
   ],
   eyebrowText: "Things to do",
-  title: "The attractions that earn their ticket price",
+  title: "New York attractions that earn their ticket price",
   lead: "New York has more paid attractions than any trip can absorb. These are the ones worth planning around, what they cost from, and the order to book them in so you spend your time in the city rather than in a queue.",
   meta: metaItems("11 headline sights", "Prices checked November 2026", "Timed entry explained"),
 })}

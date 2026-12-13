@@ -59,7 +59,7 @@ export default {
         { href: "soho.html", label: "SoHo" },
       ],
       eyebrowText: "Manhattan · SoHo",
-      h1: "SoHo, on foot and without a shopping list",
+      h1: "SoHo, New York, on foot and without a shopping list",
       lead: "SoHo is the city's best lesson in cast-iron architecture and its most concentrated shopping district. It is also small enough to walk in half a day, provided you look up rather than at the windows.",
       heroMeta: ["Manhattan", "Half a day", "N/R/W · C/E", "Busiest at weekends"],
       facts: [

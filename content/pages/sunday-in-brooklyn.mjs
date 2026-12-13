@@ -44,7 +44,7 @@ ${pageHero({
     { href: "sunday-in-brooklyn.html", label: "A Sunday in Brooklyn" },
   ],
   eyebrowText: "Journal · Itinerary",
-  title: "A Sunday in Brooklyn",
+  title: "A Sunday in Brooklyn, New York",
   lead: "One day on the other side of the river, paced like a Sunday rather than a sightseeing sprint: a waterfront walk, a long lunch, a park afternoon and the skyline at dusk.",
   meta: metaItems("One day", "Brooklyn", "Verified November 2026"),
 })}

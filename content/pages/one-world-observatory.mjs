@@ -64,7 +64,7 @@ export default {
       heroImage: "one-wtc.webp",
       heroAlt: "One World Trade Center rising above Lower Manhattan",
       eyebrowText: "Observation deck",
-      h1: "One World Observatory",
+      h1: "One World Observatory, New York",
       lead: "The tallest deck in the city, at the top of One World Trade Center. You come here for the harbour: the Statue of Liberty, the bridges, the islands and the whole southern edge of Manhattan.",
       heroMeta: ["Tallest deck", "From $51", "Open daily", "Lower Manhattan"],
       facts: [

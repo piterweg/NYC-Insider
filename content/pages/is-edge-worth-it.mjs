@@ -49,10 +49,10 @@ export default {
       crumbs: [
         { href: "index.html", label: "Home" },
         { href: "attractions.html", label: "Things to Do" },
-        { href: "is-edge-worth-it.html", label: "Is Edge worth it?" },
+        { href: "is-edge-worth-it.html", label: "Is Edge worth it in New York?" },
       ],
       eyebrowText: "Observation deck verdict",
-      h1: "Is Edge worth it?",
+      h1: "Is Edge worth it in New York?",
       lead: "Edge sells one thing better than any other New York deck: the feeling of standing outside a hundred floors up, with a glass floor under your feet. Whether that is worth the ticket depends on what you want from a skyline view.",
       heroMeta: ["Around $44–69", "100th floor · 345 m", "Hudson Yards", "Prices checked November 2026"],
       verdictTitle: "The short answer",

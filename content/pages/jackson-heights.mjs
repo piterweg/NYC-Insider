@@ -59,7 +59,7 @@ export default {
         { href: "jackson-heights.html", label: "Jackson Heights" },
       ],
       eyebrowText: "Queens · Jackson Heights",
-      h1: "Jackson Heights, block by block",
+      h1: "Jackson Heights, Queens, New York, block by block",
       lead: "Jackson Heights is one of the most linguistically diverse places on earth, and it eats like it. The blocks around 74th Street and Roosevelt Avenue are the best food crawl in New York, and the garden apartment blocks behind them are quietly beautiful.",
       heroMeta: ["Queens", "2–3 hours", "7/E/F/M/R", "Busiest at lunchtime"],
       facts: [

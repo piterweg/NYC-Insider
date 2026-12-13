@@ -77,7 +77,7 @@ ${pageHero({
     { href: "broadway-guide.html", label: "Broadway tickets" },
   ],
   eyebrowText: "Theatre District",
-  title: "Broadway tickets, without the guesswork",
+  title: "New York Broadway tickets, without the guesswork",
   lead: "Broadway tickets are not one price but a range, and the range depends on how you buy. Here is how the system works, what TKTS and rush really save, and when full price makes sense.",
   meta: metaItems("Average paid $131.09", "TKTS up to 50% off", "Rush and lottery", "Prices checked November 2026"),
 })}

@@ -30,7 +30,7 @@ ${pageHero({
     { href: "about.html", label: "About" },
   ],
   eyebrowText: "About NYCTrove",
-  title: "The city, without the noise",
+  title: "New York, without the noise",
   lead: "An independent guide to New York City for people who want to understand the place, not just tick it off. We write the advice we wish someone had given us: specific, dated and honest about what we do not know.",
   meta: metaItems("Independent", "All five boroughs", "Updated November 2026"),
 })}

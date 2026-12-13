@@ -47,7 +47,7 @@ ${pageHero({
     { href: "passes.html", label: "Passes" },
   ],
   eyebrowText: "Passes and tickets",
-  title: "Passes, compared honestly",
+  title: "New York passes, compared honestly",
   lead: "A sightseeing pass is a bet that you will visit enough paid attractions to beat the ticket price. Sometimes that bet is easy money. Here are five passes, the break-even maths and a calculator.",
   meta: metaItems("5 passes", "Prices checked November 2026", "Break-even maths", "Calculator"),
 })}

@@ -14,7 +14,7 @@ export default {
     {
       "@context": "https://schema.org",
       "@type": "Article",
-      headline: "Walking tours of Manhattan: guided vs self-guided",
+      headline: "New York walking tours of Manhattan: guided vs self-guided",
       description: "A practical guide to walking tours in Manhattan and how to choose one.",
       author: { "@type": "Organization", name: "NYCTrove" },
       datePublished: "2026-12-08",
@@ -31,7 +31,7 @@ ${pageHero({
     { href: "manhattan-walking-tours.html", label: "Walking tours" },
   ],
   eyebrowText: "Walks",
-  title: "Walking tours of Manhattan",
+  title: "New York walking tours of Manhattan",
   lead: "A good walking tour is the cheapest way to understand a neighbourhood. A bad one is a slow queue with facts. Here is how to choose, and where to walk without a guide.",
   meta: metaItems("Free and paid", "2–3 hours", "Tip-based tours", "Check the route"),
 })}

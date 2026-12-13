@@ -39,7 +39,7 @@ ${pageHero({
     { href: "boroughs.html", label: "Boroughs" },
   ],
   eyebrowText: "Boroughs",
-  title: "Five boroughs, five different cities",
+  title: "New York's five boroughs, five different cities",
   lead: "Manhattan is the postcard. Brooklyn is the culture. Queens is the food. The Bronx is the history. Staten Island is the breathing space. Here is how to choose where to spend your time — and why it is worth crossing the river at least once.",
   meta: metaItems("5 borough guides", "62 neighbourhoods", "All reachable by subway or ferry"),
 })}

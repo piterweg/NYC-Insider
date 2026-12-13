@@ -75,7 +75,7 @@ export default {
         { href: "brooklyn-bridge.html", label: "Brooklyn Bridge" },
       ],
       eyebrowText: "Attraction · Lower Manhattan and Brooklyn",
-      h1: "The Brooklyn Bridge, walked in the right direction",
+      h1: "The Brooklyn Bridge in New York, walked in the right direction",
       lead: "The Brooklyn Bridge walkway is free, open around the clock and the best value sight in New York. It is also narrow, shared with commuter cyclists and at its worst in the middle of a sunny afternoon.",
       heroMeta: ["1.3 miles", "Free", "30–40 minutes each way", "Best at sunrise"],
       facts: [

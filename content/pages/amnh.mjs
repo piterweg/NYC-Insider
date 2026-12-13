@@ -74,7 +74,7 @@ export default {
         { href: "amnh.html", label: "AMNH" },
       ],
       eyebrowText: "Attraction · Upper West Side",
-      h1: "A natural history museum that rewards a plan",
+      h1: "New York's natural history museum that rewards a plan",
       lead: "The American Museum of Natural History is the rare museum that works for a mixed group: dinosaurs for the children, space for the adults, and a great building around both. A little planning is the difference between a half-day and a shuffle.",
       heroMeta: ["Upper West Side", "Half a day", "Timed tickets advised", "From $28"],
       facts: [

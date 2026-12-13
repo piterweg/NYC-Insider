@@ -31,7 +31,7 @@ ${pageHero({
     { href: "skip-times-square-nyc.html", label: "Skip Times Square" },
   ],
   eyebrowText: "Alternatives",
-  title: "Skip Times Square. See this instead.",
+  title: "Skip Times Square: a better New York evening",
   lead: "Times Square is a crossing, not a destination. See it once, take the photo, then spend the evening somewhere with a table, a view or a story.",
   meta: metaItems("8 alternatives", "Free options", "When it is worth it"),
 })}

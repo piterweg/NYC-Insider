@@ -64,7 +64,7 @@ export default {
       heroImage: "summit-vanderbilt.webp",
       heroAlt: "SUMMIT One Vanderbilt rising above Grand Central Terminal in Midtown",
       eyebrowText: "Observation deck",
-      h1: "SUMMIT One Vanderbilt",
+      h1: "SUMMIT One Vanderbilt, New York",
       lead: "Part observation deck, part art installation. You come for the skyline and spend most of the visit looking at the city reflected in the floor, the ceiling and everything in between.",
       heroMeta: ["Three levels", "Around $44–62", "Mirrored interiors", "Above Grand Central"],
       facts: [

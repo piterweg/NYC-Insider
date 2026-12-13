@@ -20,7 +20,7 @@ export default {
         { href: "brooklyn.html", label: "Brooklyn" },
       ],
       eyebrowText: "Borough 02 · Brooklyn",
-      title: "Brooklyn",
+      title: "Brooklyn, New York",
       lead: "Waterfront parks, brownstone streets, the best restaurants in the city and a bridge that is still the most impressive piece of infrastructure you will walk across. Cross the river once and you will understand why people move here.",
       meta: ["2.6 million residents", "71 square miles", "A/C/F/L/2/3/4/5", "1–2 days"],
       introEyebrow: "The borough",

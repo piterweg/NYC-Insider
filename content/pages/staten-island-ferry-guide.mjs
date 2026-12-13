@@ -81,7 +81,7 @@ export default {
         { href: "staten-island-ferry-guide.html", label: "Staten Island Ferry" },
       ],
       eyebrowText: "Attraction · Lower Manhattan",
-      h1: "The Staten Island Ferry, ridden well",
+      h1: "The Staten Island Ferry in New York, ridden well",
       lead: "The Staten Island Ferry is a free commuter boat that doubles as the best no-cost view of the harbour. It takes about 25 minutes each way, runs all day and all night and passes the Statue of Liberty. Here is how to ride it without the usual mistakes.",
       heroMeta: ["Free", "About 25 minutes each way", "24 hours a day", "Whitehall Terminal"],
       facts: [

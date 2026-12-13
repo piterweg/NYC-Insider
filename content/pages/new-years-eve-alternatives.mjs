@@ -31,7 +31,7 @@ export default {
       heroImage: "times-square-night.webp",
       heroAlt: "Times Square's billboards glowing above the street at night",
       eyebrowText: "Seasonal guide · New Year's Eve",
-      h1: "New Year's Eve Alternatives",
+      h1: "New Year's Eve Alternatives in New York",
       lead: "Times Square is the famous way to see midnight in New York, not the only one. A booked table, a show, a comedy club or a Brooklyn waterfront give you the same countdown without the six hours of standing — and in most cases you need to decide weeks, not hours, in advance.",
       heroMeta: ["31 December", "Ball drop free, no tickets", "Arrive early afternoon for Times Square", "Book alternatives ahead"],
       facts: [

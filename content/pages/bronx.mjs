@@ -20,7 +20,7 @@ export default {
         { href: "bronx.html", label: "The Bronx" },
       ],
       eyebrowText: "Borough 04 · The Bronx",
-      title: "The Bronx",
+      title: "The Bronx, New York",
       lead: "Baseball, a world-class zoo, the real Little Italy and the Art Deco grandeur of the Grand Concourse. The Bronx is the borough most visitors skip — which is exactly why it is worth the trip.",
       meta: ["1.4 million residents", "42 square miles", "4/B/D · Metro-North", "Half–full day"],
       introEyebrow: "The borough",

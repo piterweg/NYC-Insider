@@ -21,7 +21,7 @@ export default {
         { href: "manhattan.html", label: "Manhattan" },
       ],
       eyebrowText: "Borough 01 · Manhattan",
-      title: "Manhattan",
+      title: "Manhattan, New York",
       lead: "The island everyone pictures when they picture New York — and, with a little planning, a place where you can still find quiet streets, old bars and a skyline all to yourself.",
       meta: ["1.6 million residents", "23 square miles", "All subway lines", "2–4 days"],
       introEyebrow: "The island",

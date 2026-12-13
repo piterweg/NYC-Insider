@@ -75,7 +75,7 @@ export default {
         { href: "met-museum.html", label: "The Met" },
       ],
       eyebrowText: "Attraction · Museum Mile",
-      h1: "The Met, without trying to see everything",
+      h1: "The Met in New York, without trying to see everything",
       lead: "The Metropolitan Museum of Art is one of the great museums on earth, and that is precisely the problem: it is too large to finish. The visitors who enjoy it most arrive with a short list, use the late nights and accept that they will come back.",
       heroMeta: ["Fifth Avenue at 82nd Street", "3–4 hours", "From $30", "Closed Wednesdays"],
       facts: [

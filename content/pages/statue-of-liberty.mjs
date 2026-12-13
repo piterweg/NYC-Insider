@@ -2,7 +2,7 @@ import { renderAttractionPage } from "../attraction-template.mjs";
 
 const faqItems = [
   {
-    q: "Do I need to book the Statue of Liberty ferry in advance?",
+    q: "Do I need to book the Statue of Liberty, New York ferry in advance?",
     a: "<p>Yes. Ferries sell out, and the first departures sell out first. Book on the official Statue City Cruises site, which is the only National Park Service-authorised operator, and ignore anyone selling tickets on the street.</p>",
   },
   {
@@ -65,7 +65,7 @@ export default {
       heroImage: "statue-of-liberty-sunset.webp",
       heroAlt: "The Statue of Liberty silhouetted against a fiery sunset over New York harbour",
       eyebrowText: "Landmark",
-      h1: "Statue of Liberty",
+      h1: "Statue of Liberty, New York",
       lead: "A working harbour crossing, not just a monument. The ferry is the only way to land on Liberty Island, and the same ticket carries you on to Ellis Island and its immigration museum.",
       heroMeta: ["Ferry from Battery Park", "From $25.50", "Liberty and Ellis Island", "4–5 hours"],
       facts: [

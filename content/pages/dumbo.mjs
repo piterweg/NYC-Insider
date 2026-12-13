@@ -59,7 +59,7 @@ export default {
         { href: "dumbo.html", label: "DUMBO" },
       ],
       eyebrowText: "Brooklyn · DUMBO",
-      h1: "DUMBO: two bridges, one perfect view",
+      h1: "DUMBO, Brooklyn, New York: two bridges, one perfect view",
       lead: "DUMBO is four blocks of cobblestones between the Brooklyn and Manhattan bridges, and it contains the most photographed view in Brooklyn. It is small, scenic and best done on foot in two or three hours.",
       heroMeta: ["Brooklyn", "2–3 hours", "A/C · F · Ferry", "Busiest from late morning"],
       facts: [

@@ -54,7 +54,7 @@ export default {
         { href: "upper-west-side.html", label: "Upper West Side" },
       ],
       eyebrowText: "Manhattan · Upper West Side",
-      h1: "The Upper West Side, from museum to river",
+      h1: "The Upper West Side, New York, from museum to river",
       lead: "The Upper West Side is where New Yorkers go to live rather than to sightsee, which is exactly why it works as a visitor: a world-class museum, the quiet west side of Central Park, the Hudson at the end of the street and a Broadway full of delis and diners.",
       heroMeta: ["Manhattan", "Half a day", "1/2/3 · B/C", "Family-friendly"],
       facts: [
