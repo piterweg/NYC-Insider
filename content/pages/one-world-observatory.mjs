@@ -1,6 +1,7 @@
 import { renderAttractionPage } from "../attraction-template.mjs";
 
 const faqItems = [
+{ q: "Is One World Observatory worth it?", a: "<p>Yes for the harbour and Lower Manhattan views, especially if you are already visiting the 9/11 Memorial. For a classic Midtown skyline, Top of the Rock or the Empire State Building frame the city better.</p>" },
   {
     q: "How long should I allow at One World Observatory?",
     a: "<p>Plan 1–1.5 hours, including security and the Sky Pod lifts. The observatory is compact, and most visitors spend their time on the harbour side rather than circulating the whole floor.</p>",

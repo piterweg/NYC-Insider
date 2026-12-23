@@ -307,6 +307,7 @@ ${pageHero({
   <div class="container">
     ${sectionHead({ eyebrowText: "Questions", title: "Budget questions", lead: "" })}
     ${faq([
+      { q: "How much does a trip to New York cost?", a: "<p>As a rough guide, budget $130–200 per person per day excluding the hotel for food, transport and one paid attraction. Add accommodation, flights and a pass or show for the full total.</p>" },
       {
         q: "Is $100 a day enough in New York?",
         a: "<p>Not comfortably. Our budget band starts at around $130–200 per person per day excluding the hotel, which covers casual food, one paid attraction and the subway. Below that you limit meals and sights.</p>",

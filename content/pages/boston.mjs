@@ -216,6 +216,7 @@ export default {
       ],
       source: "boston",
       faq: [
+      { q: "Is a New York to Boston day trip worth it?", a: "<p>As a true day trip, no: three and a half to four hours each way leaves little time. Stay one or two nights and treat it as a weekend.</p>" },
         {
           q: "Is Boston a good day trip from New York?",
           a: "<p>Not really. The fastest trains take about three and a half hours, so a same-day return means roughly eight hours of travel for four or five hours in the city. Stay one night at least.</p>",

@@ -1,6 +1,7 @@
 import { renderItineraryPage } from "../itinerary-template.mjs";
 
 const faqItems = [
+{ q: "Is 2 days enough in NYC?", a: "<p>Yes for the headline sights: one skyline, one museum or park, the Statue of Liberty, the 9/11 Memorial and the Brooklyn Bridge. It is not enough for the outer boroughs.</p>" },
   {
     q: "Is two days enough for New York?",
     a: "<p>It is enough for the headline sights: one skyline, one museum or park, the Statue of Liberty, the 9/11 Memorial and the Brooklyn Bridge. It is not enough for the outer boroughs.</p>",
@@ -27,7 +28,7 @@ export default {
   path: "2-days-in-nyc.html",
   navSection: "itineraries",
   bodyClass: "page-inner",
-  title: "2 Days in NYC: A Two-Day Itinerary",
+  title: "Is 2 Days Enough in NYC? Two-Day Itinerary",
   description:
     "Two days in New York, split cleanly: Midtown and Central Park on day one, the harbour, 9/11 Memorial and Brooklyn Bridge on day two, with prices and timing.",
   priority: "0.8",
@@ -54,8 +55,8 @@ export default {
       heroImage: "times-square-night.webp",
       heroAlt: "Times Square at night, its billboards lighting the street below",
       eyebrowText: "Itinerary · 2 days",
-      h1: "Two days in New York",
-      lead: "One day uptown, one day at the harbour. Two days covers the icons if you resist crossing town twice — and both days end somewhere worth eating.",
+      h1: "Is two days enough in New York?",
+      lead: "Yes — two days is enough for the icons: one day uptown, one day at the harbour. It covers the highlights if you resist crossing town twice — and both days end somewhere worth eating.",
       heroMeta: ["2 days", "2 boroughs", "10 stops", "One ferry"],
       facts: [
         { label: "Days", value: "2 full days" },

@@ -114,6 +114,7 @@ ${pageHero({
         <h2 style="font-size:var(--step-3);margin-top:.7rem">${d.practicalTitle || "Planning notes"}</h2>
         <div class="prose" style="color:var(--text-on-dark-muted);margin-top:1.2rem">
           <p>${d.crowds}</p>
+          <h3 style="margin-top:1.2rem">What to wear in New York in ${d.monthName}</h3>
           <p>${d.packing}</p>
           ${d.packingItems ? `<div class="checklist packing-list">${d.packingItems.map((item) => `<label class="check"><input type="checkbox" /> ${item}</label>`).join("")}</div>` : ""}
         </div>

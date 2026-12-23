@@ -271,6 +271,7 @@ ${sectionStrip({ active: "when-to-visit.html" })}
   <div class="container">
     ${sectionHead({ eyebrowText: "Questions", title: "When-to-visit questions", lead: "" })}
     ${faq([
+      { q: "What is the cheapest month to visit New York?", a: "<p>Late January and February usually have the lowest hotel rates outside holiday weekends, with early December a close second. Summer and the Christmas weeks are the most expensive.</p>" },
       {
         q: "What is the best month to visit New York?",
         a: "<p>May and September are the safest answers: warm, comfortable and less extreme than midsummer. Mid-April to mid-June and September to early October are the best windows.</p>",

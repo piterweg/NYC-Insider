@@ -215,6 +215,7 @@ export default {
       ],
       source: "hudson-valley",
       faq: [
+      { q: "Can I do the Hudson Valley as a day trip from New York without a car?", a: "<p>Yes. Take Metro-North from Grand Central to Beacon or Cold Spring; both are walkable from the station.</p>" },
         {
           q: "Can you visit the Hudson Valley as a day trip from New York?",
           a: "<p>Yes, easily. Metro-North from Grand Central reaches Beacon in about an hour and twenty minutes, and Dia Beacon, Main Street and Storm King all fit into one day. Take an early train.</p>",

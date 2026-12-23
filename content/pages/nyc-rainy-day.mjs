@@ -220,6 +220,7 @@ ${pageHero({
   <div class="container">
     ${sectionHead({ eyebrowText: "Questions", title: "Rainy-day questions", lead: "" })}
     ${faq([
+      { q: "What should I do in New York when it rains?", a: "<p>Pick one big museum (the Met, MoMA or AMNH), add a covered landmark such as Grand Central or the Oculus, and keep the evening for a long dinner or a Broadway show.</p>" },
       {
         q: "How often does it rain in New York?",
         a: "<p>About 125 days a year, or 9–11 wet days in most months. Rain is usually heavy and short rather than an all-day drizzle, so a wet morning often turns into a usable afternoon.</p>",

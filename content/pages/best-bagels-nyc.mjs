@@ -231,6 +231,7 @@ ${pageHero({
   <div class="container">
     ${sectionHead({ eyebrowText: "Questions", title: "Bagel questions, answered", lead: "" })}
     ${faq([
+      { q: "Which bagels are best in New York for tourists?", a: "<p>Look for a shop that boils before baking and serves them warm. Classic picks are in the East Village and Brooklyn; avoid the airport and Midtown chains if you can.</p>" },
       {
         q: "What makes a New York bagel different?",
         a: "<p>It is hand-rolled, boiled before it is baked, and baked to a dense, chewy ring. The boil sets the crust and gives the chew; the water is debated, but the technique is not.</p>",

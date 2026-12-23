@@ -1,6 +1,7 @@
 import { renderAttractionPage } from "../attraction-template.mjs";
 
 const faqItems = [
+{ q: "Is Summit One Vanderbilt worth it?", a: "<p>Yes if you want the mirrored art-installation experience and a skyline view in one visit. For a pure observation deck, Top of the Rock or Edge can be cheaper; for a museum-heavy trip, CityPASS may not include it.</p>" },
   {
     q: "What should I wear to SUMMIT?",
     a: "<p>Trousers, jeans or shorts. The floors and ceilings are mirrored, so skirts and dresses leave you exposed in the reflection. Complimentary shoe covers are provided, and you keep your shoes on underneath.</p>",

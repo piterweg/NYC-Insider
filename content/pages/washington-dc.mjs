@@ -215,6 +215,7 @@ export default {
       ],
       source: "washington-dc",
       faq: [
+      { q: "Should I take the train or bus from New York to Washington DC?", a: "<p>The train is faster and more comfortable: about 3–3.5 hours on Amtrak or a slower regional service. Buses are cheaper but can take 4.5–5 hours with traffic.</p>" },
         {
           q: "Can you visit Washington, D.C. in a day?",
           a: "<p>Yes, but you will be choosing. Amtrak takes about three hours each way, which leaves five or six hours in the city. One museum, the Capitol and a walk along the Mall is realistic.</p>",

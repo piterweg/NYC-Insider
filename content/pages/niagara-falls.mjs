@@ -221,6 +221,7 @@ export default {
       ],
       source: "niagara-falls",
       faq: [
+      { q: "How do I get to Niagara Falls from New York without a car?", a: "<p>Take Amtrak from Penn Station to Niagara Falls, or a flight to Buffalo followed by a shuttle or taxi. Tour buses are the other car-free option.</p>" },
         {
           q: "Can you visit Niagara Falls as a day trip from New York?",
           a: "<p>No. The train takes about nine hours each way and runs once a day. The organised bus tours do it in one long day, but you will spend most of it travelling.</p>",

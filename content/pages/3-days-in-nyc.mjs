@@ -18,7 +18,7 @@ export default {
   path: "3-days-in-nyc.html",
   navSection: "itineraries",
   bodyClass: "page-inner",
-  title: "3 Days in NYC — A Day-by-Day Itinerary",
+  title: "Is 3 Days Enough in NYC? Three-Day Itinerary",
   description:
     "A realistic 3-day New York City itinerary: what to see each day, in what order, how long it takes, where to eat and what to skip on a short first trip.",
   priority: "0.8",
@@ -43,8 +43,8 @@ ${pageHero({
     { href: "3-days-in-nyc.html", label: "3 days" },
   ],
   eyebrowText: "Itinerary · 3 days",
-  title: "Three days in New York",
-  lead: "The short-break plan: one skyline morning, one harbour day, one park-and-neighbourhood day. Every stop is clustered so you spend your time in New York, not on the F train.",
+  title: "Is three days enough in New York?",
+  lead: "Yes — three days is enough for a strong first trip: one skyline morning, one harbour day, one park-and-neighbourhood day. Every stop is clustered so you spend your time in New York, not on the F train.",
   meta: metaItems("3 days", "4–6 stops a day", "Public transport", "Best for first-timers"),
 })}
 
@@ -175,6 +175,7 @@ ${pageHero({
       lead: "",
     })}
     ${faq([
+        { q: "Is 3 days enough in NYC?", a: "<p>Yes. Three days covers one skyline, one harbour day, one park-and-neighbourhood day and a Broadway show if you book ahead.</p>" },
       { q: "Is 3 days enough for the Statue of Liberty and a Broadway show?", a: "<p>Yes — both fit comfortably on this plan. Book the first ferry of the morning and a show on night one or two, then leave the third evening free.</p>" },
       { q: "What should I skip on a short trip?", a: "<p>Museum marathons, the Bronx and Queens, and any attraction that requires a two-hour queue for a view you get free from the Staten Island Ferry (see our <a href=\"attractions.html\">attractions guide</a>).</p>" },
       { q: "Do I need a sightseeing pass for three days?", a: "<p>Usually not. On this plan you pay for four to six attractions; CityPASS only makes sense if you intend to visit five. See the <a href=\"passes.html\">pass comparison</a> for the maths.</p>" },

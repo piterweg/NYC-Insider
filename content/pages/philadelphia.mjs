@@ -220,6 +220,7 @@ export default {
       ],
       source: "philadelphia",
       faq: [
+      { q: "Can I do New York to Philadelphia as a day trip by train?", a: "<p>Yes. Amtrak or NJ Transit gets you there in about 1–1.5 hours, and the historic core is walkable from 30th Street Station or Jefferson Station.</p>" },
         {
           q: "Is Philadelphia worth a day trip from New York?",
           a: "<p>Yes. It is the easiest day trip out of the city: a short Amtrak ride, a compact and walkable historic core, and a market worth planning lunch around.</p>",
