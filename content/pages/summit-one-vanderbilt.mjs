@@ -171,6 +171,11 @@ export default {
           meta: "Prices checked November 2026",
         },
       ],
+      relatedHtml: `<section class="section">
+  <div class="container container--narrow">
+    <div class="callout"><p><strong>Related guide:</strong> <a href="top-of-the-rock-vs-summit-one-vanderbilt.html">Top of the Rock vs SUMMIT One Vanderbilt</a></p></div>
+  </div>
+</section>`,
       source: "summit-one-vanderbilt",
       faqTitle: "SUMMIT questions",
       faq: faqItems,

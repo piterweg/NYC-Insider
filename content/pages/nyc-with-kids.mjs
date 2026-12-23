@@ -1,6 +1,7 @@
 import { renderItineraryPage } from "../itinerary-template.mjs";
 
 const faqItems = [
+  { q: "Is New York good with toddlers?", a: "<p>Yes, with a slower pace. One anchor a day, a park after lunch and an early dinner work better than a sightseeing checklist; the Staten Island Ferry and Central Park are easy wins.</p>" },
   {
     q: "What ages is this itinerary for?",
     a: "<p>Roughly 4 to 12. Toddlers: one anchor a day. Teenagers: add a museum or a Broadway matinee.</p>",
@@ -27,7 +28,7 @@ export default {
   path: "nyc-with-kids.html",
   navSection: "itineraries",
   bodyClass: "page-inner",
-  title: "NYC with Kids — A 3-Day Family Itinerary",
+  title: "NYC with Toddlers and Kids: 3-Day Itinerary",
   description:
     "New York with children, paced around their energy: the natural history museum, Central Park playgrounds, a shortened Statue ferry and Brooklyn Bridge Park.",
   priority: "0.8",

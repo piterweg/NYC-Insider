@@ -387,6 +387,16 @@ ${ctaBand({
   })}`,
 })}
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="citypass-vs-go-city-nyc.html">CityPASS vs Go City New York: which pass wins?</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "attractions.html", label: "Things to do" },
   next: { href: "plan-your-trip.html", label: "Plan your trip" },

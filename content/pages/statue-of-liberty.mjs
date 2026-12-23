@@ -180,6 +180,11 @@ export default {
           meta: "12 free ideas",
         },
       ],
+      relatedHtml: `<section class="section">
+  <div class="container container--narrow">
+    <div class="callout"><p><strong>Related guide:</strong> <a href="statue-of-liberty-crown-vs-pedestal.html">Statue of Liberty crown vs pedestal tickets</a></p></div>
+  </div>
+</section>`,
       source: "statue-of-liberty",
       faqTitle: "Statue of Liberty questions",
       faq: faqItems,

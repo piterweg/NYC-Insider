@@ -15,7 +15,7 @@ export default {
   path: "where-to-stay.html",
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "Where to Stay in NYC — Areas Compared",
+  title: "Where to Stay in NYC: Best Areas for First-Timers",
   description:
     "Where to stay in New York City: eleven neighbourhoods compared by nightly price, subway access and who each one suits, plus hotel tax and booking advice.",
   priority: "0.9",
@@ -254,7 +254,7 @@ ${pageHero({
     ${sectionHead({ eyebrowText: "Questions", title: "Where to stay — common questions", lead: "" })}
     ${faq([
       {
-        q: "Which area is best for a first visit?",
+        q: "What is the best area to stay in NYC for a first time?",
         a: "<p>Midtown, unless noise and crowds bother you. It is the only area where the Empire State Building, Times Square, Bryant Park, Grand Central and the theatres are all within a walk. The Upper West Side is the calmer alternative, with the park and the American Museum of Natural History on the doorstep.</p>",
       },
       {
@@ -296,6 +296,18 @@ ${pageHero({
 
 <section class="section">
   <div class="container">
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>
+        <li><a href="new-jersey-vs-nyc-hotel.html">Is it cheaper to stay in New Jersey than NYC?</a></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
     ${newsletter({
       title: "Where to stay, when it matters",
       text: "Hotel areas, honest rate advice and one useful New York email a week. No spam, ever.",

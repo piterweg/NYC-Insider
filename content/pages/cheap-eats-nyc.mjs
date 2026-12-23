@@ -319,6 +319,16 @@ ${ctaBand({
 </section>
 
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="cheap-eats-near-times-square.html">Cheap eats near Times Square: where to walk</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "best-pizza-nyc.html", label: "Best pizza in NYC" },
   next: { href: "best-bagels-nyc.html", label: "Best bagels in NYC" },

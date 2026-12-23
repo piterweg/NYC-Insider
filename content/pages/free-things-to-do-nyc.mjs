@@ -292,6 +292,16 @@ ${pageHero({
 </section>
 
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="free-things-nyc-at-night.html">Free things to do in New York at night</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "journal.html", label: "The Journal" },
   next: { href: "sunday-in-brooklyn.html", label: "A Sunday in Brooklyn" },
