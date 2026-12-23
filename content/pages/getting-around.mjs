@@ -89,9 +89,9 @@ ${pageHero({
         [
           "<strong>EWR</strong>",
           "AirTrain + NJ Transit",
-          "Around $20–25",
-          "30–45 min",
-          "Runs to Penn Station; the most predictable route from Newark.",
+          "$16.80",
+          "Around 60 min",
+          "NJ Transit + AirTrain from Penn Station; not 24/7.",
         ],
         [
           "<strong>EWR</strong>",
@@ -118,7 +118,7 @@ ${pageHero({
         <h2 style="font-size:var(--step-3);margin-top:.7rem">The subway, and how to pay for it</h2>
         <p class="lead">The subway runs 24 hours a day and reaches everywhere a visitor is likely to go. It is also the cheapest part of a New York trip by a wide margin.</p>
         <p>The base fare is <strong>$3.00</strong> for the subway and local buses (from 4 January 2026), with a reduced fare of $1.50 for eligible riders; express buses cost $7.25. Pay by tapping a contactless card, phone or watch on the turnstile reader, or use an OMNY card ($1 introductory fee) from a vending machine.</p>
-        <p class="muted">Fare capping is the part most visitors miss. Tap the same card every time and after 12 fares in any rolling seven days, further rides are free — about <strong>$36 a week</strong>, or $67 including express buses; the reduced-fare cap is $17.50. MetroCard sales and refills ended on 1 January 2026, and existing cards are accepted into 2026 only until the MTA announces a cut-off. Do not plan around buying one.</p>
+        <p class="muted">Fare capping is the part most visitors miss. Tap the same card every time and after $35 in any rolling seven days, further rides are free — about <strong>$35 a week</strong>, or $67 including express buses; the reduced-fare cap is $17.50. MetroCard sales and refills ended on 1 January 2026, and existing cards are accepted into 2026 only until the MTA announces a cut-off. Do not plan around buying one.</p>
       </div>
       <div>
         ${table({
@@ -128,7 +128,7 @@ ${pageHero({
             ["Subway and local bus", "$3.00", "Reduced fare $1.50"],
             ["Express bus", "$7.25", "Capped separately"],
             ["OMNY single-ride ticket", "$3.50", "2-hour validity, no subway-to-bus transfer"],
-            ["Weekly fare cap", "Around $36", "12 fares in a rolling 7 days, then free"],
+            ["Weekly fare cap", "$35", "Same card or device, rolling 7 days"],
             ["Cap including express bus", "$67", "Same card or device throughout"],
             ["OMNY card", "$1 introductory fee", "Load at station vending machines"],
           ],
@@ -316,6 +316,20 @@ ${pageHero({
     <div class="callout">
       <p><strong>Related guides</strong></p>
       <ul>      <li><a href="nyc-safety.html">Is New York safe? A practical guide</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="jfk-to-manhattan.html">JFK to Manhattan: AirTrain, subway, LIRR or taxi</a></li>
+      <li><a href="newark-airport-to-manhattan.html">Newark Airport to Manhattan: train, bus or taxi</a></li>
+      <li><a href="laguardia-to-midtown.html">LaGuardia to Midtown: the free Q70 and subway</a></li>
+      <li><a href="omny-vs-metrocard.html">OMNY vs MetroCard: how visitors pay</a></li>
+      <li><a href="nyc-subway-safety.html">Is the NYC subway safe?</a></li></ul>
     </div>
   </div>
 </section>

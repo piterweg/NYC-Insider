@@ -84,3 +84,13 @@ The keyword set includes `where to go in [month] in the USA`, `best places to vi
 2. Add a packing checklist section to the monthly pages.
 3. Build a proper rooftop bar list with named venues once each one is verified.
 4. Continue the safety page with precinct-level NYPD CompStat links.
+## Transport long-tails added 23 December 2026
+
+| Keyword | Page |
+|---|---|
+| how to get from JFK to Manhattan | `jfk-to-manhattan.html` |
+| how to get from Newark Airport to Manhattan | `newark-airport-to-manhattan.html` |
+| how to get from LaGuardia to Midtown | `laguardia-to-midtown.html` |
+| OMNY vs MetroCard; do tourists need a MetroCard | `omny-vs-metrocard.html` |
+| is the NYC subway safe for tourists | `nyc-subway-safety.html` |
+| NYC Restaurant Week 2027 dates | `restaurant-week-nyc.html` (updated: 19 Jan–11 Feb 2027) |

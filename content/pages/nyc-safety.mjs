@@ -96,6 +96,16 @@ ${pageHero({
   </div>
 </section>
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="nyc-subway-safety.html">Is the New York City subway safe?</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({ prev: { href: "plan-your-trip.html", label: "Plan your trip" }, next: { href: "getting-around.html", label: "Getting around" } })}
 `,
 };

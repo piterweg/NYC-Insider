@@ -127,6 +127,20 @@
       <description>Day-by-day New York City itineraries for 3, 5 and 7 day trips: what to see, in what order, how long it takes and where to eat between stops.</description>
     </item>
     <item>
+      <title>JFK to Manhattan, New York: AirTrain, Subway or Taxi</title>
+      <link>https://nyctrove.com/jfk-to-manhattan.html</link>
+      <guid isPermaLink="true">https://nyctrove.com/jfk-to-manhattan.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to get from JFK to Manhattan: AirTrain plus subway, LIRR, taxi and rideshare, with current fares, journey times and the fastest option for each terminal.</description>
+    </item>
+    <item>
+      <title>LaGuardia to Midtown, New York: Q70, Subway or Taxi</title>
+      <link>https://nyctrove.com/laguardia-to-midtown.html</link>
+      <guid isPermaLink="true">https://nyctrove.com/laguardia-to-midtown.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to get from LaGuardia to Midtown Manhattan: the free Q70 bus, the M60, subway connections, LIRR from Woodside, taxi times and current fares.</description>
+    </item>
+    <item>
       <title>Manhattan, New York: Sights, Areas and Food</title>
       <link>https://nyctrove.com/manhattan.html</link>
       <guid isPermaLink="true">https://nyctrove.com/manhattan.html</guid>
@@ -139,6 +153,20 @@
       <guid isPermaLink="true">https://nyctrove.com/neighbourhoods.html</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <description>Nine New York neighbourhoods worth planning a morning around, with what each is best for, how long to allow and the subway that gets you there.</description>
+    </item>
+    <item>
+      <title>Newark Airport to Manhattan, New York: Train or Bus</title>
+      <link>https://nyctrove.com/newark-airport-to-manhattan.html</link>
+      <guid isPermaLink="true">https://nyctrove.com/newark-airport-to-manhattan.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>How to get from Newark Airport to Manhattan: NJ Transit and AirTrain, PATH, the 62 bus, taxi and rideshare, with current fares, times and overnight caveats.</description>
+    </item>
+    <item>
+      <title>OMNY vs MetroCard: How Tourists Pay in NYC</title>
+      <link>https://nyctrove.com/omny-vs-metrocard.html</link>
+      <guid isPermaLink="true">https://nyctrove.com/omny-vs-metrocard.html</guid>
+      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
+      <description>MetroCard sales ended on 1 January 2026. How OMNY works for visitors: contactless cards, the weekly cap, the $3 fare and whether you need a MetroCard.</description>
     </item>
     <item>
       <title>NYC Passes Compared — CityPASS vs Go City</title>
@@ -188,34 +216,6 @@
       <guid isPermaLink="true">https://nyctrove.com/where-to-stay.html</guid>
       <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
       <description>Where to stay in New York City: eleven neighbourhoods compared by nightly price, subway access and who each one suits, plus hotel tax and booking advice.</description>
-    </item>
-    <item>
-      <title>JFK vs Newark vs LaGuardia: Which NYC Airport?</title>
-      <link>https://nyctrove.com/which-nyc-airport.html</link>
-      <guid isPermaLink="true">https://nyctrove.com/which-nyc-airport.html</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>How New York&apos;s three airports compare: distance to Midtown, airlines, AirTrain and subway costs, taxi times and which one to choose for your trip.</description>
-    </item>
-    <item>
-      <title>10 New York First-Timer Mistakes to Avoid</title>
-      <link>https://nyctrove.com/nyc-first-timer-mistakes.html</link>
-      <guid isPermaLink="true">https://nyctrove.com/nyc-first-timer-mistakes.html</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>The ten mistakes that ruin a first New York trip: buying a pass too early, staying in Times Square, over-scheduling and ignoring subway distances.</description>
-    </item>
-    <item>
-      <title>Is New York Safe? A Practical Guide for Visitors</title>
-      <link>https://nyctrove.com/nyc-safety.html</link>
-      <guid isPermaLink="true">https://nyctrove.com/nyc-safety.html</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A calm, practical guide to safety in New York: which areas are busy, how to avoid pickpocketing and scams, subway safety, late nights and the numbers to call.</description>
-    </item>
-    <item>
-      <title>NYC Street Food Guide: What to Eat and Where</title>
-      <link>https://nyctrove.com/nyc-street-food-guide.html</link>
-      <guid isPermaLink="true">https://nyctrove.com/nyc-street-food-guide.html</guid>
-      <pubDate>Mon, 02 Nov 2026 00:00:00 GMT</pubDate>
-      <description>A practical New York street food guide: halal carts, tacos, dumplings, arepas and the neighbourhoods where the best cheap food is, with prices and ordering tips.</description>
     </item>
   </channel>
 </rss>

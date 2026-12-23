@@ -337,6 +337,18 @@ ${ctaBand({
   })}`,
 })}
 
+<section class="section">
+  <div class="container container--narrow">
+    <div class="callout">
+      <p><strong>Related guides</strong></p>
+      <ul>      <li><a href="jfk-to-manhattan.html">How to get from JFK to Manhattan</a></li>
+      <li><a href="newark-airport-to-manhattan.html">How to get from Newark to Manhattan</a></li>
+      <li><a href="laguardia-to-midtown.html">How to get from LaGuardia to Midtown</a></li></ul>
+    </div>
+  </div>
+</section>
+
+
 ${pageNav({
   prev: { href: "plan-your-trip.html", label: "Plan your trip" },
   next: { href: "getting-around.html", label: "Getting around" },

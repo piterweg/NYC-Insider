@@ -6,7 +6,7 @@ export default {
   path,
   navSection: "plan",
   bodyClass: "page-inner",
-  title: "NYC Restaurant Week — How It Works",
+  title: "NYC Restaurant Week 2027: Dates and How It Works",
   description:
     "NYC Restaurant Week explained: the two annual windows, the $30, $45 and $60 prix-fixe tiers, how to book, and when the promotion is actually good value.",
   priority: "0.8",
@@ -18,7 +18,7 @@ export default {
       "@type": "Article",
       headline: "NYC Restaurant Week — How It Works",
       author: { "@type": "Organization", name: "NYCTrove" },
-      dateModified: "2026-11-02",
+      dateModified: "2026-12-23",
     },
   ],
   render: () =>
@@ -31,17 +31,17 @@ export default {
       heroImage: "nyc-pizza-slice.webp",
       heroAlt: "A slice of New York pizza on a paper plate",
       eyebrowText: "Seasonal guide · Restaurant Week",
-      h1: "NYC Restaurant Week",
+      h1: "NYC Restaurant Week 2027",
       lead: "Twice a year, a long list of New York restaurants offers a fixed-price menu at one of three set prices. It is a genuine way to eat well for less — and a marketing event that rewards reading the menu before you book. Here is how to use it.",
       heroMeta: [
         "Late January–mid February",
         "Mid-July–mid August",
         "Prix-fixe $30 / $45 / $60",
-        "2027 dates TBA",
+        "19 January–11 February 2027",
       ],
       facts: [
         { label: "When", value: "Late January–mid February; mid-July–mid August" },
-        { label: "2027 dates", value: "TBA — check the official site" },
+        { label: "2027 dates", value: "19 January–11 February 2027" },
         { label: "Price", value: "Prix-fixe $30, $45 or $60 per person" },
         { label: "Best for", value: "Trying a restaurant above your usual budget" },
         { label: "Booking", value: "Reservations open ahead; book as soon as you can" },
@@ -51,7 +51,7 @@ export default {
       introLead:
         "Restaurant Week is a prix-fixe promotion: participating restaurants offer a limited menu at one of three set prices. What you save depends entirely on what the restaurant would charge for the same dishes outside the promotion.",
       introParagraphs: [
-        "The scheme runs twice a year, in late January to mid-February and mid-July to mid-August, usually for about four weeks and sometimes extended. Menus are priced at $30, $45 or $60 per person, typically with lunch at the lower end and dinner at the higher end. The exact 2027 dates are still to be announced; the current list of participating restaurants and dates is published by <a href=\"https://www.nyctourism.com/restaurant-week/\" rel=\"nofollow noopener\" target=\"_blank\">NYC Tourism</a>, and it changes each season.",
+        "The scheme runs twice a year, in late January to mid-February and mid-July to mid-August, usually for about four weeks and sometimes extended. Menus are priced at $30, $45 or $60 per person, typically with lunch at the lower end and dinner at the higher end. Winter 2027 runs from 19 January to 11 February 2027; reservations open 6 January at 10am ET, when the full restaurant list is published by <a href=\"https://www.nyctourism.com/restaurant-week/\" rel=\"nofollow noopener\" target=\"_blank\">NYC Tourism</a>, and it changes each season.",
         "The important caveat is that not every restaurant participates, and not every participating restaurant is a bargain. A $60 dinner at a place whose normal main courses start at $28 is decent value; the same $60 at a restaurant with $22 mains is not. Tax (8.875%) and a tip of 18–22% are on top of the advertised price, and drinks are almost always extra. Read the sample menu, compare it to the regular menu, and book a table you would actually want outside the promotion.",
       ],
       introImage: "soho-street-night.webp",
@@ -155,7 +155,7 @@ export default {
       faq: [
         {
           q: "When is NYC Restaurant Week?",
-          a: "<p>It runs twice a year: late January to mid-February and mid-July to mid-August, usually for around four weeks. The exact 2027 dates are TBA, so check the official NYC Tourism page for the current dates and list.</p>",
+          a: "<p>It runs twice a year: late January to mid-February and mid-July to mid-August, usually for around four weeks. Winter 2027 runs from 19 January to 11 February 2027, with reservations opening 6 January at 10am ET. Check the official NYC Tourism page for the restaurant list.</p>",
         },
         {
           q: "How much does Restaurant Week cost?",
